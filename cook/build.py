@@ -34,17 +34,29 @@ NAV = [
 CHEVRON = '<svg class="chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>'
 
 
-def nav_html(active):
+EN_CHROME = {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "notice": "Our website is currently<br>available only in desktop<br>view (on a computer)<br><br>In a meanwhile you<br>can contact us at<br>",
+    "notice_alt": "Milica with eyes closed and hands on her heart",
+    "cta": "Upcoming Retreats",
+    "footer": "All Right Reserved © 2026 M Powered Life",
+    "lang": "Language",
+    "nav": "Main",
+}
+
+
+def nav_html(active, root="", nav=None):
     items = []
-    for i, (label, href, sub) in enumerate(NAV):
+    for i, (label, href, sub) in enumerate(nav or NAV):
         if sub is None:
             cur = ' aria-current="page"' if href == active else ""
-            items.append(f'<li><a class="nav-link" href="{href}"{cur}>{label}</a></li>')
+            items.append(f'<li><a class="nav-link" href="{root}{href}"{cur}>{label}</a></li>')
         else:
             on = any(h == active for _, h in sub)
             cur_attr = ' aria-current="page"'
             links = "".join(
-                f'<li><a href="{h}"{cur_attr if h == active else ""}>{l}</a></li>' for l, h in sub
+                f'<li><a href="{root}{h}"{cur_attr if h == active else ""}>{l}</a></li>' for l, h in sub
             )
             items.append(
                 f'<li class="has-sub{" is-active" if on else ""}">'
@@ -54,56 +66,90 @@ def nav_html(active):
     return "".join(items)
 
 
-def page(filename, title, description, body, active=None, body_class=""):
+def prefix_assets(body, prefix):
+    if not prefix:
+        return body
+    return body.replace('src="img/', f'src="{prefix}img/')
+
+
+def page(filename, title, description, body, active=None, body_class="", root="", asset=None, pages=None, lang="en"):
     active = active or filename
+    asset = root if asset is None else asset
+    pages = root if pages is None else pages
+    if lang == "sr":
+        import sr
+        chrome, nav = sr.CHROME, sr.NAV
+        en_href = f"../{filename}" if not pages else f"../../retreat/{filename}"
+        sr_href = filename
+    else:
+        chrome, nav = EN_CHROME, NAV
+        en_href = filename
+        sr_href = f"sr/{filename}" if not pages else f"../sr/retreat/{filename}"
+    en_current = ' aria-current="true"' if lang == "en" else ""
+    sr_current = ' aria-current="true"' if lang == "sr" else ""
+    switch = (
+        f'<p class="lang-switch" aria-label="{html.escape(chrome["lang"])}">'
+        f'<a href="{html.escape(en_href, quote=True)}" hreflang="en" lang="en"{en_current}>EN</a>'
+        f'<a href="{html.escape(sr_href, quote=True)}" hreflang="sr" lang="sr"{sr_current}>SR</a>'
+        f"</p>"
+    )
     return f"""<!doctype html>
-<html lang="en"{' class="notice-on"' if MOBILE_NOTICE else ""}>
+<html lang="{lang}"{' class="notice-on"' if MOBILE_NOTICE else ""}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(description)}">
+<link rel="alternate" hreflang="en" href="{html.escape(en_href, quote=True)}">
+<link rel="alternate" hreflang="sr" href="{html.escape(sr_href, quote=True)}">
+<link rel="alternate" hreflang="x-default" href="{html.escape(en_href, quote=True)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Damion&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito+Sans:opsz,wght@6..12,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="icon" href="img/logo-color.jpg">
+<link rel="stylesheet" href="{asset}styles.css?v=20261215b">
+<link rel="icon" href="{asset}img/logo-color.jpg">
 </head>
 <body class="{body_class}">
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">{chrome["skip"]}</a>
 <div class="mobile-notice">
-  <img class="mn-logo" src="img/logo-color.jpg" alt="M Powered Life" width="282" height="113">
-  <h2 class="mn-text">Our website is currently<br>available only in desktop<br>view (on a computer)<br><br>In a meanwhile you<br>can contact us at<br>connect@m-powered.life</h2>
-  <img class="mn-photo" src="img/mobile-notice.jpg" alt="Milica with eyes closed and hands on her heart" width="1600" height="1066">
+  <img class="mn-logo" src="{asset}img/logo-color.jpg" alt="M Powered Life" width="282" height="113">
+  <h2 class="mn-text">{chrome["notice"]}<span data-cms="settings.email">connect@m-powered.life</span></h2>
+  <img class="mn-photo" src="{asset}img/mobile-notice.jpg" alt="{html.escape(chrome["notice_alt"])}" width="1600" height="1066">
 </div>
 <header class="site-header">
   <div class="header-top">
-    <a class="logo" href="index.html"><img src="img/logo-color.jpg" alt="M Powered Life" width="282" height="113"></a>
-    <a class="btn btn-slate header-cta" href="upcoming-retreats.html">Upcoming Retreats</a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><span class="sr">Menu</span></button>
+    <a class="logo" href="{pages}index.html"><img src="{asset}img/logo-color.jpg" alt="M Powered Life" width="282" height="113"></a>
+    {switch}
+    <a class="btn btn-slate header-cta" href="{pages}upcoming-retreats.html" data-cms="settings.headerCta">{chrome["cta"]}</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><span class="sr">{chrome["menu"]}</span></button>
   </div>
-  <nav class="site-nav" id="site-nav" aria-label="Main">
-    <ul class="nav-list">{nav_html(active)}</ul>
-    <a class="btn btn-slate nav-cta" href="upcoming-retreats.html">Upcoming Retreats</a>
+  <nav class="site-nav" id="site-nav" aria-label="{html.escape(chrome["nav"])}">
+    <ul class="nav-list">{nav_html(active, pages, nav)}</ul>
+    <a class="btn btn-slate nav-cta" href="{pages}upcoming-retreats.html" data-cms="settings.headerCta">{chrome["cta"]}</a>
   </nav>
 </header>
 <main id="main">
 {body}
 </main>
 <footer class="site-footer">
-  <img class="footer-logo" src="img/logo-black.png" alt="M Powered Life" width="284" height="135" loading="lazy">
-  <p>All Right Reserved © 2026 M Powered Life</p>
+  <img class="footer-logo" src="{asset}img/logo-black.png" alt="M Powered Life" width="284" height="135" loading="lazy">
+  <p data-cms="settings.footer">{chrome["footer"]}</p>
 </footer>
-<script src="app.js"></script>
+<script src="{asset}app.js?v=20261215b"></script>
 </body>
 </html>
 """
 
 
-def slider(prefix, count, label, label_class, side):
+def slider(prefix, count, label, label_class, side, labels=None):
     """Testimonials: image slider plus a colored title block. side='right' puts the slider right of the label."""
+    labels = labels or {}
+    alt_fmt = labels.get("alt", "Testimonial {i} of {count}")
+    prev = labels.get("prev", "Previous testimonial")
+    nxt = labels.get("next", "Next testimonial")
+    pause = labels.get("pause", "Pause slideshow")
     slides = "".join(
-        f'<img src="img/{prefix}-{i}.jpg" alt="Testimonial {i} of {count}" loading="lazy"{"" if i == 1 else " hidden"}>'
+        f'<img src="img/{prefix}-{i}.jpg" alt="{html.escape(alt_fmt.format(i=i, count=count))}" loading="lazy"{"" if i == 1 else " hidden"}>'
         for i in range(1, count + 1)
     )
     lines = "<br>".join(html.escape(x) for x in label)
@@ -113,10 +159,10 @@ def slider(prefix, count, label, label_class, side):
   <div class="slider" data-slider>
     <div class="slides">{slides}</div>
     <div class="slider-arrows">
-      <button type="button" class="arrow" data-prev aria-label="Previous testimonial"><svg viewBox="0 0 20 12" aria-hidden="true"><path d="M19 6H1m5-5L1 6l5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
-      <button type="button" class="arrow" data-next aria-label="Next testimonial"><svg viewBox="0 0 20 12" aria-hidden="true"><path d="M1 6h18m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      <button type="button" class="arrow" data-prev aria-label="{html.escape(prev)}"><svg viewBox="0 0 20 12" aria-hidden="true"><path d="M19 6H1m5-5L1 6l5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      <button type="button" class="arrow" data-next aria-label="{html.escape(nxt)}"><svg viewBox="0 0 20 12" aria-hidden="true"><path d="M1 6h18m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
     </div>
-    <button type="button" class="pause" data-pause aria-label="Pause slideshow"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M3.5 2.5v5M6.5 2.5v5" stroke="currentColor"/></svg></button>
+    <button type="button" class="pause" data-pause aria-label="{html.escape(pause)}"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M3.5 2.5v5M6.5 2.5v5" stroke="currentColor"/></svg></button>
   </div>
 </section>"""
 
@@ -131,7 +177,7 @@ HOME_BODY = """
 <section class="hero"><img src="img/home-hero.jpg" alt="Yoga teacher in a squatting prayer pose against marble walls" width="2000" height="1496"></section>
 <section class="services-band">
   <img class="services-bg" src="img/home-services.jpg" alt="" width="1600" height="2400">
-  <h1 class="tagline reveal">Reset Your Body. Awaken Your Spirit. Live Your Pure Essence.</h1>
+  <h1 class="tagline reveal" data-cms="home.tagline">Reset Your Body. Awaken Your Spirit. Live Your Pure Essence.</h1>
   <svg class="rings" viewBox="0 0 817 817" aria-hidden="true">
     <path d="M816.5 408.5c0 225.332-182.668 408-408 408S.5 633.832.5 408.5 183.168.5 408.5.5s408 182.668 408 408z"/>
     <path d="M676.782 549.392c0 147.52-119.588 267.108-267.108 267.108S142.566 696.912 142.566 549.392s119.588-267.108 267.108-267.108 267.108 119.588 267.108 267.108z"/>
@@ -143,7 +189,7 @@ HOME_BODY = """
     <li class="svc svc-3 svc-light reveal"><a href="breathwork.html"><span class="num">(03)</span><span class="svc-name">Transformative<br>Breathwork</span></a></li>
     <li class="svc svc-4 reveal"><a href="energy-treatments.html"><span class="num">(04)</span><span class="svc-name">Energy Treatments</span></a></li>
   </ul>
-  <div class="intro reveal">
+  <div class="intro reveal" data-cms="home.intro">
     <p>At <span class="script">MPowered Life</span>, the focus is on guiding individuals through profound experiences of cleansing, renewal, and self-discovery.<br>
     By blending ancient healing traditions with modern holistic practices, the retreats and programs are designed to help people reconnect<br>
     with their true essence — physically, emotionally, and spiritually.</p>
@@ -154,6 +200,7 @@ HOME_BODY = """
     Every journey begins with a single step inward, leading to vibrant health, inner peace, and a renewed sense of purpose.</p>
   </div>
 </section>
+<section class="home-offers" data-cms="home.offers"></section>
 """
 
 ABOUT_BODY = """
@@ -164,17 +211,17 @@ ABOUT_BODY = """
     <path d="M1655.5 483c0 178.664-290.567 323.5-649 323.5s-649-144.836-649-323.5 290.567-323.5 649-323.5 649 144.836 649 323.5z"/>
   </svg>
   <div class="about-copy reveal">
-    <h1 class="title-teal">M Powered Life</h1>
-    <p>At M Powered Life, we guide individuals through deeply transformative retreats, workshops, and year-round healing programs. Our approach blends ancient traditions with modern holistic practices, helping you reconnect with your body, mind, and soul.</p>
-    <p>Through natural detoxification, conscious movement, breathwork, and energy healing, we create spaces where you can release what no longer serves you, renew your energy, and realign with your true essence.</p>
-    <p>We envision a world where people live in harmony with themselves, each other, and the Earth — and every journey begins with a single step inward.</p>
+    <h1 class="title-teal" data-cms="about.title">M Powered Life</h1>
+    <p data-cms="about.p1">At M Powered Life, we guide individuals through deeply transformative retreats, workshops, and year-round healing programs. Our approach blends ancient traditions with modern holistic practices, helping you reconnect with your body, mind, and soul.</p>
+    <p data-cms="about.p2">Through natural detoxification, conscious movement, breathwork, and energy healing, we create spaces where you can release what no longer serves you, renew your energy, and realign with your true essence.</p>
+    <p data-cms="about.p3">We envision a world where people live in harmony with themselves, each other, and the Earth — and every journey begins with a single step inward.</p>
   </div>
 </section>
 <section class="band-grey guides">
   <article class="guide guide-milica">
     <h2 class="guide-name">Milica</h2>
     <div class="guide-text">
-      <p class="bio">Meet Your Guide – Milica Vujic <br>
+      <p class="bio" data-cms="about.milica">Meet Your Guide – Milica Vujic <br>
       Holistic Therapist • Detox Retreat Leader • Natural Medicine Practitioner <br>
       “When we cleanse our bodies, we clear our minds. When we reconnect with <br class="d">
       nature, we remember who we are.” <br>
@@ -192,7 +239,7 @@ ABOUT_BODY = """
       Milica views detoxification as a pathway to self-love, awareness, and freedom, <br class="d">
       rather than simply a physical process.</p>
       <p>Her Healing Tools Include:</p>
-      <ul class="tools">
+      <ul class="tools" data-cms="about.tools">
         <li>Colon &amp; Herbal Detox Programs — natural plant remedies for deep cleansing</li>
         <li>Healing Breathwork — for cell regeneration, emotional healing, and mental clarity</li>
         <li>Ancient Bioenergy &amp; Harmonyum Healing — balancing the aura, soothing trauma, restoring inner peace</li>
@@ -200,14 +247,14 @@ ABOUT_BODY = """
         <li>Conscious Movement — blending yoga, Pilates, and bodyweight practices</li>
         <li>Natural Medicine &amp; Raw Food Workshops — for lasting lifestyle transformation</li>
       </ul>
-      <p>Milica hosts retreats in Serbia, Croatia, Austria, Switzerland, Italy, North <br class="d">Macedonia, and Spain, and offers private family detox programs in clients’ <br class="d">homes. She also works online year-round, guiding people through healing <br class="d">treatments and detox journeys wherever they are in the world.</p>
+      <p data-cms="about.milicaClose">Milica hosts retreats in Serbia, Croatia, Austria, Switzerland, Italy, North <br class="d">Macedonia, and Spain, and offers private family detox programs in clients’ <br class="d">homes. She also works online year-round, guiding people through healing <br class="d">treatments and detox journeys wherever they are in the world.</p>
     </div>
     <img class="guide-photo" src="img/about-milica.jpg" alt="Milica Vujic in front of an ornate gold mirror" width="661" height="992" loading="lazy">
   </article>
   <article class="guide guide-mukund">
     <img class="guide-photo" src="img/about-mukund.jpg" alt="Mukund sitting on a rock above a lake" width="908" height="681" loading="lazy">
     <h2 class="guide-name">Mukund</h2>
-    <div class="guide-text">
+    <div class="guide-text" data-cms="about.mukund">
       <p>Mukund is a contemporary yogi dedicated to teaching comprehensive yogic practices, rooted in hatha, kundalini and kriya yoga.</p>
       <p>He has been initiated into Nath, Advait and Dattatreya yogic traditions.</p>
       <p>Outcome of these connections and years of personal sadhana is the founding of Mukti Yoga, an online school for sharing the timeless wisdom of yogis to modern day seekers.</p>
@@ -426,11 +473,11 @@ RETREATS_BODY = f"""
 <section class="band-grey row-section pt-retreats">
   <div class="wrap two-col">
     <div class="copy">
-      <p>At MPowered Life we create spaces where healing, renewal, and self-discovery naturally unfold. Our retreats and workshops are designed to help you release what no longer serves you, restore your vitality, and reconnect with your pure essence — all in safe, supportive, and inspiring environments.</p>
-      <h2 class="h24 gap">Detox Retreats</h2>
-      <p>Our immersive detox retreats combine ancient cleansing practices with modern holistic approaches. Over several days, you’ll experience plant-based nutrition, guided breathwork, conscious movement, and energy healing — all designed to cleanse the body, clear the mind, and awaken the spirit.</p>
-      <h2 class="h24 gap">Family Detox Retreats</h2>
-      <p>We bring the healing to you. Our private in-home family detox programs are tailored to support the health and vitality of your whole household. We provide all herbal remedies, plant-based recipes, and step-by-step guidance — so you can cleanse together in comfort.</p>
+      <p data-cms="retreats.intro">At MPowered Life we create spaces where healing, renewal, and self-discovery naturally unfold. Our retreats and workshops are designed to help you release what no longer serves you, restore your vitality, and reconnect with your pure essence — all in safe, supportive, and inspiring environments.</p>
+      <h2 class="h24 gap" data-cms="retreats.detoxTitle">Detox Retreats</h2>
+      <p data-cms="retreats.detox">Our immersive detox retreats combine ancient cleansing practices with modern holistic approaches. Over several days, you’ll experience plant-based nutrition, guided breathwork, conscious movement, and energy healing — all designed to cleanse the body, clear the mind, and awaken the spirit.</p>
+      <h2 class="h24 gap" data-cms="retreats.familyTitle">Family Detox Retreats</h2>
+      <p data-cms="retreats.family">We bring the healing to you. Our private in-home family detox programs are tailored to support the health and vitality of your whole household. We provide all herbal remedies, plant-based recipes, and step-by-step guidance — so you can cleanse together in comfort.</p>
       <div class="reserve"><a class="pill" href="contact.html">RESERVE YOUR SPOT</a></div>
     </div>
     <div class="retreat-photos">
@@ -442,13 +489,14 @@ RETREATS_BODY = f"""
 </section>
 """
 
-PAST = [
-    "DETOX RETREAT - SPAIN 2025.", "DETOX RETREAT - CROATIA 2024.", "FAMILY DETOX - AUSTRIA 2024.",
-    "DETOX RETREAT - SERBIA - RTANJ 2023.", "DETOX RETREAT - CROATIA 2023.", "FAMILY DETOX - AUSTRIA 2023.",
-    "HEALTHY WEEKEND - SWITZERLAND 2023.", "DETOX RETREAT - CROATIA 2022.  ISTRA", "DETOX RETREAT - CROATIA 2022. / DALMATIA",
-]
-PREV_BODY = '<section class="band-white past"><h1 class="sr">Previous Retreats</h1><ul class="past-list">' + "".join(
-    f'<li>{html.escape(x)}</li>' for x in PAST) + "</ul></section>"
+PREV_BODY = '<section class="band-white past"><h1 class="sr">Previous Retreats</h1><div data-cms="previous.list"></div></section>'
+
+UPCOMING_BODY = """<section class="band-white upcoming">
+  <h1 class="title-teal" data-cms="upcoming.title">Upcoming Retreats</h1>
+  <p class="upcoming-lead" data-cms="upcoming.lead">Dates, places and current offers.</p>
+  <div class="offer-grid" data-cms="offers.list"></div>
+</section>
+"""
 
 MUKTI_BODY = """
 <section class="band-white mukti">
@@ -474,8 +522,8 @@ CONTACT_BODY = """
 <section class="band-grey contact">
   <div class="contact-grid">
     <div class="contact-main">
-      <h1 class="h-italic-xl">Connect With Us</h1>
-      <p class="contact-sub">We’re here to answer any questions. Reach out and begin your journey.</p>
+      <h1 class="h-italic-xl" data-cms="contact.title">Connect With Us</h1>
+      <p class="contact-sub" data-cms="contact.sub">We’re here to answer any questions. Reach out and begin your journey.</p>
       <form class="contact-form" data-mailto="connect@m-powered.life">
         <div class="field"><label for="f-first">First name *</label><input id="f-first" name="first" autocomplete="given-name" required></div>
         <div class="field"><label for="f-last">Last name *</label><input id="f-last" name="last" autocomplete="family-name" required></div>
@@ -500,12 +548,25 @@ PAGES = [
     ("energy-treatments.html", "Energy Treatments | M Powered Life", "Harmonyum, divine spiritual medicine for the spine, brain and internal organs.", ENERGY_BODY, None, "page-energy"),
     ("retreats.html", "Retreats | M Powered Life", "Detox retreats and private family detox programs.", RETREATS_BODY, None, "page-retreats"),
     ("previous-retreats.html", "Previous Retreats | M Powered Life", "Past detox retreats in Spain, Croatia, Austria, Serbia and Switzerland.", PREV_BODY, None, "page-prev"),
-    ("upcoming-retreats.html", "Upcoming Retreats | M Powered Life", "Upcoming detox retreats with M Powered Life.", HOME_BODY, None, "page-home"),
+    ("upcoming-retreats.html", "Upcoming Retreats | M Powered Life", "Upcoming detox retreats and current offers with M Powered Life.", UPCOMING_BODY, None, "page-upcoming"),
     ("mukti-yoga.html", "Mukti Yoga | M Powered Life", "Traditional yogic science for modern life.", MUKTI_BODY, None, "page-mukti"),
     ("contact.html", "Contact | M Powered Life", "Connect with M Powered Life.", CONTACT_BODY, None, "page-contact"),
 ]
 
 if __name__ == "__main__":
+    import sr
     for fn, title, desc, body, active, cls in PAGES:
         (ROOT / fn).write_text(page(fn, title, desc, body, active, cls), encoding="utf-8")
         print("wrote", fn)
+    sr_dir = ROOT / "sr"
+    sr_dir.mkdir(exist_ok=True)
+    for fn, title, desc, body, active, cls in sr.pages(slider, ul):
+        (sr_dir / fn).write_text(
+            page(fn, title, desc, prefix_assets(body, "../"), active, cls, asset="../", pages="", lang="sr"),
+            encoding="utf-8",
+        )
+        print("wrote", "sr/" + fn)
+    import cms
+    report = cms.apply_all()
+    if report["missing"]:
+        print("missing markers:", ", ".join(report["missing"]))

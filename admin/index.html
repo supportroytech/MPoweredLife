@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Owner panel | M Powered Life</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Damion&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Nunito+Sans:opsz,wght@6..12,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin/admin.css">
+<link rel="icon" href="/img/logo-color.jpg">
+</head>
+<body>
+<div id="login" class="login">
+  <form id="login-form" class="login-card">
+    <img src="/img/logo-color.jpg" alt="M Powered Life" width="220" height="88">
+    <h1>Owner panel</h1>
+    <p>Edit the site, publish offers, and add Previous Retreat photos.</p>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+    <p id="login-error" class="error" role="alert"></p>
+    <button class="primary" type="submit">Sign in</button>
+  </form>
+</div>
+<div id="app" class="app" hidden>
+  <header class="top">
+    <a class="brand" href="/" target="_blank" rel="noopener">
+      <img src="/img/logo-color.jpg" alt="" width="132" height="52">
+      <span>Owner panel</span>
+    </a>
+    <div class="top-links">
+      <a href="/" target="_blank" rel="noopener">View website</a>
+      <button type="button" id="logout">Sign out</button>
+    </div>
+  </header>
+  <div class="shell">
+    <nav class="nav" id="nav" aria-label="Panel">
+      <button type="button" data-view="info">Information</button>
+      <button type="button" data-view="offers">Offers</button>
+      <button type="button" data-view="retreats">Previous retreats</button>
+      <button type="button" data-view="photos">Photos</button>
+      <button type="button" data-view="password">Password</button>
+    </nav>
+    <main class="panel">
+      <p id="status" class="status" role="status"></p>
+      <div id="panel"></div>
+    </main>
+  </div>
+</div>
+<script src="/admin/admin.js"></script>
+</body>
+</html>

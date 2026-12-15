@@ -1,0 +1,7 @@
+private_uploads/
+data/auth.json
+img/previous/
+.wrangler/
+__pycache__/
+*.pyc
+*.part

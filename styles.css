@@ -62,6 +62,12 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .btn-slate { background: var(--slate); color: var(--grey); }
 .btn-slate:hover { background: #5a6a74; color: #fff; }
 .header-cta { position: absolute; right: 23px; top: 19px; width: 199px; height: 39px; }
+.lang-switch {
+  position: absolute; right: 236px; top: 28px; margin: 0;
+  display: flex; gap: 8px;
+  font-family: var(--sans); font-size: 13px; letter-spacing: .12em; color: var(--slate);
+}
+.lang-switch a[aria-current="true"] { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .menu-toggle { display: none; }
 .site-nav { display: flex; justify-content: center; }
 .nav-cta { display: none; }
@@ -313,9 +319,19 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .page-retreats .slider { order: 1; }
 
 /* ------------------------------------------------------------ previous retreats */
-.past { padding: 29px 0 57px; text-align: center; }
-.past-list li { font-style: italic; font-size: 27.25px; line-height: 35px; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; white-space: pre-wrap; }
-.past-list li + li { margin-top: 18px; }
+.past { padding: 48px 20px 72px; text-align: center; }
+.past-list { max-width: 980px; margin: 0 auto; }
+.past-list li + li { margin-top: 28px; }
+.past-name {
+  font-style: italic; font-size: 27.25px; line-height: 35px;
+  text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px;
+  white-space: pre-wrap;
+}
+.past-name a { color: inherit; text-decoration: inherit; }
+.past-count { margin-top: 6px; color: var(--slate); font-size: 16px; font-style: italic; }
+.past-gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 18px 0 0; padding: 0; list-style: none; }
+.past-gallery li { width: 280px; max-width: 100%; }
+.past-gallery img { width: 100%; height: 200px; object-fit: cover; }
 
 /* ------------------------------------------------------------ mukti */
 .mukti { padding: 42px 0 135px; }
@@ -376,6 +392,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .logo { top: 8px; width: 170px; }
   .logo img { width: 170px; height: 68px; }
   .header-cta { display: none; }
+  .lang-switch { right: 64px; top: 32px; }
   .menu-toggle {
     display: flex; flex-direction: column; justify-content: center; gap: 6px;
     position: absolute; right: 12px; top: 20px; width: 44px; height: 44px; padding: 0 10px;
@@ -480,7 +497,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
   .reserve { margin: 28px 0 0; }
   .past { padding: 40px 20px 56px; }
-  .past-list li { font-size: 22px; white-space: normal; }
+  .past-name { font-size: 22px; }
+  .past-gallery li { width: calc(50% - 8px); }
   .mukti { padding: 40px 0 56px; }
   .mukti-grid { margin: 32px 20px 0; }
   .mukti-copy { padding-top: 0; }
@@ -515,4 +533,74 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
     font-weight: 400; font-style: italic; font-size: min(6.667vw, 46.67px); line-height: .9; color: var(--ink); padding-bottom: .9em;
   }
   .mn-photo { width: 104.6%; max-width: none; margin: -6px 0 0 -2.3%; aspect-ratio: 408 / 269; object-fit: cover; }
+}
+
+/* ------------------------------------------------------------ offers and upcoming dates */
+.page-upcoming { background: var(--white); }
+.upcoming { padding: 56px 20px 88px; text-align: center; }
+.upcoming-lead { margin-top: 14px; color: var(--slate); font-size: 20px; }
+.home-offers { background: var(--cream); text-align: center; padding: 64px 20px 72px; }
+.home-offers:empty { display: none; }
+.home-offers-title {
+  font-weight: 400; font-style: italic; font-size: 48px; line-height: 1.05; color: var(--teal-title);
+}
+.offer-grid {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 22px;
+  max-width: 1040px; margin: 36px auto 0; text-align: left;
+}
+.offer-card {
+  flex: 0 1 380px; width: min(100%, 380px);
+  background: var(--grey); border-top: 3px solid var(--teal);
+  box-shadow: 0 10px 30px rgba(41, 38, 38, .06); padding: 26px 24px 28px;
+}
+.home-offers .offer-card { background: #fff; }
+.offer-card h2 { font-weight: 400; font-style: italic; font-size: 32px; line-height: 1.1; color: var(--ink); }
+.offer-meta { margin-top: 10px; color: var(--slate); font-size: 18px; }
+.offer-price { margin-top: 8px; font-weight: 700; color: #3f8f99; }
+.offer-card > p { margin-top: 12px; font-size: 18px; line-height: 1.45; }
+.offer-card .pill { margin-top: 20px; }
+.offer-empty { grid-column: 1 / -1; text-align: center; color: var(--slate); font-size: 22px; font-style: italic; }
+@media (max-width: 900px) {
+  .upcoming, .home-offers { padding: 36px 20px 48px; }
+  .home-offers-title { font-size: 36px; }
+  .offer-card h2 { font-size: 28px; }
+}
+
+/* ------------------------------------------------------------ one page per previous retreat */
+.page-gallery { background: var(--white); }
+.gallery-page { padding: 42px 20px 80px; text-align: center; }
+.gallery-back { margin-bottom: 18px; font-size: 18px; }
+.gallery-back a { text-decoration: underline; text-underline-offset: 3px; }
+.gallery-page .title-teal { font-size: 42px; line-height: 1.15; }
+.gallery-count { margin-top: 10px; color: var(--slate); font-size: 18px; }
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 280px));
+  justify-content: center;
+  gap: 14px;
+  max-width: 900px;
+  margin: 28px auto 0;
+  padding: 0;
+  list-style: none;
+}
+.shot {
+  display: block; width: 100%; padding: 0; border: 0; background: #e7e7e7; cursor: pointer;
+}
+.shot img { width: 100%; height: 200px; object-fit: cover; }
+.shot:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.gallery-more { margin-top: 28px; }
+.gallery-more .pill { border: 0; cursor: pointer; font-family: inherit; }
+.lightbox {
+  width: min(1100px, 94vw); max-height: 92vh; border: 0; padding: 16px 16px 20px; background: #1c1c1c;
+}
+.lightbox::backdrop { background: rgba(20, 20, 20, .82); }
+.lightbox img { width: auto; max-width: 100%; max-height: calc(92vh - 72px); margin: 0 auto; object-fit: contain; }
+.lightbox-close {
+  display: block; margin: 0 0 12px auto; border: 0; background: transparent;
+  color: #fff; font-family: var(--sans); font-size: 14px; letter-spacing: .04em; cursor: pointer;
+}
+@media (max-width: 800px) {
+  .gallery-page .title-teal { font-size: 32px; }
+  .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .shot img { height: 140px; }
 }

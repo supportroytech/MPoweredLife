@@ -1,0 +1,20 @@
+{
+  // Retreat photos live in the R2 bucket mpowered-retreats and are served at
+  // /img/previous/. Everything else is a static file. Worker name: mpowered-life.
+  // Deploy command: npx wrangler deploy
+  "name": "mpowered-life",
+  "compatibility_date": "2026-12-15",
+  "main": "worker.js",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "run_worker_first": ["/img/previous/*"]
+  },
+  "r2_buckets": [
+    {
+      "binding": "RETREAT_PHOTOS",
+      "bucket_name": "mpowered-retreats"
+    }
+  ]
+}

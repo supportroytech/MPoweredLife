@@ -92,6 +92,59 @@
     Array.prototype.forEach.call(reveals, function (r) { io.observe(r); });
   }
 
+  /* ---------- retreat gallery: a few thumbs at a time, one large photo on click */
+  var gallery = document.querySelector("[data-gallery]");
+  if (gallery) {
+    var restNode = document.getElementById("gallery-rest");
+    var rest = [];
+    try { rest = JSON.parse(restNode ? restNode.textContent : "[]"); } catch (err) { rest = []; }
+    var more = document.querySelector("[data-more]");
+    var dialog = document.querySelector(".lightbox");
+    var full = dialog.querySelector("img");
+    function openPhoto(src, alt) {
+      full.alt = alt || "";
+      full.src = src;
+      if (!dialog.open) dialog.showModal();
+    }
+    function bindShot(button) {
+      button.addEventListener("click", function () {
+        var img = button.querySelector("img");
+        openPhoto(button.getAttribute("data-full"), img ? img.alt : "");
+      });
+    }
+    Array.prototype.forEach.call(gallery.querySelectorAll(".shot"), bindShot);
+    function addShot(item) {
+      var li = document.createElement("li");
+      var button = document.createElement("button");
+      button.type = "button";
+      button.className = "shot";
+      button.setAttribute("data-full", item.f);
+      var img = document.createElement("img");
+      img.src = item.t;
+      img.alt = item.alt || "";
+      img.loading = "lazy";
+      img.decoding = "async";
+      if (item.tw) img.width = item.tw;
+      if (item.th) img.height = item.th;
+      button.appendChild(img);
+      bindShot(button);
+      li.appendChild(button);
+      gallery.appendChild(li);
+    }
+    if (more) {
+      more.addEventListener("click", function () {
+        rest.splice(0, 12).forEach(addShot);
+        if (!rest.length) more.hidden = true;
+      });
+    }
+    dialog.addEventListener("click", function (event) {
+      if (event.target === dialog) dialog.close();
+    });
+    dialog.addEventListener("close", function () {
+      full.removeAttribute("src");
+    });
+  }
+
   /* ---------- contact form: open an email draft */
   var form = document.querySelector(".contact-form");
   if (form) {
@@ -99,12 +152,15 @@
       e.preventDefault();
       if (!form.reportValidity()) return;
       var f = form.elements;
+      var sr = document.documentElement.lang === "sr";
       var name = (f.first.value + " " + f.last.value).trim();
-      var subject = f.subject.value.trim() || "Message from " + name;
+      var subject = f.subject.value.trim() || (sr ? "Poruka od " : "Message from ") + name;
       var body = f.message.value.trim() + "\n\n" + name + "\n" + f.email.value.trim();
       window.location.href = "mailto:" + form.getAttribute("data-mailto") +
         "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-      form.querySelector(".form-note").textContent = "Thank you. Your email app should open with your message ready to send.";
+      form.querySelector(".form-note").textContent = sr
+        ? "Hvala. Trebalo bi da se otvori imejl sa spremnom porukom."
+        : "Thank you. Your email app should open with your message ready to send.";
     });
   }
 })();

@@ -1,0 +1,15 @@
+img/previous/
+worker.js
+admin/
+cook/
+data/
+private_uploads/
+.github/
+*.py
+*.bat
+*.txt
+wrangler.jsonc
+.gitignore
+.assetsignore
+__pycache__/
+*.pyc

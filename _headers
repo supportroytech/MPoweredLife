@@ -1,0 +1,14 @@
+/*.html
+  Cache-Control: public, max-age=300
+
+/retreat/*
+  Cache-Control: public, max-age=300
+
+/styles.css
+  Cache-Control: public, max-age=3600
+
+/app.js
+  Cache-Control: public, max-age=3600
+
+/img/previous/*
+  Cache-Control: public, max-age=2592000
