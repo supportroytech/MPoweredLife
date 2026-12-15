@@ -1,4 +1,4 @@
-"""Upload img/previous WebP files to the mpowered-retreats R2 bucket."""
+"""Upload img/previous WebP files to the m-powered R2 bucket."""
 from __future__ import annotations
 
 import subprocess
@@ -7,7 +7,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BUCKET = "mpowered-retreats"
+BUCKET = "m-powered"
 WORKERS = 4
 
 
