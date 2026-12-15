@@ -13,5 +13,7 @@ private_uploads/
 wrangler.jsonc
 .gitignore
 .assetsignore
+README.md
+*.md
 __pycache__/
 *.pyc

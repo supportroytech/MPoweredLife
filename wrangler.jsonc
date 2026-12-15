@@ -1,6 +1,9 @@
 {
-  // Retreat photos live in the R2 bucket m-powered and are served at
-  // /img/previous/. Everything else is a static file.
+  // Retreat photos and owner-panel saves live in the R2 bucket m-powered.
+  // The owner panel password is the Worker secret ADMIN_PASSWORD (the plain
+  // password, or its SHA-256 hex digest). Set it in the dashboard:
+  // Workers & Pages > mpoweredlife > Settings > Variables and Secrets.
+  // Do not put the password in this file.
   // The Worker created in the dashboard is named mpoweredlife. Deploy command: npx wrangler deploy
   "name": "mpoweredlife",
   "compatibility_date": "2026-12-15",
@@ -9,7 +12,7 @@
     "directory": ".",
     "binding": "ASSETS",
     "html_handling": "none",
-    "run_worker_first": ["/img/previous/*"]
+    "run_worker_first": true
   },
   "r2_buckets": [
     {

@@ -199,7 +199,7 @@
   }
 
   function renderPassword() {
-    return '<h2 class="page-title">Password</h2><p class="lede">This password is only for the owner panel on this computer.</p>' +
+    return '<h2 class="page-title">Password</h2><p class="lede">On the live site, set this password as the Cloudflare secret ADMIN_PASSWORD. This form changes the password only for the local owner panel on this computer.</p>' +
       '<form id="password-form" class="card"><div class="stack"><label>Current password</label><input name="current" type="password" autocomplete="current-password" required></div>' +
       '<div class="stack"><label>New password</label><input name="next" type="password" autocomplete="new-password" minlength="8" required></div>' +
       '<button class="primary" type="submit">Change password</button></form>';

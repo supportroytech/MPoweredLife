@@ -100,10 +100,14 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .has-sub:hover .chev, .has-sub.open .chev { transform: rotate(180deg); }
 
 /* ------------------------------------------------------------ footer */
-.site-footer { position: relative; height: 346px; text-align: center; background: #f1f4e3; overflow: hidden; }
+.site-footer { position: relative; height: 372px; text-align: center; background: #f1f4e3; overflow: hidden; }
 .site-footer::before { content: ""; position: absolute; inset: 0; background: url("img/footer-paint.jpg") center / cover no-repeat; opacity: .55; }
 .footer-logo { position: absolute; z-index: 1; left: 50%; top: 124px; width: 284px; height: 135px; transform: translateX(-50%); }
 .site-footer p { position: absolute; z-index: 1; left: 0; right: 0; top: 314px; font-size: 16.875px; line-height: 1; }
+.footer-credit {
+  position: absolute; z-index: 1; left: 16px; right: 16px; top: 338px;
+  font-size: 14px; line-height: 1.2; text-decoration: underline; text-underline-offset: 3px;
+}
 
 /* ------------------------------------------------------------ shared blocks */
 .band-grey { background: var(--grey); }
@@ -418,9 +422,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .sub a { padding: 10px 16px; font-size: 15px; }
   .nav-cta { display: inline-flex; height: 46px; }
 
-  .site-footer { height: 260px; }
+  .site-footer { height: 292px; }
   .footer-logo { top: 70px; width: 210px; }
   .site-footer p { top: 222px; font-size: 15px; }
+  .footer-credit { top: 246px; font-size: 13px; }
 
   .wrap { max-width: none; width: auto; margin: 0 20px; }
   .two-col, .scalp-grid, .pt-retreats .wrap, .breath-top .wrap, .breath-grid, .mukti-grid, .contact-grid { grid-template-columns: 1fr; gap: 28px; }

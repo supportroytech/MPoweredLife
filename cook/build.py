@@ -106,7 +106,7 @@ def page(filename, title, description, body, active=None, body_class="", root=""
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Damion&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito+Sans:opsz,wght@6..12,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{asset}styles.css?v=20261215b">
+<link rel="stylesheet" href="{asset}styles.css?v=20261215c">
 <link rel="icon" href="{asset}img/logo-color.jpg">
 </head>
 <body class="{body_class}">
@@ -134,6 +134,7 @@ def page(filename, title, description, body, active=None, body_class="", root=""
 <footer class="site-footer">
   <img class="footer-logo" src="{asset}img/logo-black.png" alt="M Powered Life" width="284" height="135" loading="lazy">
   <p data-cms="settings.footer">{chrome["footer"]}</p>
+  <a class="footer-credit" href="https://www.roytech.solutions" target="_blank" rel="noopener">Designed by Roy Tech</a>
 </footer>
 <script src="{asset}app.js?v=20261215b"></script>
 </body>
