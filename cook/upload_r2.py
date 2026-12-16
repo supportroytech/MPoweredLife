@@ -22,7 +22,16 @@ def upload(path: Path, npx: str):
     ]
     last = ""
     for _ in range(2):
-        result = subprocess.run(command, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        try:
+            result = subprocess.run(
+                command,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+                timeout=120,
+            )
+        except subprocess.TimeoutExpired:
+            last = "timeout"
+            continue
         if result.returncode == 0:
             return key, None
         last = f"exit {result.returncode}"
