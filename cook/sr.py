@@ -15,6 +15,7 @@ NAV = [
         ("PREDSTOJEĆI RITRITI", "upcoming-retreats.html"),
     ]),
     ("ONLAJN ČASOVI", None, [("MUKTI JOGA", "mukti-yoga.html")]),
+    ("ISKUSTVA", "testimonials.html", None),
     ("KONTAKT", "contact.html", None),
 ]
 
@@ -155,7 +156,7 @@ def home_body():
   <div class="intro reveal" data-cms="home.intro"></div>
 </section>
 <section class="home-offers" data-cms="home.offers"></section>
-"""
+""" + __import__("testimonials").home_section("sr")
 
 
 def about_body():
@@ -241,7 +242,6 @@ def tbd_body(slider, ul):
     <img class="photo tbd-3" src="img/detox-tea.jpg" alt="Sipanje biljnog čaja" width="637" height="998" loading="lazy">
   </div>
   <div class="cta-row"><a class="pill" href="contact.html">PORUČITE</a></div>
-  {slider("t-detox", 6, ["Detoks celog tela", "Iskustva"], "label-blue", "right", labels=SLIDER)}
 </section>
 """
 
@@ -283,7 +283,6 @@ def scalp_body(slider, ul):
     </div>
   </div>
   <div class="cta-row"><a class="pill" href="contact.html">ZAKAŽITE</a></div>
-  {slider("t-scalp", 5, ["Detoks", "skalpa", "Iskustva"], "label-slate", "left", labels=SLIDER)}
 </section>
 """
 
@@ -395,7 +394,6 @@ def energy_body(slider, ul):
       <a class="btn btn-slate book-btn" href="contact.html">Zakažite seansu</a>
     </div>
   </div>
-  {slider("t-harmonyum", 6, ["Harmonyum", "Iskustva"], "label-taupe", "right", labels=SLIDER)}
 </section>
 """
 
@@ -417,7 +415,6 @@ def retreats_body(slider):
       <img class="photo" src="img/retreats-2.jpg" alt="Naslagano kamenje kraj mora" width="1014" height="675">
     </div>
   </div>
-  {slider("t-retreats", 5, ["Detoks", "ritriti", "Iskustva"], "label-yellow", "left", labels=SLIDER)}
 </section>
 """
 
@@ -492,5 +489,6 @@ def pages(slider, ul):
         ("previous-retreats.html", "Prethodni ritriti | M Powered Life", "Dosadašnji detoks ritriti u Španiji, Hrvatskoj, Austriji, Srbiji i Švajcarskoj.", previous_body(), None, "page-prev"),
         ("upcoming-retreats.html", "Predstojeći ritriti | M Powered Life", "Predstojeći detoks ritriti i trenutne ponude M Powered Life.", upcoming_body(), None, "page-upcoming"),
         ("mukti-yoga.html", "Mukti Yoga | M Powered Life", "Tradicionalna jogijska nauka za savremeni život.", mukti_body(), None, "page-mukti"),
+        ("testimonials.html", "Iskustva i utisci | M Powered Life", "Iskustva i utisci sa detoks ritrita, čišćenja celog tela, detoksa skalpa i Harmonyum tretmana.", __import__("testimonials").page_body("sr"), None, "page-reviews"),
         ("contact.html", "Kontakt | M Powered Life", "Povežite se sa M Powered Life.", contact_body(), None, "page-contact"),
     ]

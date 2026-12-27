@@ -436,8 +436,9 @@ def published_photos(retreat):
         webp = photo.get("webp") or ""
         if not photo.get("published") or not str(webp).endswith(".webp"):
             continue
-        path = ROOT / webp
-        if path.is_file() and _inside(path, PUBLIC_PREVIOUS):
+        # Retreat photos are served from R2, so a published WebP counts even
+        # when the file is not stored in this checkout.
+        if str(webp).startswith("img/previous/") and ".." not in str(webp):
             ready.append(photo)
     return ready
 
@@ -445,8 +446,6 @@ def published_photos(retreat):
 def _shot(photo, image_prefix, alt):
     full = photo["webp"]
     thumb = photo.get("thumb") or full
-    if not (ROOT / thumb).is_file():
-        thumb = full
     return {
         "t": image_prefix + thumb,
         "f": image_prefix + full,

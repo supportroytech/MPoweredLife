@@ -7,6 +7,8 @@ Shared header, footer and head live here so every page stays identical.
 import html
 from pathlib import Path
 
+import testimonials
+
 ROOT = Path(__file__).resolve().parent.parent
 
 # True: screens under 1024px see the "desktop only" notice, like the original site.
@@ -28,6 +30,7 @@ NAV = [
         ("UPCOMING RETREATS", "upcoming-retreats.html"),
     ]),
     ("ONLINE CLASSES", None, [("MUKTI YOGA", "mukti-yoga.html")]),
+    ("TESTIMONIALS", "testimonials.html", None),
     ("CONTACT", "contact.html", None),
 ]
 
@@ -106,7 +109,7 @@ def page(filename, title, description, body, active=None, body_class="", root=""
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Damion&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito+Sans:opsz,wght@6..12,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{asset}styles.css?v=20261215c">
+<link rel="stylesheet" href="{asset}styles.css?v=20261227b">
 <link rel="icon" href="{asset}img/logo-color.jpg">
 </head>
 <body class="{body_class}">
@@ -136,7 +139,7 @@ def page(filename, title, description, body, active=None, body_class="", root=""
   <p data-cms="settings.footer">{chrome["footer"]}</p>
   <a class="footer-credit" href="https://www.roytech.solutions" target="_blank" rel="noopener">Designed by Roy Tech</a>
 </footer>
-<script src="{asset}app.js?v=20261215b"></script>
+<script src="{asset}app.js?v=20261227b"></script>
 </body>
 </html>
 """
@@ -202,7 +205,7 @@ HOME_BODY = """
   </div>
 </section>
 <section class="home-offers" data-cms="home.offers"></section>
-"""
+""" + testimonials.home_section("en")
 
 ABOUT_BODY = """
 <section class="about-intro">
@@ -318,7 +321,6 @@ TBD_BODY = f"""
     <img class="photo tbd-3" src="img/detox-tea.jpg" alt="Herbal tea being poured" width="637" height="998" loading="lazy">
   </div>
   <div class="cta-row"><a class="pill" href="contact.html">ORDER NOW</a></div>
-  {slider("t-detox", 6, ["Total Body Detox", "Testimonials"], "label-blue", "right")}
 </section>
 """
 
@@ -358,7 +360,6 @@ SCALP_BODY = f"""
     </div>
   </div>
   <div class="cta-row"><a class="pill" href="contact.html">BOOK NOW</a></div>
-  {slider("t-scalp", 5, ["Scalp", "Detox", "Testimonials"], "label-slate", "left")}
 </section>
 """
 
@@ -466,7 +467,6 @@ ENERGY_BODY = f"""
       <a class="btn btn-slate book-btn" href="contact.html">Book Your Session</a>
     </div>
   </div>
-  {slider("t-harmonyum", 6, ["Harmonyum", "Testimonials"], "label-taupe", "right")}
 </section>
 """
 
@@ -486,7 +486,6 @@ RETREATS_BODY = f"""
       <img class="photo" src="img/retreats-2.jpg" alt="Stacked stones by the sea" width="1014" height="675">
     </div>
   </div>
-  {slider("t-retreats", 5, ["Detox", "Retreats", "Testimonials"], "label-yellow", "left")}
 </section>
 """
 
@@ -551,6 +550,7 @@ PAGES = [
     ("previous-retreats.html", "Previous Retreats | M Powered Life", "Past detox retreats in Spain, Croatia, Austria, Serbia and Switzerland.", PREV_BODY, None, "page-prev"),
     ("upcoming-retreats.html", "Upcoming Retreats | M Powered Life", "Upcoming detox retreats and current offers with M Powered Life.", UPCOMING_BODY, None, "page-upcoming"),
     ("mukti-yoga.html", "Mukti Yoga | M Powered Life", "Traditional yogic science for modern life.", MUKTI_BODY, None, "page-mukti"),
+    ("testimonials.html", "Testimonials and Reviews | M Powered Life", "Testimonials and reviews from detox retreats, total body cleanse, scalp detox and Harmonyum.", testimonials.page_body("en"), None, "page-reviews"),
     ("contact.html", "Contact | M Powered Life", "Connect with M Powered Life.", CONTACT_BODY, None, "page-contact"),
 ]
 

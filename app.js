@@ -80,6 +80,31 @@
     setPlaying(playing);
   });
 
+  /* ---------- featured testimonials cycle */
+  var cycle = document.querySelector("[data-review-cycle]");
+  if (cycle) {
+    var slides = cycle.querySelectorAll("[data-review-slide]");
+    var idx = 0;
+    var cycleTimer = null;
+    function showSlide(n) {
+      slides[idx].classList.remove("is-on");
+      idx = (n + slides.length) % slides.length;
+      slides[idx].classList.add("is-on");
+    }
+    function startCycle() {
+      if (reduce || slides.length < 2) return;
+      stopCycle();
+      cycleTimer = setInterval(function () { showSlide(idx + 1); }, 7000);
+    }
+    function stopCycle() {
+      if (cycleTimer) clearInterval(cycleTimer);
+      cycleTimer = null;
+    }
+    cycle.addEventListener("mouseenter", stopCycle);
+    cycle.addEventListener("mouseleave", startCycle);
+    startCycle();
+  }
+
   /* ---------- reveal on scroll */
   var reveals = document.querySelectorAll(".reveal");
   if (!reduce && "IntersectionObserver" in window && reveals.length) {
