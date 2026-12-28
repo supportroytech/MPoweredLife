@@ -319,7 +319,7 @@ def breath_body():
         <li>Usklađivanje energije: praksa pomaže da se identifikacija pomeri sa fizičkog tela i uma na suptilnu životnu energiju koja nas nosi.</li>
         <li>Podmlađivanje: redovna praksa donosi unutrašnju stabilnost, smirenost i duboku vezu sa unutrašnjom tišinom, odnosno aspektom duše.</li>
       </ul>
-      <p class="warn">Ova metoda *nije pogodna* za osobe sa epilepsijom, moždanim udarom, hernijom, ozbiljnim srčanim stanjima ili veoma visokim krvnim pritiskom. Trudnice ne smeju da praktikuju svesno detoks disanje.</p>
+      <p class="warn">Ova metoda *nije pogodna* za osobe sa epilepsijom, moždanim udarom, hernijom, ozbiljnim srčanim stanjima ili veoma visokim krvnim pritiskom. Trudnice ne smeju da praktikuju svesno Gapples disanje.</p>
     </div>
   </div>
   <div class="cta-row"><a class="pill pill-cream" href="contact.html">ZAKAŽITE</a></div>

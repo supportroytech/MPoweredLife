@@ -109,7 +109,7 @@ def page(filename, title, description, body, active=None, body_class="", root=""
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Damion&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito+Sans:opsz,wght@6..12,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{asset}styles.css?v=20261227b">
+<link rel="stylesheet" href="{asset}styles.css?v=20261228a">
 <link rel="icon" href="{asset}img/logo-color.jpg">
 </head>
 <body class="{body_class}">
@@ -394,7 +394,7 @@ BREATH_BODY = """
         <li>Energy Alignment: The practice helps shift an individual's identification from the physical body and mind to the subtle life-force energy empowering them.</li>
         <li>Rejuvenation: Regular practice brings internal stability, calm, and a deep connection to one's inner silence or soul aspect.</li>
       </ul>
-      <p class="warn">This method is *not suitable* for people suffering from epilepsy, stroke, hernia, serious heart conditions, or very high blood pressure. Pregnant women must not practice Conscious Detox Breathing.</p>
+      <p class="warn">This method is *not suitable* for people suffering from epilepsy, stroke, hernia, serious heart conditions, or very high blood pressure. Pregnant women must not practice Conscious Gapples Breathing.</p>
     </div>
   </div>
   <div class="cta-row"><a class="pill pill-cream" href="contact.html">BOOK NOW</a></div>
