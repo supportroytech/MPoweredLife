@@ -109,7 +109,7 @@ def page(filename, title, description, body, active=None, body_class="", root=""
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Damion&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito+Sans:opsz,wght@6..12,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{asset}styles.css?v=20261229c">
+<link rel="stylesheet" href="{asset}styles.css?v=20261229d">
 <link rel="icon" href="{asset}img/logo-color.jpg">
 </head>
 <body class="{body_class}">
@@ -493,7 +493,7 @@ MUKTI_BODY = """
       <p>You get in touch with life within you<br>and that contact allows you to<br>understand all life and its workings.</p>
       <p>For the life force replicates itself in all life<br>and the same governing principles apply,<br>making all life-forms intricately connected.</p>
       <div class="mukti-cta"><a class="btn btn-slate" href="upcoming-retreats.html">Join the Next Training</a></div>
-      <h2 class="soon">Online Classes in Hatha, Dhyana<br>and Kundalini-Kriya Yoga will<br>become available soon</h2>
+      <h2 class="soon">Online Classes in Hatha, Dhyana <br>and Kundalini-Kriya Yoga will <br>become available soon</h2>
     </div>
   </div>
 </section>

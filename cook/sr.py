@@ -53,7 +53,7 @@ RETREAT_TITLES = {
     "serbia-rtanj-2023": "DETOKS RETREAT – SRBIJA – RTANJ 2023.",
     "croatia-2023": "DETOKS RETREAT – HRVATSKA 2023.",
     "austria-family-2023": "PORODIČNI DETOKS – AUSTRIJA 2023.",
-    "switzerland-2023": "ZDRAV VIKEND – ŠVAJCARSKA 2023.",
+    "switzerland-2023": "VIKEND ZDRAVLJA – ŠVAJCARSKA 2023.",
     "ohrid-2023": "DETOKS RETREAT – OHRID 2023.",
     "croatia-istra-2022": "DETOKS RETREAT – HRVATSKA 2022. ISTRA",
     "croatia-dalmatia-2022": "DETOKS RETREAT – HRVATSKA 2022. / DALMACIJA",
@@ -476,7 +476,7 @@ def mukti_body():
       <p>Povezujete se sa životom unutar sebe,<br>a ta povezanost vam omogućava<br>da razumete život u svim njegovim oblicima i njegove zakonitosti.</p>
       <p>Jer se ista životna energija ispoljava u svim živim bićima,<br>u skladu sa istim univerzalnim principima,<br>čineći sve oblike života duboko međusobno povezanim.</p>
       <div class="mukti-cta"><a class="btn btn-slate" href="upcoming-retreats.html">Pridružite se sledećem treningu</a></div>
-      <h2 class="soon">Onlajn časovi Hatha, Dhyana<br>i Kundalini-Kriya Yoga<br>uskoro će biti dostupni.</h2>
+      <h2 class="soon">Onlajn časovi Hatha, Dhyana <br>i Kundalini-Kriya Yoge <br>uskoro će biti dostupni.</h2>
     </div>
   </div>
 </section>

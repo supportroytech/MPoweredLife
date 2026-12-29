@@ -81,7 +81,7 @@ const RETREAT_TITLES = {
   "serbia-rtanj-2023": "DETOKS RETREAT – SRBIJA – RTANJ 2023.",
   "croatia-2023": "DETOKS RETREAT – HRVATSKA 2023.",
   "austria-family-2023": "PORODIČNI DETOKS – AUSTRIJA 2023.",
-  "switzerland-2023": "ZDRAV VIKEND – ŠVAJCARSKA 2023.",
+  "switzerland-2023": "VIKEND ZDRAVLJA – ŠVAJCARSKA 2023.",
   "ohrid-2023": "DETOKS RETREAT – OHRID 2023.",
   "croatia-istra-2022": "DETOKS RETREAT – HRVATSKA 2022. ISTRA",
   "croatia-dalmatia-2022": "DETOKS RETREAT – HRVATSKA 2022. / DALMACIJA",
