@@ -20,6 +20,8 @@ export function isPrivate(pathname) {
   if (EXACT.has(path)) return true;
   if (path.startsWith("/data/") || path === "/data") return true;
   if (path.startsWith("/cook/") || path === "/cook") return true;
+  if (path.startsWith("/docs/") || path === "/docs") return true;
+  if (path.endsWith(".md")) return true;
   if (path.startsWith("/private_uploads/") || path === "/private_uploads") return true;
   if (path.startsWith("/.git/") || path === "/.git") return true;
   if (path.startsWith("/.github/") || path === "/.github") return true;

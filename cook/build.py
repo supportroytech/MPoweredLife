@@ -19,10 +19,10 @@ NAV = [
     ("HOME", "index.html", None),
     ("ABOUT", "about.html", None),
     ("SERVICES", None, [
-        ("Total Body Detox", "total-body-detox.html"),
+        ("Total Body Cleanse", "total-body-detox.html"),
         ("Scalp Detox", "scalp-detox.html"),
-        ("Breathwork", "breathwork.html"),
-        ("Energy Treatments", "energy-treatments.html"),
+        ("Conscious Gapless Breathing", "breathwork.html"),
+        ("Harmonyum", "energy-treatments.html"),
     ]),
     ("EVENTS", None, [
         ("RETREATS", "retreats.html"),
@@ -40,10 +40,10 @@ CHEVRON = '<svg class="chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1
 EN_CHROME = {
     "skip": "Skip to content",
     "menu": "Menu",
-    "notice": "Our website is currently<br>available only in desktop<br>view (on a computer)<br><br>In a meanwhile you<br>can contact us at<br>",
+    "notice": "Our website is currently<br>available only in desktop<br>view (on a computer)<br><br>In the meanwhile you<br>can contact us at<br>",
     "notice_alt": "Milica with eyes closed and hands on her heart",
     "cta": "Upcoming Retreats",
-    "footer": "All Right Reserved © 2026 M Powered Life",
+    "footer": "All Rights Reserved © 2026 M Powered Life",
     "lang": "Language",
     "nav": "Main",
 }
@@ -109,7 +109,7 @@ def page(filename, title, description, body, active=None, body_class="", root=""
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Damion&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito+Sans:opsz,wght@6..12,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{asset}styles.css?v=20261228a">
+<link rel="stylesheet" href="{asset}styles.css?v=20261229c">
 <link rel="icon" href="{asset}img/logo-color.jpg">
 </head>
 <body class="{body_class}">
@@ -188,24 +188,26 @@ HOME_BODY = """
     <path d="M676.782 267.608c0 147.52-119.588 267.108-267.108 267.108S142.566 415.128 142.566 267.608 262.154.5 409.674.5s267.108 119.588 267.108 267.108z"/>
   </svg>
   <ul class="services-list">
-    <li class="svc svc-1 reveal"><a href="total-body-detox.html"><span class="num">[01]</span><span class="svc-name">Total Body Detox</span></a></li>
+    <li class="svc svc-1 reveal"><a href="total-body-detox.html"><span class="num">[01]</span><span class="svc-name">Total Body Cleanse</span></a></li>
     <li class="svc svc-2 svc-light reveal"><a href="scalp-detox.html"><span class="num">(02)</span><span class="svc-name">Scalp Detox</span></a></li>
-    <li class="svc svc-3 svc-light reveal"><a href="breathwork.html"><span class="num">(03)</span><span class="svc-name">Transformative<br>Breathwork</span></a></li>
-    <li class="svc svc-4 reveal"><a href="energy-treatments.html"><span class="num">(04)</span><span class="svc-name">Energy Treatments</span></a></li>
+    <li class="svc svc-3 svc-light reveal"><a href="breathwork.html"><span class="num">(03)</span><span class="svc-name">Conscious Gapless<br>Breathing</span></a></li>
+    <li class="svc svc-4 reveal"><a href="energy-treatments.html"><span class="num">(04)</span><span class="svc-name">Harmonyum</span></a></li>
   </ul>
-  <div class="intro reveal" data-cms="home.intro">
-    <p>At <span class="script">MPowered Life</span>, the focus is on guiding individuals through profound experiences of cleansing, renewal, and self-discovery.<br>
-    By blending ancient healing traditions with modern holistic practices, the retreats and programs are designed to help people reconnect<br>
-    with their true essence — physically, emotionally, and spiritually.</p>
-    <p class="wide">Each experience is intentionally created to support natural detoxification, conscious movement, breathwork, and energy healing, offering<br>
-    a sacred space for deep transformation.<br>
-    Participants leave feeling lighter, clearer, and more connected to themselves and the world around them.<br>
-    The vision of MPowered Life is to inspire a life lived in harmony — with the body, the mind, nature, and community.<br>
-    Every journey begins with a single step inward, leading to vibrant health, inner peace, and a renewed sense of purpose.</p>
-  </div>
+  <div class="intro reveal" data-cms="home.intro"></div>
 </section>
 <section class="home-offers" data-cms="home.offers"></section>
-""" + testimonials.home_section("en")
+""" + testimonials.home_section("en") + """""
+<section class="home-closing">
+  <div class="wrap home-closing-card reveal">
+    <img src="img/home-closing.jpg" alt="Milica in a seated yoga pose against a soft pink background" width="1024" height="563" loading="lazy">
+    <div class="home-closing-copy">
+      <p class="home-closing-kicker script">M Powered Life</p>
+      <h2>Every journey begins with a single step inward.</h2>
+      <a class="pill" href="contact.html">Connect With Us</a>
+    </div>
+  </div>
+</section>
+"""
 
 ABOUT_BODY = """
 <section class="about-intro">
@@ -217,7 +219,7 @@ ABOUT_BODY = """
   <div class="about-copy reveal">
     <h1 class="title-teal" data-cms="about.title">M Powered Life</h1>
     <p data-cms="about.p1">At M Powered Life, we guide individuals through deeply transformative retreats, workshops, and year-round healing programs. Our approach blends ancient traditions with modern holistic practices, helping you reconnect with your body, mind, and soul.</p>
-    <p data-cms="about.p2">Through natural detoxification, conscious movement, breathwork, and energy healing, we create spaces where you can release what no longer serves you, renew your energy, and realign with your true essence.</p>
+    <p data-cms="about.p2">Through natural detoxification, conscious movement, breathwork, and energy healing, we create spaces where you can release what no longer serves you, renew your energy, and reconnect with your true essence.</p>
     <p data-cms="about.p3">We envision a world where people live in harmony with themselves, each other, and the Earth — and every journey begins with a single step inward.</p>
   </div>
 </section>
@@ -225,51 +227,17 @@ ABOUT_BODY = """
   <article class="guide guide-milica">
     <h2 class="guide-name">Milica</h2>
     <div class="guide-text">
-      <p class="bio" data-cms="about.milica">Meet Your Guide – Milica Vujic <br>
-      Holistic Therapist • Detox Retreat Leader • Natural Medicine Practitioner <br>
-      “When we cleanse our bodies, we clear our minds. When we reconnect with <br class="d">
-      nature, we remember who we are.” <br>
-      Milica Vujic is the founder and guiding heart of Pure Essence Journey — <br class="d">
-      a space dedicated to transformative retreats and holistic healing <br class="d">
-      experiences that unite ancient wisdom with modern practices. With over a <br class="d">
-      decade of experience in the healing arts, she has helped hundreds of people <br class="d">
-      across Europe restore their natural vitality, mental clarity, and emotional <br class="d">
-      balance. <br>
-      Her retreats are more than physical cleanses — they are invitations to return <br class="d">
-      home to the body, mind, and soul. <br>
-      Through conscious movement, plant-based nutrition, breathwork, and <br class="d">
-      energy healing, Milica facilitates the release of physical and emotional <br class="d">
-      blockages, allowing each person’s inner light to shine. <br>
-      Milica views detoxification as a pathway to self-love, awareness, and freedom, <br class="d">
-      rather than simply a physical process.</p>
-      <p>Her Healing Tools Include:</p>
-      <ul class="tools" data-cms="about.tools">
-        <li>Colon &amp; Herbal Detox Programs — natural plant remedies for deep cleansing</li>
-        <li>Healing Breathwork — for cell regeneration, emotional healing, and mental clarity</li>
-        <li>Ancient Bioenergy &amp; Harmonyum Healing — balancing the aura, soothing trauma, restoring inner peace</li>
-        <li>“I’m Resource” Holistic Hair &amp; Skin Treatments — Earth-based remedies for inner and outer healing</li>
-        <li>Conscious Movement — blending yoga, Pilates, and bodyweight practices</li>
-        <li>Natural Medicine &amp; Raw Food Workshops — for lasting lifestyle transformation</li>
-      </ul>
-      <p data-cms="about.milicaClose">Milica hosts retreats in Serbia, Croatia, Austria, Switzerland, Italy, North <br class="d">Macedonia, and Spain, and offers private family detox programs in clients’ <br class="d">homes. She also works online year-round, guiding people through healing <br class="d">treatments and detox journeys wherever they are in the world.</p>
+      <div class="bio" data-cms="about.milica"></div>
+      <p>Her Holistic Practices Include:</p>
+      <ul class="tools" data-cms="about.tools"></ul>
+      <div class="bio-close" data-cms="about.milicaClose"></div>
     </div>
     <img class="guide-photo" src="img/about-milica.jpg" alt="Milica Vujic in front of an ornate gold mirror" width="661" height="992" loading="lazy">
   </article>
   <article class="guide guide-mukund">
     <img class="guide-photo" src="img/about-mukund.jpg" alt="Mukund sitting on a rock above a lake" width="908" height="681" loading="lazy">
     <h2 class="guide-name">Mukund</h2>
-    <div class="guide-text" data-cms="about.mukund">
-      <p>Mukund is a contemporary yogi dedicated to teaching comprehensive yogic practices, rooted in hatha, kundalini and kriya yoga.</p>
-      <p>He has been initiated into Nath, Advait and Dattatreya yogic traditions.</p>
-      <p>Outcome of these connections and years of personal sadhana is the founding of Mukti Yoga, an online school for sharing the timeless wisdom of yogis to modern day seekers.</p>
-      <p>The intention behind Mukti Yoga is to deliver authentic, traditional teachings and methods, adapted to modern needs and lifestyle.</p>
-      <p>On this platform he offers tools, guidance and motivation, leading each person through deep, daily practices, aimed at bringing more stability, clarity and inner integration.</p>
-      <p>His approach is based on simplicity, practicality and effectiveness.</p>
-      <p>The accent is on enlivening the awareness of the living energy that moves through all life.</p>
-      <p>Following this approach all aspects of life become enhanced, perception deepens and our effectiveness in the world grows.</p>
-      <p>Mukund envisions a world of stable, authentic people who have clarity of purpose, and invest themselves in active pursuit of universal well-being.</p>
-      <p>This is the aim and the outcome of Mukti Yoga.</p>
-    </div>
+    <div class="guide-text" data-cms="about.mukund"></div>
   </article>
 </section>
 """
@@ -280,14 +248,14 @@ TBD_BODY = f"""
     <div class="copy">
       <h2 class="caps">TOTAL BODY CLEANSE</h2>
       <p>A Natural Detox Program for the Colon, Kidneys, Bladder, Liver &amp; Gallbladder</p>
-      <p>Your body has a natural ability to cleanse, restore and rebalance. Total Body Cleanse is a structured natural detox program designed to support this process through a period of simplified, plant-based nutrition and targeted herbal support.</p>
-      <p>The program includes herbal teas, herbal blends and tinctures, together with a structured detox program, guidance and support throughout the detox, and a post-detox nutritional program with guidance to help you transition back to regular eating.</p>
+      <p>Our body has a natural ability to cleanse, restore and rebalance itself. Total Body Cleanse is a carefully designed natural detox program that supports this process through simpler plant-based nutrition and the use of selected herbal preparations.</p>
+      <p>The program includes herbal teas, herbal blends and tinctures, a clearly defined detox plan, guidance and support throughout the process, and a post-detox nutrition plan with guidelines for a gradual return to your usual way of eating.</p>
       <h2 class="caps gap">WHY DETOX?</h2>
-      <p>Modern life exposes us daily to stress, processed foods, environmental pollutants and habits that can place additional demands on the body.</p>
-      <p>A period of conscious cleansing can give the body an opportunity to slow down, simplify and refocus on nourishment and balance.</p>
-      <p>Detoxification may help to:</p>
-      {ul(["Support the body's natural cleansing processes", "Give the digestive system a break", "Reduce feelings of heaviness and bloating", "Support healthy digestion", "Restore energy and vitality", "Support healthy weight management and reduction of excess body fat", "Improve mental clarity and focus", "Create greater awareness of your body's needs", "Encourage healthier habits and lifestyle choices"], "list list-plain")}
-      <p>A physical reset can be a powerful first step towards feeling more balanced, clear and connected with yourself.</p>
+      <p>The modern way of life exposes us daily to stress, processed food, environmental pollutants and habits that place an additional burden on our body.</p>
+      <p>A period of conscious cleansing gives us an opportunity to slow down, simplify the way we eat, and turn our attention back to our body's needs and restoring balance.</p>
+      <p>Detoxification may contribute to:</p>
+      {ul(["Supporting the body's natural cleansing processes", "Easing the load on the digestive system", "Reducing feelings of heaviness and bloating", "Improving digestion", "Restoring energy and vitality", "Maintaining a healthy body weight and reducing excess body fat", "Improving mental clarity and concentration", "Developing greater awareness of your body's needs", "Adopting healthier lifestyle habits"], "list list-plain")}
+      <p>Renewal on the physical level can be a powerful first step towards greater inner balance, clarity and connection with yourself.</p>
     </div>
     <img class="photo tbd-1" src="img/detox-smoothie.jpg" alt="Green apple and spinach smoothie" width="571" height="1018">
   </div>
@@ -298,25 +266,25 @@ TBD_BODY = f"""
     <div class="copy">
       <h2 class="caps">CHOOSE YOUR PROGRAM</h2>
       <p>5 DAYS — COLON CLEANSE<br>A 5-day cleansing program focused on the colon and digestive system.</p>
-      <p class="sp">10 DAYS — COLON + KIDNEYS &amp; BLADDER<br>A 10-day program consisting of:<br>5 days — Colon<br>5 days — Kidneys &amp; Bladder</p>
-      <p class="sp">15 DAYS — COMPLETE TOTAL BODY CLEANSE<br>The complete 15-day program consists of:<br>5 days — Colon<br>5 days — Kidneys &amp; Bladder<br>5 days — Liver &amp; Gallbladder</p>
-      <p class="sp">The 15-day program offers the complete Total Body Cleanse journey, covering all three cleansing stages.</p>
-      <h2 class="caps gap">WHAT YOU MAY GAIN</h2>
-      {ul(["Greater energy and vitality", "Improved digestive comfort", "Less bloating and heaviness", "Healthy weight loss and reduction of excess body fat", "Better awareness of your body's needs", "Greater mental clarity and focus", "A feeling of lightness and renewal", "Motivation to continue with healthier habits", "A deeper connection with your body and wellbeing"])}
+      <p class="sp">10 DAYS — COLON, KIDNEY &amp; BLADDER CLEANSE<br>The 10-day program consists of two stages:<br>5 days — Colon cleanse<br>5 days — Kidney &amp; bladder cleanse</p>
+      <p class="sp">15 DAYS — COMPLETE TOTAL BODY CLEANSE<br>The 15-day program consists of three stages:<br>5 days — Colon cleanse<br>5 days — Kidney &amp; bladder cleanse<br>5 days — Liver &amp; gallbladder cleanse</p>
+      <p class="sp">The 15-day program is a complete cleansing process for the body, covering all three stages.</p>
+      <h2 class="caps gap">WHAT MAY THE PROGRAM BRING YOU?</h2>
+      {ul(["Greater energy and vitality", "Better digestion and less discomfort", "Less bloating and heaviness", "Healthy weight loss and reduction of excess body fat", "Better awareness of your body's needs", "Better mental clarity and concentration", "A feeling of lightness and inner renewal", "Motivation to continue with healthier habits", "A deeper connection with your body and wellbeing"])}
     </div>
   </div>
 </section>
 <section class="band-grey row-section">
   <div class="wrap two-col">
     <div class="copy">
-      <h2 class="caps">WHAT YOU MAY LEAVE BEHIND</h2>
-      {ul(["Bloating and digestive discomfort", "Feelings of heaviness and sluggishness", "Poor eating habits", "Low energy associated with an unhealthy lifestyle", "Mental fog and lack of focus", "Excessive consumption of processed foods", "Habits that no longer serve your wellbeing"])}
-      <h2 class="caps gap">WHAT'S INCLUDED</h2>
-      {ul(["Herbal teas", "Herbal blends and powders", "Natural tinctures", "Structured detox program and daily schedule", "Guidance and support throughout the program", "Post-detox nutritional program and guidance"])}
-      <h2 class="caps gap">YOUR BODY. YOUR RESET. YOUR JOURNEY.</h2>
-      <p>Total Body Cleanse is more than simply changing what you eat.</p>
-      <p>It is an opportunity to pause, simplify, nourish your body and create space for a fresh start.</p>
-      <p>Choose 5, 10 or 15 days — and begin your journey towards feeling lighter, clearer and more connected to yourself.</p>
+      <h2 class="caps">WHAT MAY YOU LEAVE BEHIND?</h2>
+      {ul(["Bloating and digestive discomfort", "Feelings of heaviness and sluggishness", "Unhealthy eating habits", "Low energy associated with an unhealthy lifestyle", "Mental fog and lack of concentration", "Excessive consumption of processed foods", "Habits that no longer serve your wellbeing"])}
+      <h2 class="caps gap">WHAT DOES THE PROGRAM INCLUDE?</h2>
+      {ul(["Herbal teas", "Herbal blends and powders", "Natural tinctures", "A detailed detox program and daily schedule", "Guidance and support throughout the program", "A post-detox nutrition plan and guidelines"])}
+      <h2 class="caps gap">YOUR BODY. YOUR RENEWAL. YOUR JOURNEY.</h2>
+      <p>Total Body Cleanse is much more than a change in the way you eat.</p>
+      <p>It is an opportunity to pause, simplify your habits, nourish your body and create space for a fresh start.</p>
+      <p>Choose the 5, 10 or 15-day program and begin your journey towards a feeling of lightness, clarity and a deeper connection with yourself.</p>
     </div>
     <img class="photo tbd-3" src="img/detox-tea.jpg" alt="Herbal tea being poured" width="637" height="998" loading="lazy">
   </div>
@@ -330,23 +298,23 @@ SCALP_BODY = f"""
     <div class="copy">
       <h2 class="h24">“I’m Resource” Homeopathic Products</h2>
       <p>100% Organic · Natural · Eco-Friendly · Soul-Nourishing</p>
-      <p>“I’m Resource” is a premium line of homeopathic hair and skin products, crafted with completely natural, organic ingredients and environmentally friendly processes. These preparations work synergistically to rejuvenate tissue, detoxify the body from toxic blockages, and restore harmony all the way to the soul.</p>
+      <p>“I’m Resource” is a premium line of homeopathic hair and skin products, crafted with completely natural, organic ingredients and environmentally friendly processes. These preparations work synergistically to rejuvenate tissue, release the body from blockages caused by toxins, and restore harmony all the way to the soul.</p>
       {ul(["Free from harmful ingredients", "Not tested on animals or plants", "Safe for the body, mind, and spirit"], "list sp sp-b")}
-      <p>These are more than just cosmetic products—they positively impact your character and well-being, offering far more than standard skincare.</p>
+      <p>These are far more than ordinary cosmetic products—they positively influence your character and overall well-being, offering much more than conventional skincare.</p>
       <h2 class="h24 gap">What Makes “I’m Resource” Unique?</h2>
-      <p>The scalp detox with “I’m Resource” is a breakthrough holistic treatment based on effective microorganisms derived through the fermentation of plants. This process deeply purifies the body and restores your hair’s youthful vitality.</p>
+      <p>The scalp detox with “I’m Resource” is an innovative holistic treatment based on effective microorganisms derived through the fermentation of plants. This process deeply purifies the body and restores your hair’s youthful vitality.</p>
       <p>In Europe, this is known as a “Mental Detox”, as it not only eliminates heavy metals from the body but also clears the subtle energy layers—mind, spirit, and soul.</p>
-      <h2 class="h24 gap">Benefits of “I’m Resource” Detox:</h2>
-      {ul(["Strengthens and regenerates hair", "Stimulates natural hair growth", "Nourishes and rejuvenates the skin", "Improves skin tone and clears acne", "Lifts eyelids and reduces dark circles", "Reduces wrinkles and firms the neck", "Relieves deep stress and emotional fatigue"], "list list-gap")}
-      <h2 class="h24 gap">What to Expect</h2>
-      <p>Treatments with “I’m Resource” are:</p>
-      {ul(["Deeply cleansing", "Emotionally relaxing", "Aesthetically transforming"])}
-      <p>You'll leave feeling rejuvenated, with visibly hydrated and glowing skin, as though you've had a natural lifting session. Your entire being will feel revitalized and elevated.</p>
+      <h2 class="h24 gap">Benefits of the “I’m Resource” Detox Treatment</h2>
+      {ul(["Strengthens and regenerates hair", "Stimulates natural hair growth", "Nourishes and rejuvenates the skin", "Improves skin tone and helps clear acne", "Lifts eyelids and reduces dark circles", "Reduces wrinkles and firms the skin of the neck", "Relieves deeply rooted stress and emotional exhaustion"], "list list-gap")}
+      <h2 class="h24 gap">What Can You Expect?</h2>
+      <p>Treatments with “I’m Resource” products:</p>
+      {ul(["Provide deep cleansing", "Bring emotional relaxation", "Deliver visible aesthetic changes"])}
+      <p>After the treatment, you will feel rejuvenated, with visibly hydrated and glowing skin, as though you had a natural face lift. You will feel renewed energy and freshness throughout your entire being.</p>
       <h2 class="h24 gap">Our Process</h2>
-      <p>Our mission is to reunite humans with nature by using:</p>
+      <p>Our mission is to reconnect people with nature by using:</p>
       {ul(["Natural ingredients", "Wildcrafted raw materials", "Eco-responsible fermentation processes"])}
-      <p>We’ve developed a unique fermentation method that breaks down organic matter into its smallest beneficial elements:<br>→ Minerals, enzymes, trace elements, and essential vitamins</p>
-      <p class="sp">These components:</p>
+      <p>We’ve developed a unique fermentation method that breaks down organic matter into its smallest beneficial elements:<br>→ Minerals, enzymes, trace elements, and essential vitamins.</p>
+      <p class="sp">These ingredients:</p>
       {ul(["Support vital cellular functions", "Neutralize heavy metals and electromagnetic radiation", "Transform toxic energy into a sustainable ecosystem"])}
       <p>All of this happens naturally, with simple product application.</p>
       <h2 class="h24 gap">Embrace Nature. Detox Your Mind.<br>Awaken Your Skin.</h2>
@@ -368,33 +336,34 @@ BREATH_BODY = """
   <div class="wrap two-col center-v">
     <img class="photo breath-photo" src="img/breathwork.jpg" alt="Woman meditating cross-legged by the sea" width="1018" height="566">
     <div class="copy copy-white">
-      <h2 class="h24">Conscious Gapples Breathing</h2>
-      <p>is a very powerful breathing technique that we received from Brahmarishi Mohanji. During the process, cleansing and detoxification take place all the way down to the cellular level. It requires a certain amount of effort and determination to complete the process all the way to the end. Some people may experience dizziness during the process, but this is simply a sign that detoxification is taking place. Stay persistent, as the overall effect is truly beneficial.</p>
+      <h2 class="h24">Conscious Gapless Breathing</h2>
+      <p>Conscious Gapless Breathing is a very powerful breathing technique that we received from Brahmarishi Mohanji. During the process, cleansing and detoxification take place all the way down to the cellular level. It requires a certain amount of effort and determination to complete the process all the way to the end. Some people may experience dizziness, but this is simply a sign that detoxification is taking place. Stay persistent, as the overall effect is truly beneficial.</p>
     </div>
   </div>
 </section>
 <section class="band-white breath-info">
   <div class="breath-grid">
     <div class="cream-box">
-      <h2 class="h24">Benefits:</h2>
+      <h2 class="h24">Benefits</h2>
       <ul class="dots">
         <li>Cleansing on all levels: physical, emotional, mental, and spiritual</li>
-        <li>Detoxification at the cellular level from toxins, emotions, and blockages</li>
+        <li>Detoxification at the cellular level and release from toxins, emotions, and blockages</li>
         <li>Improves digestion and metabolism</li>
         <li>Releases blockages and impressions accumulated since childhood</li>
-        <li>Energizes and stabilizes from within</li>
-        <li>Activates the right hemisphere of the brain (the creative side) and brings clarity to all areas of life</li>
-        <li>Improves connection with consciousness</li>
+        <li>Restores energy and brings inner stability</li>
+        <li>Activates the right hemisphere of the brain, responsible for creativity, and brings clarity to all areas of life</li>
+        <li>Deepens the connection with consciousness</li>
       </ul>
     </div>
     <div class="core">
-      <h2 class="h24">Core Characteristics &amp; Purpose:</h2>
+      <h2 class="h24">Core Characteristics &amp; Purpose</h2>
       <ul class="disc">
-        <li>Deep Cleansing: It is known for releasing deeply embedded life scars, traumas, and suppressed emotional baggage stored within the body's latent structures.</li>
-        <li>Energy Alignment: The practice helps shift an individual's identification from the physical body and mind to the subtle life-force energy empowering them.</li>
-        <li>Rejuvenation: Regular practice brings internal stability, calm, and a deep connection to one's inner silence or soul aspect.</li>
+        <li>Deep Cleansing: The technique is known for releasing deeply rooted emotional scars, traumas, and suppressed emotional burdens stored in the deeper layers of our being.</li>
+        <li>Energy Alignment: The practice helps us move beyond identification with the physical body and mind and connect with the subtle life energy that gives us strength.</li>
+        <li>Rejuvenation: Regular practice brings inner stability, calm, and a deep connection with inner silence, that is, with one's own soul.</li>
       </ul>
-      <p class="warn">This method is *not suitable* for people suffering from epilepsy, stroke, hernia, serious heart conditions, or very high blood pressure. Pregnant women must not practice Conscious Gapples Breathing.</p>
+      <h2 class="h24">Contraindications</h2>
+      <p class="warn">This method is not suitable for people who have epilepsy, have had a stroke, have a hernia, serious heart conditions, or very high blood pressure. Pregnant women must not practice Conscious Gapless Breathing.</p>
     </div>
   </div>
   <div class="cta-row"><a class="pill pill-cream" href="contact.html">BOOK NOW</a></div>
@@ -408,8 +377,8 @@ ENERGY_BODY = f"""
       <h1 class="h-italic">Harmonyum</h1>
       <p class="sub-italic">Divine Spiritual Medicine</p>
       <h2 class="h24 caps-gap">WHAT IS HARMONYUM?</h2>
-      <p>Harmonyum is a powerful yet gentle therapeutic treatment that works on the spine, brain, and internal organs by <br class="d">targeting the root causes of imbalance — on the mental, emotional, and energetic levels.</p>
-      <p>It brings healing where illness begins — helping the body remove imprints of disease before they reach the physical <br class="d">level. The result is greater health, happiness, emotional clarity, and longevity.</p>
+      <p>Harmonyum is a powerful yet gentle therapeutic treatment that works on the spine, brain, and internal organs, focusing on the deeper causes of imbalance on the mental, emotional, and energetic levels.</p>
+      <p>According to the principles of Harmonyum, healing begins where imbalance arises, helping the body release the energetic imprints of illness before they manifest on the physical level. The aim of the treatment is to enhance health, happiness, emotional clarity, and longevity.</p>
     </div>
     <img class="photo energy-1" src="img/harmonyum-1.jpg" alt="Harmonyum treatment on the head" width="1020" height="679">
   </div>
@@ -418,36 +387,36 @@ ENERGY_BODY = f"""
   <div class="benefit-circle">
     <h2 class="h24">BENEFITS OF HARMONYUM</h2>
     <ul class="checks">
-      <li>Reduces pain, anxiety, stress &amp; depression</li>
-      <li>Restores hormonal and immune system balance</li>
-      <li>Supports healing from trauma, grief, and heartbreak</li>
-      <li>Helps with insomnia, fatigue, and emotional burnout</li>
-      <li>Beneficial for heart conditions, diabetes, fertility &amp; digestion</li>
-      <li>Reprograms self-destructive patterns and addictions</li>
-      <li>Enhances clarity, awareness, and inner peace</li>
-      <li>Slows the aging process and promotes cellular vitality</li>
+      <li>Helps relieve pain, anxiety, stress, and depressive feelings</li>
+      <li>Supports hormonal balance and the immune system</li>
+      <li>Supports the healing of emotional trauma, grief, and emotional wounds</li>
+      <li>Contributes to better sleep and relief from fatigue and emotional exhaustion</li>
+      <li>Aims to support heart health, blood sugar regulation, reproductive health, and digestion</li>
+      <li>Supports release from self-destructive behavior patterns and addictions</li>
+      <li>Encourages mental clarity, awareness, and inner peace</li>
+      <li>Encourages a sense of vitality and well-being</li>
     </ul>
-    <p>Harmonyum works through the body’s electromagnetic field and acupuncture meridians, awakening your inner <br>healing intelligence.</p>
+    <p>According to the principles of Harmonyum, the treatment works through the body’s electromagnetic field and acupuncture meridians, awakening the body’s innate potential for self-healing.</p>
   </div>
 </section>
 <section class="band-grey row-section energy-rows">
   <div class="wrap two-col energy-how">
     <img class="photo energy-2" src="img/harmonyum-2.jpg" alt="Practitioner touching along the spine" width="1018" height="678" loading="lazy">
     <div class="copy copy-airy">
-      <h2 class="h24">HOW THE TREATMENT WORKS</h2>
-      {ul(["You remain fully clothed, lying comfortably", "The practitioner gently touches areas along your spine and head", "The touch is continuous, calming, and non-invasive", "It activates divine love, peace, and healing energy", "Sessions promote deep relaxation, emotional release, and energetic re-alignment", "Harmonyum is designed to neutralize addictive patterns, support spiritual growth, and realign your body with its natural healing rhythm."])}
+      <h2 class="h24">WHAT THE TREATMENT IS LIKE</h2>
+      {ul(["During the treatment, you lie comfortably, fully clothed.", "The practitioner gently touches specific areas of the body along the spine and on the head.", "The touch is continuous, calming, and non-invasive.", "The treatment encourages a connection with divine love, peace, and healing energy.", "Treatments encourage deep relaxation, the release of suppressed emotions, and the restoration of energetic balance.", "Harmonyum is designed to support release from addictive patterns, encourage spiritual growth, and align the body with its natural rhythm of self-healing."])}
     </div>
   </div>
   <div class="wrap two-col energy-why">
     <div class="copy copy-airy">
-      <h2 class="h24">WHY IS IT IMPORTANT NOW?</h2>
-      <p>In our fast-paced, overstimulated world, the nervous system, brain, and spine are under constant pressure.</p>
-      <p>Harmonyum brings deep reset and relaxation, nourishing the core of your being and allowing the body to return <br class="d">to balance and harmony.</p>
-      <p>Harmonyum provides a restorative path:</p>
+      <h2 class="h24">WHY DO WE NEED HARMONYUM TODAY?</h2>
+      <p>In today’s world, marked by a fast pace of life and an overload of external stimuli, the nervous system, brain, and spine are under constant pressure.</p>
+      <p>Harmonyum brings deep relaxation and a sense of inner renewal, nurturing the very essence of our being and allowing the body to return to a state of balance and harmony.</p>
+      <p>Harmonyum offers a path to inner renewal:</p>
       <ul class="dashes">
-        <li>-Placing you back in alignment with the cosmic flow.</li>
-        <li>-Increasing clarity, vitality, and inner strength, while dissolving karmic patterns and inherited genetic blocks.</li>
-        <li>-Empowering you to release past trauma and behavioral patterns that limit your spiritual evolution.</li>
+        <li>Encourages realignment with the natural flow of cosmic energy.</li>
+        <li>Encourages mental clarity, vitality, and inner strength, while working with karmic and inherited patterns.</li>
+        <li>Supports release from past traumas and behavior patterns that limit spiritual development.</li>
       </ul>
     </div>
     <img class="photo energy-3" src="img/harmonyum-3.jpg" alt="Hands resting during a Harmonyum session" width="533" height="800" loading="lazy">
@@ -455,16 +424,16 @@ ENERGY_BODY = f"""
   <div class="wrap two-col energy-begin">
     <div class="copy copy-airy">
       <h2 class="h24">LET THE HEALING BEGIN</h2>
-      <p>Like water nourishes your skin, Harmonyum nourishes the life force within you — giving you strength, clarity, and a deep sense of peace.</p>
+      <p>Just as water nourishes the skin, Harmonyum nourishes the life energy within you, bringing you strength, clarity, and a deep sense of inner peace.</p>
       <p>Take a step toward inner balance and transformation.</p>
-      <p>Book your session today and begin your Harmonyum journey.</p>
+      <p>Book your treatment and begin your healing journey with Harmonyum.</p>
     </div>
     <div class="copy copy-airy">
-      <h2 class="h24">HOW MANY SESSIONS DO YOU NEED?</h2>
-      <div class="indent"><p>7 sessions: Establish the roots of healing</p>
-      <p>16 sessions: Reset and rewire brain patterns</p>
-      <p>24 sessions: A complete 360° transformation — mind, body, and soul</p></div>
-      <a class="btn btn-slate book-btn" href="contact.html">Book Your Session</a>
+      <h2 class="h24">HOW MANY TREATMENTS ARE NEEDED?</h2>
+      <div class="indent"><p>7 treatments — laying the foundation for the healing process.</p>
+      <p>16 treatments — working on deeply rooted mental patterns.</p>
+      <p>24 treatments — a complete process of transforming mind, body, and soul.</p></div>
+      <a class="btn btn-slate book-btn" href="contact.html">Book Your Treatment</a>
     </div>
   </div>
 </section>
@@ -474,11 +443,14 @@ RETREATS_BODY = f"""
 <section class="band-grey row-section pt-retreats">
   <div class="wrap two-col">
     <div class="copy">
-      <p data-cms="retreats.intro">At MPowered Life we create spaces where healing, renewal, and self-discovery naturally unfold. Our retreats and workshops are designed to help you release what no longer serves you, restore your vitality, and reconnect with your pure essence — all in safe, supportive, and inspiring environments.</p>
+      <p data-cms="retreats.intro"></p>
       <h2 class="h24 gap" data-cms="retreats.detoxTitle">Detox Retreats</h2>
-      <p data-cms="retreats.detox">Our immersive detox retreats combine ancient cleansing practices with modern holistic approaches. Over several days, you’ll experience plant-based nutrition, guided breathwork, conscious movement, and energy healing — all designed to cleanse the body, clear the mind, and awaken the spirit.</p>
+      <div class="paras" data-cms="retreats.detox"></div>
       <h2 class="h24 gap" data-cms="retreats.familyTitle">Family Detox Retreats</h2>
-      <p data-cms="retreats.family">We bring the healing to you. Our private in-home family detox programs are tailored to support the health and vitality of your whole household. We provide all herbal remedies, plant-based recipes, and step-by-step guidance — so you can cleanse together in comfort.</p>
+      <div class="paras" data-cms="retreats.family"></div>
+      <h2 class="h24 gap" id="fitness" data-cms="retreats.fitnessTitle">Fitness Retreats</h2>
+      <p class="soon-note" data-cms="retreats.fitnessNote">Coming in 2027</p>
+      <div class="paras" data-cms="retreats.fitness"></div>
       <div class="reserve"><a class="pill" href="contact.html">RESERVE YOUR SPOT</a></div>
     </div>
     <div class="retreat-photos">
@@ -494,6 +466,15 @@ PREV_BODY = '<section class="band-white past"><h1 class="sr">Previous Retreats</
 UPCOMING_BODY = """<section class="band-white upcoming">
   <h1 class="title-teal" data-cms="upcoming.title">Upcoming Retreats</h1>
   <p class="upcoming-lead" data-cms="upcoming.lead">Dates, places and current offers.</p>
+  <div class="offer-grid">
+    <article class="offer-card offer-soon">
+      <span class="offer-badge">Coming soon</span>
+      <h2 data-cms="retreats.fitnessTitle">Fitness Retreats</h2>
+      <p class="offer-meta" data-cms="retreats.fitnessNote">Coming in 2027</p>
+      <p>Our fitness retreats bring together physical activity, time in nature, conscious movement, and a holistic approach to health.</p>
+      <a class="pill" href="retreats.html#fitness">Learn more</a>
+    </article>
+  </div>
   <div class="offer-grid" data-cms="offers.list"></div>
 </section>
 """
@@ -540,13 +521,13 @@ CONTACT_BODY = """
 """
 
 PAGES = [
-    ("index.html", "M Powered Life | Detox, Breathwork & Energy Healing", "Detox retreats, scalp detox, breathwork and energy treatments with M Powered Life.", HOME_BODY, None, "page-home"),
-    ("about.html", "About | M Powered Life", "Meet Milica and Mukund, the guides behind M Powered Life.", ABOUT_BODY, None, "page-about"),
-    ("total-body-detox.html", "Total Body Detox | M Powered Life", "A 5, 10 or 15 day natural detox program for the colon, kidneys, bladder, liver and gallbladder.", TBD_BODY, None, "page-tbd"),
+    ("index.html", "M Powered Life | Detox, Breathwork & Energy Healing", "Detox retreats, scalp detox, Conscious Gapless Breathing and Harmonyum with M Powered Life.", HOME_BODY, None, "page-home"),
+    ("about.html", "About | M Powered Life", "Meet Milica Vujic and Mukund, the guides behind M Powered Life.", ABOUT_BODY, None, "page-about"),
+    ("total-body-detox.html", "Total Body Cleanse | M Powered Life", "A 5, 10 or 15 day natural detox program for the colon, kidneys, bladder, liver and gallbladder.", TBD_BODY, None, "page-tbd"),
     ("scalp-detox.html", "Scalp Detox | M Powered Life", "Scalp detox with “I’m Resource” homeopathic hair and skin products.", SCALP_BODY, None, "page-scalp"),
-    ("breathwork.html", "Breathwork | M Powered Life", "Conscious Gapples Breathing: deep cleansing and detoxification down to the cellular level.", BREATH_BODY, None, "page-breath"),
-    ("energy-treatments.html", "Energy Treatments | M Powered Life", "Harmonyum, divine spiritual medicine for the spine, brain and internal organs.", ENERGY_BODY, None, "page-energy"),
-    ("retreats.html", "Retreats | M Powered Life", "Detox retreats and private family detox programs.", RETREATS_BODY, None, "page-retreats"),
+    ("breathwork.html", "Conscious Gapless Breathing | M Powered Life", "Conscious Gapless Breathing: deep cleansing and detoxification down to the cellular level.", BREATH_BODY, None, "page-breath"),
+    ("energy-treatments.html", "Harmonyum | M Powered Life", "Harmonyum, a powerful yet gentle energy treatment for inner balance and deep relaxation.", ENERGY_BODY, None, "page-energy"),
+    ("retreats.html", "Retreats | M Powered Life", "Detox retreats, private family detox programs and fitness retreats coming in 2027.", RETREATS_BODY, None, "page-retreats"),
     ("previous-retreats.html", "Previous Retreats | M Powered Life", "Past detox retreats in Spain, Croatia, Austria, Serbia and Switzerland.", PREV_BODY, None, "page-prev"),
     ("upcoming-retreats.html", "Upcoming Retreats | M Powered Life", "Upcoming detox retreats and current offers with M Powered Life.", UPCOMING_BODY, None, "page-upcoming"),
     ("mukti-yoga.html", "Mukti Yoga | M Powered Life", "Traditional yogic science for modern life.", MUKTI_BODY, None, "page-mukti"),

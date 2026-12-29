@@ -23,15 +23,18 @@ export const FIELDS = [
   { id: "about.p1", group: "About", label: "Opening paragraph", type: "prose", max: 600, rows: 4 },
   { id: "about.p2", group: "About", label: "Second paragraph", type: "prose", max: 600, rows: 4 },
   { id: "about.p3", group: "About", label: "Third paragraph", type: "prose", max: 600, rows: 4 },
-  { id: "about.milica", group: "About", label: "Milica’s introduction", type: "desk", max: 4000, rows: 12, hint: "Each line break shows on a computer. On a phone the text flows as paragraphs." },
+  { id: "about.milica", group: "About", label: "Milica’s introduction", type: "paras", max: 4000, rows: 12, hint: "Leave a blank line between paragraphs." },
   { id: "about.tools", group: "About", label: "Milica’s tools", type: "lines", max: 2000, rows: 8, hint: "One tool per line." },
-  { id: "about.milicaClose", group: "About", label: "Milica’s closing paragraph", type: "desk", max: 1200, rows: 5 },
+  { id: "about.milicaClose", group: "About", label: "Milica’s closing paragraphs", type: "paras", max: 1600, rows: 6, hint: "Leave a blank line between paragraphs." },
   { id: "about.mukund", group: "About", label: "Mukund", type: "paras", max: 4000, rows: 14, hint: "Leave a blank line between paragraphs." },
   { id: "retreats.intro", group: "Retreats", label: "Opening paragraph", type: "prose", max: 800, rows: 4 },
   { id: "retreats.detoxTitle", group: "Retreats", label: "Detox heading", type: "line", max: 80 },
-  { id: "retreats.detox", group: "Retreats", label: "Detox paragraph", type: "prose", max: 800, rows: 4 },
+  { id: "retreats.detox", group: "Retreats", label: "Detox paragraphs", type: "paras", max: 1200, rows: 5, hint: "Leave a blank line between paragraphs." },
   { id: "retreats.familyTitle", group: "Retreats", label: "Family heading", type: "line", max: 80 },
-  { id: "retreats.family", group: "Retreats", label: "Family paragraph", type: "prose", max: 800, rows: 4 },
+  { id: "retreats.family", group: "Retreats", label: "Family paragraphs", type: "paras", max: 1200, rows: 5, hint: "Leave a blank line between paragraphs." },
+  { id: "retreats.fitnessTitle", group: "Retreats", label: "Fitness heading", type: "line", max: 80 },
+  { id: "retreats.fitnessNote", group: "Retreats", label: "Fitness availability note", type: "line", max: 80 },
+  { id: "retreats.fitness", group: "Retreats", label: "Fitness paragraphs", type: "paras", max: 1600, rows: 8, hint: "Leave a blank line between paragraphs." },
   { id: "upcoming.title", group: "Upcoming", label: "Heading", type: "line", max: 80 },
   { id: "upcoming.lead", group: "Upcoming", label: "Line under the heading", type: "line", max: 160 },
   { id: "contact.title", group: "Contact", label: "Heading", type: "line", max: 80 },
@@ -41,19 +44,20 @@ export const FIELDS = [
 const SITE_PHOTO_SEED = [
   ["home-hero", "Hero", "Home", "home-hero.jpg"],
   ["home-services", "Background behind the services", "Home", "home-services.jpg"],
+  ["home-closing", "Closing banner", "Home", "home-closing.jpg"],
   ["about-milica", "Milica", "About", "about-milica.jpg"],
   ["about-mukund", "Mukund", "About", "about-mukund.jpg"],
   ["contact", "Contact", "Contact", "contact.jpg"],
-  ["detox-smoothie", "Smoothie", "Total Body Detox", "detox-smoothie.jpg"],
-  ["detox-herbs", "Herbs", "Total Body Detox", "detox-herbs.jpg"],
-  ["detox-tea", "Tea", "Total Body Detox", "detox-tea.jpg"],
+  ["detox-smoothie", "Smoothie", "Total Body Cleanse", "detox-smoothie.jpg"],
+  ["detox-herbs", "Herbs", "Total Body Cleanse", "detox-herbs.jpg"],
+  ["detox-tea", "Tea", "Total Body Cleanse", "detox-tea.jpg"],
   ["scalp-1", "Hair", "Scalp Detox", "scalp-1.jpg"],
   ["scalp-2", "Scalp treatment", "Scalp Detox", "scalp-2.jpg"],
   ["scalp-3", "Face treatment", "Scalp Detox", "scalp-3.jpg"],
-  ["breathwork", "By the sea", "Breathwork", "breathwork.jpg"],
-  ["harmonyum-1", "Head treatment", "Energy", "harmonyum-1.jpg"],
-  ["harmonyum-2", "Spine treatment", "Energy", "harmonyum-2.jpg"],
-  ["harmonyum-3", "Hands", "Energy", "harmonyum-3.jpg"],
+  ["breathwork", "By the sea", "Conscious Gapless Breathing", "breathwork.jpg"],
+  ["harmonyum-1", "Head treatment", "Harmonyum", "harmonyum-1.jpg"],
+  ["harmonyum-2", "Spine treatment", "Harmonyum", "harmonyum-2.jpg"],
+  ["harmonyum-3", "Hands", "Harmonyum", "harmonyum-3.jpg"],
   ["retreats-1", "Beach meditation", "Retreats", "retreats-1.jpg"],
   ["retreats-2", "Stacked stones", "Retreats", "retreats-2.jpg"],
   ["mukti", "Mukti Yoga", "Online classes", "mukti.jpg"],
@@ -64,23 +68,23 @@ const SITE_PHOTO_SEED = [
 ];
 
 const TESTIMONIALS = [
-  ["t-detox", 6, "Total Body Detox testimonial"],
+  ["t-detox", 6, "Total Body Cleanse testimonial"],
   ["t-scalp", 5, "Scalp testimonial"],
   ["t-harmonyum", 6, "Harmonyum testimonial"],
   ["t-retreats", 5, "Retreat testimonial"],
 ];
 
 const RETREAT_TITLES = {
-  "spain-2025": "DETOKS RITRIT – ŠPANIJA 2025.",
-  "croatia-2024": "DETOKS RITRIT – HRVATSKA 2024.",
+  "spain-2025": "DETOKS RETREAT – ŠPANIJA 2025.",
+  "croatia-2024": "DETOKS RETREAT – HRVATSKA 2024.",
   "austria-family-2024": "PORODIČNI DETOKS – AUSTRIJA 2024.",
-  "serbia-rtanj-2023": "DETOKS RITRIT – SRBIJA – RTANJ 2023.",
-  "croatia-2023": "DETOKS RITRIT – HRVATSKA 2023.",
+  "serbia-rtanj-2023": "DETOKS RETREAT – SRBIJA – RTANJ 2023.",
+  "croatia-2023": "DETOKS RETREAT – HRVATSKA 2023.",
   "austria-family-2023": "PORODIČNI DETOKS – AUSTRIJA 2023.",
   "switzerland-2023": "ZDRAV VIKEND – ŠVAJCARSKA 2023.",
-  "ohrid-2023": "DETOKS RITRIT – OHRID 2023.",
-  "croatia-istra-2022": "DETOKS RITRIT – HRVATSKA 2022. ISTRA",
-  "croatia-dalmatia-2022": "DETOKS RITRIT – HRVATSKA 2022. / DALMACIJA",
+  "ohrid-2023": "DETOKS RETREAT – OHRID 2023.",
+  "croatia-istra-2022": "DETOKS RETREAT – HRVATSKA 2022. ISTRA",
+  "croatia-dalmatia-2022": "DETOKS RETREAT – HRVATSKA 2022. / DALMACIJA",
 };
 
 const LOCAL_ONLY = "Publishing retreat photos as WebP runs on the local owner panel only. The live site cannot convert images.";
@@ -160,7 +164,7 @@ function renderField(field, value) {
 }
 
 function brand(text) {
-  return text.replace("MPowered Life", '<span class="script">MPowered Life</span>');
+  return text.replace(/M ?Powered Life/, (name) => `<span class="script">${name}</span>`);
 }
 
 function copyFor(site, lang) {
@@ -197,7 +201,7 @@ function renderHomeOffers(offers, lang) {
 function renderOfferCards(offers, lang) {
   const live = liveOffers(offers);
   if (!live.length) {
-    const empty = lang === "sr" ? "Novi datumi ritrita biće objavljeni ovde." : "New retreat dates will be announced here.";
+    const empty = lang === "sr" ? "Novi datumi retreat programa biće objavljeni ovde." : "New retreat dates will be announced here.";
     return `<p class="offer-empty">${esc(empty)}</p>`;
   }
   return live.map((offer) => offerArticle(offer, lang)).join("");
@@ -239,7 +243,8 @@ function blocks(site, lang) {
   const copy = copyFor(site, lang);
   const rendered = {};
   for (const field of FIELDS) {
-    if (field.apply !== false) rendered[field.id] = renderField(field, copy[field.id] ?? "");
+    // A site saved before a field existed keeps that section's static text.
+    if (field.apply !== false && field.id in copy) rendered[field.id] = renderField(field, copy[field.id] ?? "");
   }
   const lead = brand(prose(copy["home.introLead"] || ""));
   const wide = prose(copy["home.introWide"] || "");
@@ -256,7 +261,7 @@ export function replaceInner(page, key, inner) {
     `(<(?<tag>[a-zA-Z0-9]+)\\b[^>]*\\sdata-cms="${escaped}"[^>]*>)([\\s\\S]*?)(</\\k<tag>>)`,
     "g",
   );
-  return page.replace(pattern, (_match, open, _body, close) => open + inner + close);
+  return page.replace(pattern, (_match, open, _tag, _body, close) => open + inner + close);
 }
 
 export function bustAssets(text, assets) {

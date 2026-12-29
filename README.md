@@ -10,7 +10,7 @@ Open `index.html` in a browser, or serve the folder: `python3 -m http.server`.
 |---|---|
 | Home | `index.html` |
 | About | `about.html` |
-| Services: Total Body Detox, Scalp Detox, Breathwork, Energy Treatments | `total-body-detox.html`, `scalp-detox.html`, `breathwork.html`, `energy-treatments.html` |
+| Services: Total Body Cleanse, Scalp Detox, Conscious Gapless Breathing, Harmonyum | `total-body-detox.html`, `scalp-detox.html`, `breathwork.html`, `energy-treatments.html` |
 | Events: Retreats, Previous Retreats, Upcoming Retreats | `retreats.html`, `previous-retreats.html`, `upcoming-retreats.html` |
 | Online classes: Mukti Yoga | `mukti-yoga.html` |
 | Testimonials and Reviews | `testimonials.html` |

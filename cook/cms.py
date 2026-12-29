@@ -63,15 +63,18 @@ FIELDS = [
     {"id": "about.p1", "group": "About", "label": "Opening paragraph", "type": "prose", "max": 600, "rows": 4},
     {"id": "about.p2", "group": "About", "label": "Second paragraph", "type": "prose", "max": 600, "rows": 4},
     {"id": "about.p3", "group": "About", "label": "Third paragraph", "type": "prose", "max": 600, "rows": 4},
-    {"id": "about.milica", "group": "About", "label": "Milica’s introduction", "type": "desk", "max": 4000, "rows": 12, "hint": "Each line break shows on a computer. On a phone the text flows as paragraphs."},
+    {"id": "about.milica", "group": "About", "label": "Milica’s introduction", "type": "paras", "max": 4000, "rows": 12, "hint": "Leave a blank line between paragraphs."},
     {"id": "about.tools", "group": "About", "label": "Milica’s tools", "type": "lines", "max": 2000, "rows": 8, "hint": "One tool per line."},
-    {"id": "about.milicaClose", "group": "About", "label": "Milica’s closing paragraph", "type": "desk", "max": 1200, "rows": 5},
+    {"id": "about.milicaClose", "group": "About", "label": "Milica’s closing paragraphs", "type": "paras", "max": 1600, "rows": 6, "hint": "Leave a blank line between paragraphs."},
     {"id": "about.mukund", "group": "About", "label": "Mukund", "type": "paras", "max": 4000, "rows": 14, "hint": "Leave a blank line between paragraphs."},
     {"id": "retreats.intro", "group": "Retreats", "label": "Opening paragraph", "type": "prose", "max": 800, "rows": 4},
     {"id": "retreats.detoxTitle", "group": "Retreats", "label": "Detox heading", "type": "line", "max": 80},
-    {"id": "retreats.detox", "group": "Retreats", "label": "Detox paragraph", "type": "prose", "max": 800, "rows": 4},
+    {"id": "retreats.detox", "group": "Retreats", "label": "Detox paragraphs", "type": "paras", "max": 1200, "rows": 5, "hint": "Leave a blank line between paragraphs."},
     {"id": "retreats.familyTitle", "group": "Retreats", "label": "Family heading", "type": "line", "max": 80},
-    {"id": "retreats.family", "group": "Retreats", "label": "Family paragraph", "type": "prose", "max": 800, "rows": 4},
+    {"id": "retreats.family", "group": "Retreats", "label": "Family paragraphs", "type": "paras", "max": 1200, "rows": 5, "hint": "Leave a blank line between paragraphs."},
+    {"id": "retreats.fitnessTitle", "group": "Retreats", "label": "Fitness heading", "type": "line", "max": 80},
+    {"id": "retreats.fitnessNote", "group": "Retreats", "label": "Fitness availability note", "type": "line", "max": 80},
+    {"id": "retreats.fitness", "group": "Retreats", "label": "Fitness paragraphs", "type": "paras", "max": 1600, "rows": 8, "hint": "Leave a blank line between paragraphs."},
     {"id": "upcoming.title", "group": "Upcoming", "label": "Heading", "type": "line", "max": 80},
     {"id": "upcoming.lead", "group": "Upcoming", "label": "Line under the heading", "type": "line", "max": 160},
     {"id": "contact.title", "group": "Contact", "label": "Heading", "type": "line", "max": 80},
@@ -81,19 +84,20 @@ FIELDS = [
 SITE_PHOTOS = [
     ("home-hero", "Hero", "Home", "home-hero.jpg"),
     ("home-services", "Background behind the services", "Home", "home-services.jpg"),
+    ("home-closing", "Closing banner", "Home", "home-closing.jpg"),
     ("about-milica", "Milica", "About", "about-milica.jpg"),
     ("about-mukund", "Mukund", "About", "about-mukund.jpg"),
     ("contact", "Contact", "Contact", "contact.jpg"),
-    ("detox-smoothie", "Smoothie", "Total Body Detox", "detox-smoothie.jpg"),
-    ("detox-herbs", "Herbs", "Total Body Detox", "detox-herbs.jpg"),
-    ("detox-tea", "Tea", "Total Body Detox", "detox-tea.jpg"),
+    ("detox-smoothie", "Smoothie", "Total Body Cleanse", "detox-smoothie.jpg"),
+    ("detox-herbs", "Herbs", "Total Body Cleanse", "detox-herbs.jpg"),
+    ("detox-tea", "Tea", "Total Body Cleanse", "detox-tea.jpg"),
     ("scalp-1", "Hair", "Scalp Detox", "scalp-1.jpg"),
     ("scalp-2", "Scalp treatment", "Scalp Detox", "scalp-2.jpg"),
     ("scalp-3", "Face treatment", "Scalp Detox", "scalp-3.jpg"),
-    ("breathwork", "By the sea", "Breathwork", "breathwork.jpg"),
-    ("harmonyum-1", "Head treatment", "Energy", "harmonyum-1.jpg"),
-    ("harmonyum-2", "Spine treatment", "Energy", "harmonyum-2.jpg"),
-    ("harmonyum-3", "Hands", "Energy", "harmonyum-3.jpg"),
+    ("breathwork", "By the sea", "Conscious Gapless Breathing", "breathwork.jpg"),
+    ("harmonyum-1", "Head treatment", "Harmonyum", "harmonyum-1.jpg"),
+    ("harmonyum-2", "Spine treatment", "Harmonyum", "harmonyum-2.jpg"),
+    ("harmonyum-3", "Hands", "Harmonyum", "harmonyum-3.jpg"),
     ("retreats-1", "Beach meditation", "Retreats", "retreats-1.jpg"),
     ("retreats-2", "Stacked stones", "Retreats", "retreats-2.jpg"),
     ("mukti", "Mukti Yoga", "Online classes", "mukti.jpg"),
@@ -106,7 +110,7 @@ SITE_PHOTOS = [
 
 def _group_label(prefix):
     return {
-        "t-detox": "Total Body Detox testimonial",
+        "t-detox": "Total Body Cleanse testimonial",
         "t-scalp": "Scalp testimonial",
         "t-harmonyum": "Harmonyum testimonial",
         "t-retreats": "Retreat testimonial",
@@ -134,74 +138,102 @@ def _default_copy():
     return {
         "settings.email": "connect@m-powered.life",
         "settings.headerCta": "Upcoming Retreats",
-        "settings.footer": "All Right Reserved © 2026 M Powered Life",
+        "settings.footer": "All Rights Reserved © 2026 M Powered Life",
         "home.tagline": "Reset Your Body. Awaken Your Spirit. Live Your Pure Essence.",
         "home.introLead": (
-            "At MPowered Life, the focus is on guiding individuals through profound experiences of cleansing, renewal, and self-discovery.\n"
-            "By blending ancient healing traditions with modern holistic practices, the retreats and programs are designed to help people reconnect\n"
-            "with their true essence — physically, emotionally, and spiritually."
+            "At M Powered Life, we guide people through deeply transformative experiences of cleansing, inner renewal, and self-discovery.\n"
+            "By blending ancient healing traditions with modern holistic practices, our retreat programs are designed to help people reconnect\n"
+            "with their true essence — on the physical, emotional, and spiritual levels."
         ),
         "home.introWide": (
-            "Each experience is intentionally created to support natural detoxification, conscious movement, breathwork, and energy healing, offering\n"
-            "a sacred space for deep transformation.\n"
-            "Participants leave feeling lighter, clearer, and more connected to themselves and the world around them.\n"
-            "The vision of MPowered Life is to inspire a life lived in harmony — with the body, the mind, nature, and community.\n"
-            "Every journey begins with a single step inward, leading to vibrant health, inner peace, and a renewed sense of purpose."
+            "Each program is carefully designed to support natural detoxification, conscious movement, breathwork, and energy healing,\n"
+            "creating a sacred space for deep inner transformation.\n"
+            "Participants leave feeling lighter, mentally clearer, and more deeply connected to themselves and the world around them.\n"
+            "The vision of M Powered Life is to inspire people to live in harmony with their body, mind, nature, and community.\n"
+            "Every journey begins with a single step inward, leading to health and vitality, inner peace, and a renewed sense of purpose."
         ),
         "about.title": "M Powered Life",
         "about.p1": "At M Powered Life, we guide individuals through deeply transformative retreats, workshops, and year-round healing programs. Our approach blends ancient traditions with modern holistic practices, helping you reconnect with your body, mind, and soul.",
-        "about.p2": "Through natural detoxification, conscious movement, breathwork, and energy healing, we create spaces where you can release what no longer serves you, renew your energy, and realign with your true essence.",
+        "about.p2": "Through natural detoxification, conscious movement, breathwork, and energy healing, we create spaces where you can release what no longer serves you, renew your energy, and reconnect with your true essence.",
         "about.p3": "We envision a world where people live in harmony with themselves, each other, and the Earth — and every journey begins with a single step inward.",
         "about.milica": (
             "Meet Your Guide – Milica Vujic\n"
-            "Holistic Therapist • Detox Retreat Leader • Natural Medicine Practitioner\n"
-            "“When we cleanse our bodies, we clear our minds. When we reconnect with\n"
-            "nature, we remember who we are.”\n"
-            "Milica Vujic is the founder and guiding heart of Pure Essence Journey —\n"
-            "a space dedicated to transformative retreats and holistic healing\n"
-            "experiences that unite ancient wisdom with modern practices. With over a\n"
-            "decade of experience in the healing arts, she has helped hundreds of people\n"
-            "across Europe restore their natural vitality, mental clarity, and emotional\n"
-            "balance.\n"
-            "Her retreats are more than physical cleanses — they are invitations to return\n"
-            "home to the body, mind, and soul.\n"
-            "Through conscious movement, plant-based nutrition, breathwork, and\n"
-            "energy healing, Milica facilitates the release of physical and emotional\n"
-            "blockages, allowing each person’s inner light to shine.\n"
-            "Milica views detoxification as a pathway to self-love, awareness, and freedom,\n"
-            "rather than simply a physical process."
+            "Holistic Therapist • Detox Retreat Leader • Natural Medicine Practitioner • Yoga Instructor\n"
+            "\n"
+            "“When we cleanse our bodies, we clear our minds. When we reconnect with nature, we remember who we are.”\n"
+            "\n"
+            "Milica Vujic is the founder and guiding heart of M Powered Life — a space dedicated to holistic well-being, personal transformation, conscious living, and reconnecting with nature.\n"
+            "\n"
+            "She holds a degree from the Faculty of Sport and Physical Education in Belgrade, specializing in Strength and Conditioning, and has over a decade of experience in personal training and group fitness. Over the years, she has expanded her knowledge and experience into yoga, natural medicine, breathwork, detoxification, and energy healing.\n"
+            "\n"
+            "Since 2022, she has been organizing and leading detox and wellness retreats, bringing together ancient wisdom and modern holistic practices.\n"
+            "\n"
+            "Her approach is rooted in a holistic understanding of the individual and nurturing harmony between the body, mind, and soul. Through plant-based nutrition, natural practices, conscious movement, breathwork, and energy healing treatments, Milica creates a space for inner renewal, greater awareness, and a deeper connection with oneself.\n"
+            "\n"
+            "For Milica, detoxification is more than a physical cleansing process — it is an opportunity for personal transformation, releasing old patterns, and cultivating self-love."
         ),
         "about.tools": (
-            "Colon & Herbal Detox Programs — natural plant remedies for deep cleansing\n"
-            "Healing Breathwork — for cell regeneration, emotional healing, and mental clarity\n"
-            "Ancient Bioenergy & Harmonyum Healing — balancing the aura, soothing trauma, restoring inner peace\n"
-            "“I’m Resource” Holistic Hair & Skin Treatments — Earth-based remedies for inner and outer healing\n"
-            "Conscious Movement — blending yoga, Pilates, and bodyweight practices\n"
-            "Natural Medicine & Raw Food Workshops — for lasting lifestyle transformation"
+            "Total Body Cleanse & Detox Programs — natural detox programs focused on the colon, kidneys, bladder, liver, and gallbladder, incorporating herbal preparations and plant-based nutrition.\n"
+            "Conscious Gapless Breathing — a powerful breathing technique focused on cleansing at the physical, emotional, mental, and energetic levels.\n"
+            "Harmonyum Healing — a gentle energy healing treatment focused on restoring inner balance, deep relaxation, and emotional release.\n"
+            "“I’m Resource” Holistic Hair & Skin Treatments — natural preparations based on plant fermentation, designed to nurture and renew from within and without.\n"
+            "Conscious Movement & Exercise — combining yoga, Pilates, and bodyweight exercises, with an emphasis on strength, flexibility, balance, and body awareness.\n"
+            "Natural Medicine & Raw Food Workshops — sharing practical knowledge to cultivate healthier lifestyle habits and live in harmony with nature."
         ),
         "about.milicaClose": (
-            "Milica hosts retreats in Serbia, Croatia, Austria, Switzerland, Italy, North\n"
-            "Macedonia, and Spain, and offers private family detox programs in clients’\n"
-            "homes. She also works online year-round, guiding people through healing\n"
-            "treatments and detox journeys wherever they are in the world."
+            "Milica has led retreats in Serbia, Croatia, Austria, Switzerland, Italy, North Macedonia, and Spain. She also offers private family detox programs in the comfort of her clients’ homes.\n"
+            "\n"
+            "Throughout the year, she works online, providing personalized guidance and support through holistic programs and detox journeys, wherever her clients may be in the world.\n"
+            "\n"
+            "Her vision is to inspire people to live more consciously, nurture themselves, respect all living beings, and cultivate a deeper connection with nature and Mother Earth."
         ),
         "about.mukund": (
-            "Mukund is a contemporary yogi dedicated to teaching comprehensive yogic practices, rooted in hatha, kundalini and kriya yoga.\n\n"
-            "He has been initiated into Nath, Advait and Dattatreya yogic traditions.\n\n"
-            "Outcome of these connections and years of personal sadhana is the founding of Mukti Yoga, an online school for sharing the timeless wisdom of yogis to modern day seekers.\n\n"
-            "The intention behind Mukti Yoga is to deliver authentic, traditional teachings and methods, adapted to modern needs and lifestyle.\n\n"
-            "On this platform he offers tools, guidance and motivation, leading each person through deep, daily practices, aimed at bringing more stability, clarity and inner integration.\n\n"
-            "His approach is based on simplicity, practicality and effectiveness.\n\n"
-            "The accent is on enlivening the awareness of the living energy that moves through all life.\n\n"
-            "Following this approach all aspects of life become enhanced, perception deepens and our effectiveness in the world grows.\n\n"
-            "Mukund envisions a world of stable, authentic people who have clarity of purpose, and invest themselves in active pursuit of universal well-being.\n\n"
+            "Mukund is a contemporary yogi dedicated to teaching comprehensive yogic practices, rooted in Hatha, Kundalini, and Kriya Yoga.\n"
+            "\n"
+            "He has been initiated into the Nath, Advait, and Dattatreya yogic traditions.\n"
+            "\n"
+            "These connections, together with years of personal sadhana (spiritual practice), led to the founding of Mukti Yoga — an online school dedicated to sharing the timeless wisdom of yogis with modern-day spiritual seekers.\n"
+            "\n"
+            "The intention behind Mukti Yoga is to deliver authentic, traditional teachings and methods adapted to modern needs and lifestyles.\n"
+            "\n"
+            "Through this platform, Mukund offers practical tools, guidance, and motivation, leading each individual through deep daily practices aimed at cultivating greater stability, clarity, and inner integration.\n"
+            "\n"
+            "His approach is based on simplicity, practicality, and effectiveness.\n"
+            "\n"
+            "The emphasis is on awakening awareness of the living energy that flows through all existence.\n"
+            "\n"
+            "Through this approach, all aspects of life become enriched, perception deepens, and our effectiveness in the world grows.\n"
+            "\n"
+            "Mukund envisions a world of stable, authentic individuals who have a clear sense of purpose and actively contribute to universal well-being.\n"
+            "\n"
             "This is the aim and the outcome of Mukti Yoga."
         ),
-        "retreats.intro": "At MPowered Life we create spaces where healing, renewal, and self-discovery naturally unfold. Our retreats and workshops are designed to help you release what no longer serves you, restore your vitality, and reconnect with your pure essence — all in safe, supportive, and inspiring environments.",
+        "retreats.intro": "At M Powered Life, we create spaces where healing, inner renewal, and self-discovery naturally unfold. Our retreats and workshops are designed to help you release what no longer serves you, restore your vitality, and reconnect with your true essence — in a safe, inspiring, and supportive environment.",
         "retreats.detoxTitle": "Detox Retreats",
-        "retreats.detox": "Our immersive detox retreats combine ancient cleansing practices with modern holistic approaches. Over several days, you’ll experience plant-based nutrition, guided breathwork, conscious movement, and energy healing — all designed to cleanse the body, clear the mind, and awaken the spirit.",
+        "retreats.detox": (
+            "Our comprehensive detox retreats combine ancient methods of cleansing the body with modern holistic approaches.\n"
+            "\n"
+            "Over several days, you will have the opportunity to experience plant-based nutrition, guided breathwork, conscious movement, and energy healing — all with the aim of cleansing the body, clearing the mind, and awakening the spirit."
+        ),
         "retreats.familyTitle": "Family Detox Retreats",
-        "retreats.family": "We bring the healing to you. Our private in-home family detox programs are tailored to support the health and vitality of your whole household. We provide all herbal remedies, plant-based recipes, and step-by-step guidance — so you can cleanse together in comfort.",
+        "retreats.family": (
+            "We bring the healing experience into your home.\n"
+            "\n"
+            "Our private family detox programs, held in the comfort of your home, are tailored to the needs, health, and vitality of the whole family.\n"
+            "\n"
+            "We provide all the necessary herbal preparations, recipes for plant-based meals, and guidance and support at every step of the program, so you can go through the detoxification process together in the comfort and privacy of your own home."
+        ),
+        "retreats.fitnessTitle": "Fitness Retreats",
+        "retreats.fitnessNote": "Coming in 2027",
+        "retreats.fitness": (
+            "Our fitness retreats bring together physical activity, time in nature, conscious movement, and a holistic approach to health.\n"
+            "\n"
+            "Grounded in professional knowledge of sports science and many years of experience working with people, these programs are designed to help you develop strength, endurance, flexibility, mobility, and a better connection with your own body.\n"
+            "\n"
+            "Through strength training, bodyweight exercises, Pilates, yoga, outdoor activities, and breathwork, the aim is to improve your physical fitness, renew your energy, and build healthy habits that last.\n"
+            "\n"
+            "Our approach goes beyond conventional exercise — we nurture a balance between physical strength, mental clarity, and inner well-being."
+        ),
         "upcoming.title": "Upcoming Retreats",
         "upcoming.lead": "Dates, places and current offers.",
         "contact.title": "Connect With Us",
@@ -348,7 +380,7 @@ def render_field(field, value):
 
 
 def _brand(text):
-    return text.replace("MPowered Life", '<span class="script">MPowered Life</span>', 1)
+    return re.sub(r"M ?Powered Life", lambda m: f'<span class="script">{m.group(0)}</span>', text, count=1)
 
 
 def render_home_intro(copy):

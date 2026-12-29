@@ -8,9 +8,9 @@ import html
 from testimonials_sr import SR
 
 GROUPS = [
-    ("retreats", "Detox Retreats", "Detoks ritriti"),
+    ("retreats", "Detox Retreats", "Detoks retreat programi"),
     ("body", "Total Body Cleanse", "Čišćenje celog tela"),
-    ("scalp", "Scalp and Hair Detox", "Detoks skalpa i kose"),
+    ("scalp", "Scalp and Hair Detox", "Detoks kože glave i kose"),
     ("harmonyum", "Harmonyum", "Harmonyum"),
 ]
 
@@ -529,9 +529,9 @@ def page_body(lang="en"):
     title = "Iskustva i utisci" if sr else "Testimonials and Reviews"
     kicker = "Pisma srca" if sr else "Letters from the heart"
     lead = (
-        "Reči ljudi koji su prošli ritrite, čišćenje, tretmane kose i Harmonyum."
+        "Reči ljudi koji su učestvovali u retreat programima, programima čišćenja, tretmanima kose i Harmonyum tretmanima."
         if sr
-        else "Words from people who joined the retreats, cleanses, hair treatments, and Harmonyum sessions."
+        else "Words from people who joined the retreats, cleanses, hair treatments, and Harmonyum treatments."
     )
     jump = []
     sections = []

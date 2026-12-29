@@ -4,17 +4,17 @@ NAV = [
     ("POČETNA", "index.html", None),
     ("O NAMA", "about.html", None),
     ("USLUGE", None, [
-        ("Detoks celog tela", "total-body-detox.html"),
-        ("Detoks skalpa", "scalp-detox.html"),
-        ("Rad sa dahom", "breathwork.html"),
-        ("Energetski tretmani", "energy-treatments.html"),
+        ("Čišćenje celog tela", "total-body-detox.html"),
+        ("Detoks kože glave", "scalp-detox.html"),
+        ("Svesno detoks disanje", "breathwork.html"),
+        ("Harmonyum", "energy-treatments.html"),
     ]),
     ("DOGAĐAJI", None, [
-        ("RITRITI", "retreats.html"),
-        ("PRETHODNI RITRITI", "previous-retreats.html"),
-        ("PREDSTOJEĆI RITRITI", "upcoming-retreats.html"),
+        ("RETREAT PROGRAMI", "retreats.html"),
+        ("PRETHODNI RETREAT PROGRAMI", "previous-retreats.html"),
+        ("PREDSTOJEĆI RETREAT PROGRAMI", "upcoming-retreats.html"),
     ]),
-    ("ONLAJN ČASOVI", None, [("MUKTI JOGA", "mukti-yoga.html")]),
+    ("ONLAJN ČASOVI", None, [("MUKTI YOGA", "mukti-yoga.html")]),
     ("ISKUSTVA", "testimonials.html", None),
     ("KONTAKT", "contact.html", None),
 ]
@@ -24,7 +24,7 @@ CHROME = {
     "menu": "Meni",
     "notice": "Sajt je trenutno<br>dostupan samo na računaru<br><br>U međuvremenu nam<br>pišite na<br>",
     "notice_alt": "Milica zatvorenih očiju, sa rukama na srcu",
-    "cta": "Predstojeći ritriti",
+    "cta": "Predstojeći retreat programi",
     "footer": "Sva prava zadržana © 2026 M Powered Life",
     "lang": "Jezik",
     "nav": "Glavni",
@@ -38,98 +38,103 @@ SLIDER = {
 }
 
 GALLERY = {
-    "back": "Svi prethodni ritriti",
+    "back": "Svi prethodni retreat programi",
     "more": "Prikaži još fotografija",
     "close": "Zatvori",
-    "empty": "Novi datumi ritrita biće objavljeni ovde.",
+    "empty": "Novi datumi retreat programa biće objavljeni ovde.",
     "offers": "Trenutne ponude",
     "reserve": "Rezervišite mesto",
 }
 
 RETREAT_TITLES = {
-    "spain-2025": "DETOKS RITRIT – ŠPANIJA 2025.",
-    "croatia-2024": "DETOKS RITRIT – HRVATSKA 2024.",
+    "spain-2025": "DETOKS RETREAT – ŠPANIJA 2025.",
+    "croatia-2024": "DETOKS RETREAT – HRVATSKA 2024.",
     "austria-family-2024": "PORODIČNI DETOKS – AUSTRIJA 2024.",
-    "serbia-rtanj-2023": "DETOKS RITRIT – SRBIJA – RTANJ 2023.",
-    "croatia-2023": "DETOKS RITRIT – HRVATSKA 2023.",
+    "serbia-rtanj-2023": "DETOKS RETREAT – SRBIJA – RTANJ 2023.",
+    "croatia-2023": "DETOKS RETREAT – HRVATSKA 2023.",
     "austria-family-2023": "PORODIČNI DETOKS – AUSTRIJA 2023.",
     "switzerland-2023": "ZDRAV VIKEND – ŠVAJCARSKA 2023.",
-    "ohrid-2023": "DETOKS RITRIT – OHRID 2023.",
-    "croatia-istra-2022": "DETOKS RITRIT – HRVATSKA 2022. ISTRA",
-    "croatia-dalmatia-2022": "DETOKS RITRIT – HRVATSKA 2022. / DALMACIJA",
+    "ohrid-2023": "DETOKS RETREAT – OHRID 2023.",
+    "croatia-istra-2022": "DETOKS RETREAT – HRVATSKA 2022. ISTRA",
+    "croatia-dalmatia-2022": "DETOKS RETREAT – HRVATSKA 2022. / DALMACIJA",
 }
 
 COPY = {
-    "settings.headerCta": "Predstojeći ritriti",
+    "settings.headerCta": "Predstojeći retreat programi",
     "settings.footer": "Sva prava zadržana © 2026 M Powered Life",
     "home.tagline": "Resetuj svoje telo. Probudi svoj duh. Živi svoju čistu suštinu.",
     "home.introLead": (
-        "U MPowered Life fokus je na vođenju ljudi kroz duboka iskustva čišćenja, obnove i samospoznaje.\n"
-        "Spajanjem drevnih tradicija isceljenja sa savremenim holističkim pristupima, ritriti i programi pomažu ljudima da se ponovo povežu\n"
-        "sa svojom pravom suštinom — telesno, emocionalno i duhovno."
+        "U okviru M Powered Life vodimo ljude kroz duboko transformativna iskustva čišćenja, unutrašnje obnove i samospoznaje.\n"
+        "Spajanjem drevnih tradicija isceljenja sa savremenim holističkim praksama, naši retreat programi osmišljeni su da ljudima pomognu\n"
+        "da se ponovo povežu sa svojom istinskom suštinom – na fizičkom, emocionalnom i duhovnom nivou."
     ),
     "home.introWide": (
-        "Svako iskustvo je osmišljeno da podrži prirodnu detoksikaciju, svesno kretanje, rad sa dahom i energetsko isceljenje, nudeći\n"
-        "svet prostor za duboku promenu.\n"
-        "Učesnici odlaze lakši, jasniji i povezaniji sa sobom i svetom oko sebe.\n"
-        "Vizija MPowered Life je da nadahne život u skladu — sa telom, umom, prirodom i zajednicom.\n"
-        "Svako putovanje počinje jednim korakom ka unutra, ka živom zdravlju, unutrašnjem miru i obnovljenom smislu."
+        "Svaki program pažljivo je osmišljen da podrži prirodnu detoksikaciju, svesni pokret, tehnike disanja i energetsko isceljenje,\n"
+        "stvarajući sveti prostor za duboku unutrašnju transformaciju.\n"
+        "Učesnici završavaju programe sa osećajem lakoće, mentalne jasnoće i dublje povezanosti sa sobom i svetom koji ih okružuje.\n"
+        "Vizija M Powered Life je da inspiriše ljude da žive u skladu sa svojim telom, umom, prirodom i zajednicom.\n"
+        "Svako putovanje počinje prvim korakom ka sebi, vodeći nas ka zdravlju i vitalnosti, unutrašnjem miru i ponovnom pronalaženju životne svrhe."
     ),
     "about.title": "M Powered Life",
-    "about.p1": "U M Powered Life vodimo ljude kroz duboko transformišuće ritrite, radionice i programe isceljenja tokom cele godine. Naš pristup spaja drevne tradicije sa savremenim holističkim praksama i pomaže vam da se ponovo povežete sa telom, umom i dušom.",
-    "about.p2": "Kroz prirodnu detoksikaciju, svesno kretanje, rad sa dahom i energetsko isceljenje stvaramo prostore u kojima možete da otpustite ono što vam više ne služi, obnovite energiju i vratite se svojoj pravoj suštini.",
-    "about.p3": "Zamišljamo svet u kome ljudi žive u skladu sa sobom, jedni sa drugima i sa Zemljom — i svako putovanje počinje jednim korakom ka unutra.",
+    "about.p1": "U okviru M Powered Life vodimo vas kroz duboko transformativne retreat programe, radionice i programe isceljenja tokom cele godine. Naš pristup spaja drevne tradicije sa savremenim holističkim praksama, pomažući vam da se ponovo povežete sa svojim telom, umom i dušom.",
+    "about.p2": "Kroz prirodnu detoksikaciju, svesni pokret, tehnike disanja i energetsko isceljenje stvaramo prostor u kojem možete da se oslobodite svega što vam više ne služi, obnovite svoju energiju i ponovo se povežete sa sopstvenom suštinom.",
+    "about.p3": "Naša vizija je svet u kojem ljudi žive u skladu sa sobom, jedni sa drugima i sa planetom Zemljom – a svako putovanje počinje prvim korakom ka sebi.",
     "about.milica": (
-        "Vaš vodič – Milica Vujić\n"
-        "Holistički terapeut • Vođa detoks ritrita • Praktičar prirodne medicine\n"
-        "„Kada očistimo telo, raščistimo i um. Kada se ponovo povežemo sa\n"
-        "prirodom, setimo se ko smo.“\n"
-        "Milica Vujić je osnivač i srce Pure Essence Journey —\n"
-        "prostora posvećenog transformišućim ritritima i holističkim\n"
-        "iskustvima isceljenja koja spajaju drevnu mudrost sa savremenom praksom. Sa više od\n"
-        "decenije iskustva u umetnosti isceljenja, pomogla je stotinama ljudi\n"
-        "širom Evrope da povrate prirodnu vitalnost, mentalnu jasnoću i emocionalnu\n"
-        "ravnotežu.\n"
-        "Njeni ritriti su više od fizičkog čišćenja — poziv su da se vratite\n"
-        "kući, telu, umu i duši.\n"
-        "Kroz svesno kretanje, biljnu ishranu, rad sa dahom i\n"
-        "energetsko isceljenje, Milica pomaže da se otpusti fizički i emocionalni\n"
-        "zastoj, kako bi unutrašnje svetlo svake osobe moglo da zasija.\n"
-        "Detoksikaciju vidi kao put ka ljubavi prema sebi, svesnosti i slobodi,\n"
-        "a ne samo kao fizički proces."
+        "Upoznajte svog vodiča – Milica Vujić\n"
+        "Holistički terapeut • Voditeljka detoks retreat programa • Praktičar prirodne medicine • Instruktor joge\n\n"
+        "„Kada očistimo telo, razbistrimo i um. Kada se ponovo povežemo sa prirodom, setimo se ko smo.“\n\n"
+        "Milica Vujić je osnivač i pokretačka snaga M Powered Life – prostora posvećenog holističkom zdravlju, ličnoj transformaciji, svesnom životu i ponovnom povezivanju sa prirodom.\n\n"
+        "Diplomirala je na Fakultetu sporta i fizičkog vaspitanja u Beogradu, sa usmerenjem na kondicionu pripremu, i ima više od deset godina iskustva u oblasti personalnih treninga i grupnog vežbanja. Svoje znanje i iskustvo vremenom je proširila na jogu, prirodnu medicinu, tehnike disanja, detoksikaciju i energetsko isceljenje.\n\n"
+        "Od 2022. godine organizuje i vodi detoks i wellness retreat programe, povezujući drevnu mudrost sa savremenim holističkim praksama.\n\n"
+        "Njen pristup zasniva se na celovitom sagledavanju čoveka i negovanju ravnoteže između tela, uma i duše. Kroz biljnu ishranu, prirodne metode, svesni pokret, tehnike disanja i energetske tretmane, Milica stvara prostor za unutrašnju obnovu, razvoj svesnosti i dublje povezivanje sa sobom.\n\n"
+        "Za nju detoksikacija nije samo proces fizičkog čišćenja, već i prilika za ličnu transformaciju, oslobađanje od starih obrazaca i razvijanje ljubavi prema sebi."
     ),
     "about.tools": (
-        "Programi čišćenja creva i biljnog detoksa — prirodni biljni preparati za duboko čišćenje\n"
-        "Isceljujući rad sa dahom — za obnovu ćelija, emocionalno isceljenje i mentalnu jasnoću\n"
-        "Drevna bioenergija i Harmonyum — uravnoteženje aure, smirivanje traume, povratak unutrašnjeg mira\n"
-        "„I’m Resource“ holistički tretmani kose i kože — zemaljski preparati za unutrašnje i spoljašnje isceljenje\n"
-        "Svesno kretanje — spoj joge, pilatesa i vežbi sopstvenom težinom\n"
-        "Radionice prirodne medicine i sirove hrane — za trajnu promenu načina života"
+        "Programi detoksikacije i čišćenja celog tela – prirodni detoks programi usmereni na debelo crevo, bubrege, bešiku, jetru i žučnu kesu, uz primenu biljnih preparata i biljne ishrane.\n"
+        "Svesno detoks disanje – snažna tehnika disanja usmerena na čišćenje na fizičkom, emocionalnom, mentalnom i energetskom nivou.\n"
+        "Harmonyum Healing – nežan energetski tretman usmeren na uspostavljanje unutrašnje ravnoteže, duboko opuštanje i emocionalno oslobađanje.\n"
+        "„I’m Resource“ holistički tretmani kose i kože – prirodni preparati zasnovani na fermentaciji biljaka, namenjeni unutrašnjoj i spoljašnjoj nezi i obnovi.\n"
+        "Svesni pokret i vežbanje – spoj joge, pilatesa i vežbi sa sopstvenom telesnom težinom, sa naglaskom na snagu, fleksibilnost, ravnotežu i povezanost sa telom.\n"
+        "Radionice prirodne medicine i pripreme sirove hrane – sticanje praktičnih znanja za usvajanje zdravijih životnih navika i života u skladu sa prirodom."
     ),
     "about.milicaClose": (
-        "Milica vodi ritrite u Srbiji, Hrvatskoj, Austriji, Švajcarskoj, Italiji, Severnoj\n"
-        "Makedoniji i Španiji, i nudi privatne porodične detoks programe u kućama\n"
-        "klijenata. Tokom cele godine radi i onlajn, vodeći ljude kroz tretmane\n"
-        "isceljenja i detoks putovanja gde god da se nalaze."
+        "Milica je vodila retreat programe u Srbiji, Hrvatskoj, Austriji, Švajcarskoj, Italiji, Severnoj Makedoniji i Španiji, a organizuje i privatne porodične detoks programe u domovima klijenata.\n\n"
+        "Tokom cele godine radi i onlajn, pružajući individualno vođenje i podršku kroz holističke programe i detoks procese, bez obzira na to gde se njeni klijenti nalaze.\n\n"
+        "Njena vizija je da kroz svoj rad inspiriše ljude da žive svesnije, neguju sebe, poštuju sva živa bića i uspostave dublju povezanost sa prirodom i Majkom Zemljom."
     ),
     "about.mukund": (
-        "Mukund je savremeni jogi posvećen podučavanju celovitih jogijskih praksi, ukorenjenih u hatha, kundalini i krija jogi.\n\n"
-        "Iniciran je u nat, advaita i datatreja tradicije.\n\n"
-        "Iz tih veza i godina lične sadhane nastala je Mukti Yoga, onlajn škola koja savremenim tragaocima prenosi vanvremensku mudrost jogija.\n\n"
-        "Namera Mukti Yoge je da prenese autentična, tradicionalna učenja i metode, prilagođene savremenim potrebama i načinu života.\n\n"
-        "Na ovoj platformi nudi alate, vođenje i podsticaj, i vodi svaku osobu kroz duboku svakodnevnu praksu, ka većoj stabilnosti, jasnoći i unutrašnjoj celovitosti.\n\n"
-        "Njegov pristup počiva na jednostavnosti, praktičnosti i delotvornosti.\n\n"
-        "Naglasak je na buđenju svesti o živoj energiji koja se kreće kroz sav život.\n\n"
-        "Tim putem svi aspekti života postaju puniji, opažanje se produbljuje, a naša delotvornost u svetu raste.\n\n"
-        "Mukund vidi svet stabilnih, autentičnih ljudi koji imaju jasan cilj i ulažu se u aktivnu brigu za sveopšte dobro.\n\n"
-        "To je cilj i ishod Mukti Yoge."
+        "Mukund je savremeni jogi posvećen prenošenju celovitih jogijskih praksi, utemeljenih u hatha, kundalini i krija jogi.\n\n"
+        "Iniciran je u Nath, Advait i Dattatreya jogijske tradicije.\n\n"
+        "Kao rezultat povezanosti sa ovim tradicijama i dugogodišnje lične sadhane (duhovne prakse), nastala je Mukti Yoga – onlajn škola posvećena prenošenju bezvremenske mudrosti jogija savremenim duhovnim tragaocima.\n\n"
+        "Svrha Mukti Yoge je da prenosi autentična, tradicionalna učenja i metode, prilagođene potrebama i načinu života savremenog čoveka.\n\n"
+        "Putem ove platforme Mukund pruža praktične tehnike, smernice i motivaciju, vodeći svakog pojedinca kroz duboku svakodnevnu praksu usmerenu ka većoj stabilnosti, jasnoći i unutrašnjoj celovitosti.\n\n"
+        "Njegov pristup zasniva se na jednostavnosti, praktičnosti i delotvornosti.\n\n"
+        "Poseban naglasak stavlja na buđenje svesti o životnoj energiji koja prožima sve što postoji.\n\n"
+        "Ovakav pristup obogaćuje sve aspekte života, produbljuje našu percepciju i povećava našu sposobnost delovanja u svetu.\n\n"
+        "Mukundova vizija je svet stabilnih i autentičnih ljudi koji imaju jasnu životnu svrhu i aktivno doprinose sveopštem blagostanju.\n\n"
+        "To je cilj i rezultat prakse Mukti Yoge."
     ),
-    "retreats.intro": "U MPowered Life stvaramo prostore u kojima isceljenje, obnova i samospoznaja prirodno nastaju. Ritriti i radionice osmišljeni su da vam pomognu da otpustite ono što vam više ne služi, vratite vitalnost i ponovo se povežete sa svojom čistom suštinom — u bezbednom, podržavajućem i nadahnjujućem okruženju.",
-    "retreats.detoxTitle": "Detoks ritriti",
-    "retreats.detox": "Naši uronjeni detoks ritriti spajaju drevne prakse čišćenja sa savremenim holističkim pristupom. Tokom nekoliko dana doživljavate biljnu ishranu, vođeni rad sa dahom, svesno kretanje i energetsko isceljenje — sve osmišljeno da očisti telo, razbistri um i probudi duh.",
-    "retreats.familyTitle": "Porodični detoks ritriti",
-    "retreats.family": "Isceljenje dovodimo vama. Privatni porodični detoks programi u vašem domu prilagođeni su zdravlju i vitalnosti celog domaćinstva. Obezbeđujemo biljne preparate, recepte na biljnoj osnovi i vođenje korak po korak — da biste se čistili zajedno, u svom miru.",
-    "upcoming.title": "Predstojeći ritriti",
+    "retreats.intro": "U okviru M Powered Life stvaramo prostor u kojem se procesi isceljenja, unutrašnje obnove i samospoznaje odvijaju prirodno. Naši retreat programi i radionice osmišljeni su da vam pomognu da se oslobodite svega što vam više ne služi, obnovite svoju vitalnost i ponovo se povežete sa svojom istinskom suštinom – u sigurnom i inspirativnom okruženju koje vam pruža podršku.",
+    "retreats.detoxTitle": "Detoks retreat programi",
+    "retreats.detox": (
+        "Naši sveobuhvatni detoks retreat programi povezuju drevne metode čišćenja organizma sa savremenim holističkim pristupima.\n\n"
+        "Tokom nekoliko dana imaćete priliku da iskusite biljnu ishranu, vođene tehnike disanja, svesni pokret i energetsko isceljenje – sve sa ciljem čišćenja tela, razbistravanja uma i buđenja duha."
+    ),
+    "retreats.familyTitle": "Porodični detoks retreat programi",
+    "retreats.family": (
+        "Donosimo iskustvo isceljenja u vaš dom.\n\n"
+        "Naši privatni porodični detoks programi, koji se sprovode u udobnosti vašeg doma, prilagođeni su potrebama, zdravlju i vitalnosti cele porodice.\n\n"
+        "Obezbeđujemo sve potrebne biljne preparate, recepte za pripremu biljnih obroka, kao i vođenje i podršku tokom svakog koraka programa, kako biste zajedno prošli kroz proces detoksikacije u udobnosti i privatnosti sopstvenog doma."
+    ),
+    "retreats.fitnessTitle": "Fitness retreat programi",
+    "retreats.fitnessNote": "U pripremi za 2027. godinu",
+    "retreats.fitness": (
+        "Naši fitness retreat programi povezuju fizičku aktivnost, boravak u prirodi, svesni pokret i holistički pristup zdravlju.\n\n"
+        "Zasnovani na stručnom znanju iz oblasti sportskih nauka i dugogodišnjem iskustvu u radu sa ljudima, programi su osmišljeni da vam pomognu da razvijete snagu, izdržljivost, fleksibilnost, mobilnost i bolju povezanost sa sopstvenim telom.\n\n"
+        "Kroz treninge snage, vežbe sa sopstvenom telesnom težinom, pilates, jogu, aktivnosti u prirodi i tehnike disanja, cilj je da unapredite svoju fizičku kondiciju, obnovite energiju i razvijete zdrave, dugoročno održive životne navike.\n\n"
+        "Naš pristup prevazilazi klasično vežbanje – negujemo ravnotežu između fizičke snage, mentalne jasnoće i unutrašnjeg blagostanja."
+    ),
+    "upcoming.title": "Predstojeći retreat programi",
     "upcoming.lead": "Datumi, mesta i trenutne ponude.",
     "contact.title": "Povežite se sa nama",
     "contact.sub": "Tu smo za svako pitanje. Javite se i započnite svoje putovanje.",
@@ -148,15 +153,26 @@ def home_body():
     <path d="M676.782 267.608c0 147.52-119.588 267.108-267.108 267.108S142.566 415.128 142.566 267.608 262.154.5 409.674.5s267.108 119.588 267.108 267.108z"/>
   </svg>
   <ul class="services-list">
-    <li class="svc svc-1 reveal"><a href="total-body-detox.html"><span class="num">[01]</span><span class="svc-name">Detoks celog tela</span></a></li>
-    <li class="svc svc-2 svc-light reveal"><a href="scalp-detox.html"><span class="num">(02)</span><span class="svc-name">Detoks skalpa</span></a></li>
-    <li class="svc svc-3 svc-light reveal"><a href="breathwork.html"><span class="num">(03)</span><span class="svc-name">Transformišući<br>dah</span></a></li>
-    <li class="svc svc-4 reveal"><a href="energy-treatments.html"><span class="num">(04)</span><span class="svc-name">Energetski tretmani</span></a></li>
+    <li class="svc svc-1 reveal"><a href="total-body-detox.html"><span class="num">[01]</span><span class="svc-name">Čišćenje celog tela</span></a></li>
+    <li class="svc svc-2 svc-light reveal"><a href="scalp-detox.html"><span class="num">(02)</span><span class="svc-name">Detoks kože glave</span></a></li>
+    <li class="svc svc-3 svc-light reveal"><a href="breathwork.html"><span class="num">(03)</span><span class="svc-name">Svesno detoks<br>disanje</span></a></li>
+    <li class="svc svc-4 reveal"><a href="energy-treatments.html"><span class="num">(04)</span><span class="svc-name">Harmonyum</span></a></li>
   </ul>
   <div class="intro reveal" data-cms="home.intro"></div>
 </section>
 <section class="home-offers" data-cms="home.offers"></section>
-""" + __import__("testimonials").home_section("sr")
+""" + __import__("testimonials").home_section("sr") + """""
+<section class="home-closing">
+  <div class="wrap home-closing-card reveal">
+    <img src="img/home-closing.jpg" alt="Milica u sedećem položaju joge na nežnoj ružičastoj pozadini" width="1024" height="563" loading="lazy">
+    <div class="home-closing-copy">
+      <p class="home-closing-kicker script">M Powered Life</p>
+      <h2>Svako putovanje počinje prvim korakom ka sebi.</h2>
+      <a class="pill" href="contact.html">Povežite se sa nama</a>
+    </div>
+  </div>
+</section>
+"""
 
 
 def about_body():
@@ -178,10 +194,10 @@ def about_body():
   <article class="guide guide-milica">
     <h2 class="guide-name">Milica</h2>
     <div class="guide-text">
-      <p class="bio" data-cms="about.milica"></p>
-      <p>Njeni alati za isceljenje:</p>
+      <div class="bio" data-cms="about.milica"></div>
+      <p>Metode i tehnike koje primenjuje:</p>
       <ul class="tools" data-cms="about.tools"></ul>
-      <p data-cms="about.milicaClose"></p>
+      <div class="bio-close" data-cms="about.milicaClose"></div>
     </div>
     <img class="guide-photo" src="img/about-milica.jpg" alt="Milica Vujić ispred ukrašenog zlatnog ogledala" width="661" height="992" loading="lazy">
   </article>
@@ -201,14 +217,14 @@ def tbd_body(slider, ul):
     <div class="copy">
       <h2 class="caps">ČIŠĆENJE CELOG TELA</h2>
       <p>Prirodni detoks program za debelo crevo, bubrege, bešiku, jetru i žučnu kesu</p>
-      <p>Telo ima prirodnu sposobnost da se čisti, obnavlja i vraća u ravnotežu. Čišćenje celog tela je uređen prirodni detoks program koji taj proces podržava kroz period jednostavnije, biljne ishrane i ciljane biljne podrške.</p>
-      <p>Program obuhvata biljne čajeve, biljne mešavine i tinkture, uz uređen plan detoksa, vođenje i podršku tokom čišćenja, i program ishrane posle detoksa koji olakšava povratak uobičajenim obrocima.</p>
+      <p>Naše telo ima prirodnu sposobnost da se čisti, obnavlja i vraća u ravnotežu. Čišćenje celog tela je pažljivo osmišljen prirodni detoks program koji podržava ovaj proces kroz jednostavniju biljnu ishranu i primenu odabranih biljnih preparata.</p>
+      <p>Program obuhvata biljne čajeve, biljne mešavine i tinkture, jasno definisan plan detoksa, vođenje i podršku tokom celog procesa, kao i plan ishrane i smernice nakon završetka detoksa za postepen povratak uobičajenom načinu ishrane.</p>
       <h2 class="caps gap">ZAŠTO DETOKS?</h2>
-      <p>Savremeni život nas svakodnevno izlaže stresu, prerađenoj hrani, zagađenju iz okoline i navikama koje telu nameću dodatni teret.</p>
-      <p>Period svesnog čišćenja daje telu priliku da uspori, pojednostavi se i ponovo se usmeri na hranu i ravnotežu.</p>
-      <p>Detoksikacija može da pomogne da:</p>
-      {ul(["Podržite prirodne procese čišćenja tela", "Date sistemu za varenje predah", "Smanjite osećaj težine i nadutosti", "Podržite zdravo varenje", "Vratite energiju i vitalnost", "Podržite zdravu telesnu težinu i smanjenje viška masnog tkiva", "Poboljšate mentalnu jasnoću i fokus", "Postanete svesniji potreba svog tela", "Izgradite zdravije navike i izbore"], "list list-plain")}
-      <p>Fizički reset može biti snažan prvi korak ka osećaju veće ravnoteže, jasnoće i povezanosti sa sobom.</p>
+      <p>Savremeni način života svakodnevno nas izlaže stresu, prerađenoj hrani, zagađivačima iz životne sredine i navikama koje dodatno opterećuju naš organizam.</p>
+      <p>Period svesnog čišćenja pruža nam priliku da usporimo, pojednostavimo način ishrane i ponovo se posvetimo potrebama svog tela i uspostavljanju ravnoteže.</p>
+      <p>Detoksikacija može doprineti:</p>
+      {ul(["Podršci prirodnim procesima čišćenja organizma", "Rasterećenju sistema za varenje", "Smanjenju osećaja težine i nadutosti", "Poboljšanju varenja", "Obnavljanju energije i vitalnosti", "Održavanju zdrave telesne težine i smanjenju viška masnog tkiva", "Poboljšanju mentalne jasnoće i koncentracije", "Razvijanju veće svesti o potrebama sopstvenog tela", "Usvajanju zdravijih životnih navika"], "list list-plain")}
+      <p>Obnova na fizičkom nivou može biti snažan prvi korak ka većoj unutrašnjoj ravnoteži, jasnoći i povezanosti sa sobom.</p>
     </div>
     <img class="photo tbd-1" src="img/detox-smoothie.jpg" alt="Smuti od zelene jabuke i spanaća" width="571" height="1018">
   </div>
@@ -217,27 +233,27 @@ def tbd_body(slider, ul):
   <div class="wrap two-col">
     <img class="photo tbd-2" src="img/detox-herbs.jpg" alt="Sušene biljke i biljni čaj" width="600" height="900" loading="lazy">
     <div class="copy">
-      <h2 class="caps">IZABERITE PROGRAM</h2>
-      <p>5 DANA — ČIŠĆENJE CREVA<br>Petodnevni program usmeren na debelo crevo i sistem za varenje.</p>
-      <p class="sp">10 DANA — CREVA + BUBREZI I BEŠIKA<br>Desetodnevni program se sastoji od:<br>5 dana — creva<br>5 dana — bubrezi i bešika</p>
-      <p class="sp">15 DANA — POTPUNO ČIŠĆENJE CELOG TELA<br>Kompletan petnaestodnevni program se sastoji od:<br>5 dana — creva<br>5 dana — bubrezi i bešika<br>5 dana — jetra i žučna kesa</p>
-      <p class="sp">Petnaestodnevni program je celovito putovanje čišćenja, kroz sve tri faze.</p>
-      <h2 class="caps gap">ŠTA MOŽETE DA DOBIJETE</h2>
-      {ul(["Više energije i vitalnosti", "Ugodnije varenje", "Manje nadutosti i težine", "Zdrav gubitak težine i smanjenje viška masnog tkiva", "Bolju svest o potrebama tela", "Veću mentalnu jasnoću i fokus", "Osećaj lakoće i obnove", "Podsticaj da nastavite sa zdravijim navikama", "Dublju vezu sa telom i blagostanjem"])}
+      <h2 class="caps">IZABERITE SVOJ PROGRAM</h2>
+      <p>5 DANA – ČIŠĆENJE DEBELOG CREVA<br>Petodnevni program čišćenja usmeren na debelo crevo i sistem za varenje.</p>
+      <p class="sp">10 DANA – ČIŠĆENJE DEBELOG CREVA, BUBREGA I BEŠIKE<br>Desetodnevni program sastoji se od dve faze:<br>5 dana – čišćenje debelog creva<br>5 dana – čišćenje bubrega i bešike</p>
+      <p class="sp">15 DANA – KOMPLETNO ČIŠĆENJE CELOG TELA<br>Petnaestodnevni program sastoji se od tri faze:<br>5 dana – čišćenje debelog creva<br>5 dana – čišćenje bubrega i bešike<br>5 dana – čišćenje jetre i žučne kese</p>
+      <p class="sp">Petnaestodnevni program predstavlja celovit proces čišćenja organizma koji obuhvata sve tri faze.</p>
+      <h2 class="caps gap">ŠTA VAM PROGRAM MOŽE DONETI?</h2>
+      {ul(["Više energije i vitalnosti", "Bolje varenje i manje tegoba", "Smanjen osećaj nadutosti i težine", "Zdravo smanjenje telesne težine i viška masnog tkiva", "Veću svest o potrebama sopstvenog tela", "Bolju mentalnu jasnoću i koncentraciju", "Osećaj lakoće i unutrašnje obnove", "Motivaciju za nastavak zdravijih životnih navika", "Dublju povezanost sa sopstvenim telom i blagostanjem"])}
     </div>
   </div>
 </section>
 <section class="band-grey row-section">
   <div class="wrap two-col">
     <div class="copy">
-      <h2 class="caps">ŠTA MOŽETE DA OSTAVITE IZA SEBE</h2>
-      {ul(["Nadutost i nelagodnost u varenju", "Osećaj težine i usporenosti", "Loše navike u ishrani", "Nisku energiju povezanu sa nezdravim načinom života", "Mentalnu maglu i nedostatak fokusa", "Preteranu upotrebu prerađene hrane", "Navike koje više ne služe vašem blagostanju"])}
-      <h2 class="caps gap">ŠTA JE UKLJUČENO</h2>
-      {ul(["Biljni čajevi", "Biljne mešavine i praškovi", "Prirodne tinkture", "Uređen detoks program i dnevni raspored", "Vođenje i podrška tokom programa", "Program ishrane i vođenje posle detoksa"])}
-      <h2 class="caps gap">VAŠE TELO. VAŠ RESET. VAŠE PUTOVANJE.</h2>
-      <p>Čišćenje celog tela je više od promene onoga što jedete.</p>
-      <p>To je prilika da zastanete, pojednostavite, nahranite telo i otvorite prostor za novi početak.</p>
-      <p>Izaberite 5, 10 ili 15 dana — i krenite ka osećaju lakoće, jasnoće i povezanosti sa sobom.</p>
+      <h2 class="caps">ŠTA MOŽETE OSTAVITI IZA SEBE?</h2>
+      {ul(["Nadutost i tegobe vezane za varenje", "Osećaj težine i usporenosti", "Nezdrave navike u ishrani", "Nedostatak energije povezan sa nezdravim načinom života", "Mentalnu maglu i nedostatak koncentracije", "Prekomernu konzumaciju prerađene hrane", "Navike koje više ne doprinose vašem blagostanju"])}
+      <h2 class="caps gap">ŠTA PROGRAM OBUHVATA?</h2>
+      {ul(["Biljne čajeve", "Biljne mešavine i preparate u prahu", "Prirodne tinkture", "Detaljno razrađen detoks program i dnevni raspored", "Vođenje i podršku tokom celog programa", "Plan ishrane i smernice nakon završetka detoksa"])}
+      <h2 class="caps gap">VAŠE TELO. VAŠA OBNOVA. VAŠE PUTOVANJE.</h2>
+      <p>Čišćenje celog tela je mnogo više od promene načina ishrane.</p>
+      <p>To je prilika da zastanete, pojednostavite svoje navike, nahranite telo i stvorite prostor za novi početak.</p>
+      <p>Izaberite program od 5, 10 ili 15 dana i započnite svoje putovanje ka osećaju lakoće, jasnoće i dublje povezanosti sa sobom.</p>
     </div>
     <img class="photo tbd-3" src="img/detox-tea.jpg" alt="Sipanje biljnog čaja" width="637" height="998" loading="lazy">
   </div>
@@ -252,33 +268,33 @@ def scalp_body(slider, ul):
   <div class="wrap two-col scalp-grid">
     <div class="copy">
       <h2 class="h24">Homeopatski proizvodi „I’m Resource“</h2>
-      <p>100% organski · Prirodni · Ekološki · Hrane dušu</p>
-      <p>„I’m Resource“ je premium linija homeopatskih proizvoda za kosu i kožu, rađena od potpuno prirodnih, organskih sastojaka i procesa blagih prema okolini. Ovi preparati deluju zajedno da podmlade tkivo, oslobode telo toksičnih zastoja i vrate sklad sve do duše.</p>
-      {ul(["Bez štetnih sastojaka", "Nisu testirani na životinjama ni na biljkama", "Bezbedni za telo, um i duh"], "list sp sp-b")}
-      <p>Ovo su više od kozmetičkih proizvoda — pozitivno utiču na karakter i blagostanje, i nude daleko više od uobičajene nege kože.</p>
-      <h2 class="h24 gap">Šta „I’m Resource“ čini posebnim?</h2>
-      <p>Detoks skalpa sa „I’m Resource“ je holistički tretman zasnovan na delotvornim mikroorganizmima dobijenim fermentacijom biljaka. Taj proces duboko čisti telo i vraća kosi mladalačku vitalnost.</p>
-      <p>U Evropi je poznat kao „mentalni detoks“, jer ne uklanja samo teške metale iz tela, već raščišćava i suptilne slojeve — um, duh i dušu.</p>
-      <h2 class="h24 gap">Koristi detoksa „I’m Resource“:</h2>
-      {ul(["Jača i obnavlja kosu", "Podstiče prirodan rast kose", "Hrani i podmlađuje kožu", "Poboljšava ten i čisti akne", "Podiže kapke i smanjuje podočnjake", "Smanjuje bore i učvršćuje vrat", "Olakšava dubok stres i emocionalni umor"], "list list-gap")}
-      <h2 class="h24 gap">Šta da očekujete</h2>
-      <p>Tretmani sa „I’m Resource“ su:</p>
-      {ul(["Duboko čisteći", "Emocionalno opuštajući", "Estetski transformišući"])}
-      <p>Odlazite podmlađeni, sa vidno hidriranom i sjajnom kožom, kao posle prirodnog liftinga. Celokupno biće oseća se obnovljeno i uzdignuto.</p>
+      <p>100% organski · Prirodni · Ekološki prihvatljivi · Neguju dušu</p>
+      <p>„I’m Resource“ je visokokvalitetna linija homeopatskih proizvoda za negu kose i kože, izrađenih od potpuno prirodnih i organskih sastojaka, uz primenu ekološki prihvatljivih proizvodnih procesa. Ovi preparati deluju sinergijski, podmlađujući tkiva, oslobađajući telo blokada izazvanih toksinima i obnavljajući harmoniju sve do nivoa duše.</p>
+      {ul(["Ne sadrže štetne sastojke", "Nisu testirani na životinjama niti na biljkama", "Bezbedni su za telo, um i duh"], "list sp sp-b")}
+      <p>Ovo je mnogo više od običnih kozmetičkih proizvoda – oni pozitivno utiču na karakter i celokupno blagostanje, pružajući mnogo više od konvencionalne nege kože.</p>
+      <h2 class="h24 gap">Šta „I’m Resource“ čini jedinstvenim?</h2>
+      <p>Detoks kože glave uz „I’m Resource“ predstavlja inovativni holistički tretman zasnovan na delotvornim mikroorganizmima dobijenim procesom fermentacije biljaka. Ovaj proces omogućava dubinsko čišćenje organizma i vraća kosi mladalačku vitalnost.</p>
+      <p>U Evropi je ovaj tretman poznat kao „mentalni detoks“, jer ne samo da uklanja teške metale iz organizma, već čisti i suptilne energetske nivoe – um, duh i dušu.</p>
+      <h2 class="h24 gap">Dobrobiti „I’m Resource“ detoks tretmana</h2>
+      {ul(["Jača i regeneriše kosu", "Podstiče prirodan rast kose", "Hrani i podmlađuje kožu", "Poboljšava ten i pomaže u uklanjanju akni", "Podiže očne kapke i ublažava podočnjake", "Smanjuje bore i učvršćuje kožu vrata", "Ublažava duboko ukorenjeni stres i emocionalnu iscrpljenost"], "list list-gap")}
+      <h2 class="h24 gap">Šta možete očekivati?</h2>
+      <p>Tretmani sa „I’m Resource“ proizvodima:</p>
+      {ul(["Omogućavaju dubinsko čišćenje", "Pružaju emocionalno opuštanje", "Donose vidljive estetske promene"])}
+      <p>Nakon tretmana osećaćete se podmlađeno, sa vidno hidriranom i blistavom kožom, kao nakon prirodnog liftinga lica. Osetićete obnovu energije i osveženje na nivou celokupnog bića.</p>
       <h2 class="h24 gap">Naš proces</h2>
-      <p>Naša misija je da čoveka ponovo spojimo sa prirodom, koristeći:</p>
-      {ul(["Prirodne sastojke", "Samonikle sirovine", "Ekološki odgovorne procese fermentacije"])}
-      <p>Razvili smo poseban način fermentacije koji organsku materiju razlaže na najsitnije korisne delove:<br>→ minerale, enzime, oligoelemente i esencijalne vitamine</p>
-      <p class="sp">Te komponente:</p>
+      <p>Naša misija je da čoveka ponovo povežemo sa prirodom kroz upotrebu:</p>
+      {ul(["Prirodnih sastojaka", "Sirovina prikupljenih iz samoniklih biljaka", "Ekološki odgovornih procesa fermentacije"])}
+      <p>Razvili smo jedinstvenu metodu fermentacije kojom se organska materija razlaže na svoje najsitnije korisne sastojke:<br>→ Minerale, enzime, oligoelemente i esencijalne vitamine.</p>
+      <p class="sp">Ovi sastojci:</p>
       {ul(["Podržavaju vitalne funkcije ćelija", "Neutrališu teške metale i elektromagnetno zračenje", "Pretvaraju toksičnu energiju u održiv ekosistem"])}
-      <p>Sve se to dešava prirodno, jednostavnim nanošenjem proizvoda.</p>
-      <h2 class="h24 gap">Prigrlite prirodu. Očistite um.<br>Probudite kožu.</h2>
-      <p>Otkrijte snagu delotvornih mikroorganizama i nov način života kroz „I’m Resource“.</p>
+      <p>Sve se to odvija prirodnim putem, jednostavnim nanošenjem proizvoda.</p>
+      <h2 class="h24 gap">Prigrlite prirodu. Očistite um.<br>Probudite svoju kožu.</h2>
+      <p>Otkrijte transformativnu snagu delotvornih mikroorganizama i iskusite novi način života uz „I’m Resource“.</p>
     </div>
     <div class="scalp-side">
       <img class="photo scalp-1" src="img/scalp-1.jpg" alt="Žena sa dugom zdravom kosom" width="1022" height="900">
       <blockquote class="big-quote"><p>Naše telo čini<br>93% mikroorganizama.</p></blockquote>
-      <img class="photo scalp-2" src="img/scalp-2.jpg" alt="Tretman skalpa u toku" width="1022" height="681" loading="lazy">
+      <img class="photo scalp-2" src="img/scalp-2.jpg" alt="Tretman kože glave u toku" width="1022" height="681" loading="lazy">
       <img class="photo scalp-3" src="img/scalp-3.jpg" alt="Tretman lica prirodnim proizvodima" width="1018" height="678" loading="lazy">
     </div>
   </div>
@@ -293,33 +309,34 @@ def breath_body():
   <div class="wrap two-col center-v">
     <img class="photo breath-photo" src="img/breathwork.jpg" alt="Žena meditira u sedećem položaju pored mora" width="1018" height="566">
     <div class="copy copy-white">
-      <h2 class="h24">Svesno Gapples disanje</h2>
-      <p>je veoma snažna tehnika disanja koju smo primili od Brahmarishija Mohanjija. Tokom procesa čišćenje i detoksikacija sežu do nivoa ćelije. Potrebni su napor i odlučnost da se proces izvede do kraja. Neki ljudi mogu osetiti vrtoglavicu, ali to je samo znak da se detoksikacija odvija. Ostanite istrajni, jer je ukupni učinak zaista blagotvoran.</p>
+      <h2 class="h24">Svesno detoks disanje</h2>
+      <p>Svesno detoks disanje je veoma snažna tehnika disanja koju smo primili od Brahmarišija Mohanđija. Tokom procesa odvijaju se čišćenje i detoksikacija sve do ćelijskog nivoa. Potrebni su određeni napor i odlučnost kako bi se proces sproveo do kraja. Neki ljudi mogu osetiti vrtoglavicu, ali to je samo znak da se detoksikacija odvija. Ostanite istrajni, jer je ukupni učinak zaista blagotvoran.</p>
     </div>
   </div>
 </section>
 <section class="band-white breath-info">
   <div class="breath-grid">
     <div class="cream-box">
-      <h2 class="h24">Koristi:</h2>
+      <h2 class="h24">Dobrobiti</h2>
       <ul class="dots">
         <li>Čišćenje na svim nivoima: fizičkom, emocionalnom, mentalnom i duhovnom</li>
-        <li>Detoksikacija na nivou ćelije od toksina, emocija i zastoja</li>
+        <li>Detoksikacija na ćelijskom nivou i oslobađanje od toksina, emocija i blokada</li>
         <li>Poboljšava varenje i metabolizam</li>
-        <li>Oslobađa zastoje i utiske nagomilane od detinjstva</li>
-        <li>Energetski puni i stabilizuje iznutra</li>
-        <li>Aktivira desnu hemisferu mozga (kreativnu stranu) i donosi jasnoću u sve oblasti života</li>
-        <li>Poboljšava vezu sa svešću</li>
+        <li>Oslobađa blokade i utiske nagomilane još od detinjstva</li>
+        <li>Obnavlja energiju i donosi unutrašnju stabilnost</li>
+        <li>Aktivira desnu hemisferu mozga, odgovornu za kreativnost, i donosi jasnoću u sve oblasti života</li>
+        <li>Produbljuje povezanost sa svešću</li>
       </ul>
     </div>
     <div class="core">
-      <h2 class="h24">Suština i svrha:</h2>
+      <h2 class="h24">Osnovne karakteristike i svrha</h2>
       <ul class="disc">
-        <li>Duboko čišćenje: poznato je po otpuštanju duboko usađenih životnih ožiljaka, trauma i potisnutog emocionalnog tereta pohranjenog u latentnim strukturama tela.</li>
-        <li>Usklađivanje energije: praksa pomaže da se identifikacija pomeri sa fizičkog tela i uma na suptilnu životnu energiju koja nas nosi.</li>
-        <li>Podmlađivanje: redovna praksa donosi unutrašnju stabilnost, smirenost i duboku vezu sa unutrašnjom tišinom, odnosno aspektom duše.</li>
+        <li>Dubinsko čišćenje: Tehnika je poznata po oslobađanju duboko ukorenjenih emocionalnih ožiljaka, trauma i potisnutog emocionalnog tereta pohranjenog u dubljim slojevima našeg bića.</li>
+        <li>Energetsko usklađivanje: Praksa nam pomaže da prevaziđemo poistovećivanje sa fizičkim telom i umom i povežemo se sa suptilnom životnom energijom koja nam daje snagu.</li>
+        <li>Podmlađivanje: Redovna praksa donosi unutrašnju stabilnost, smirenost i duboku povezanost sa unutrašnjom tišinom, odnosno sa sopstvenom dušom.</li>
       </ul>
-      <p class="warn">Ova metoda *nije pogodna* za osobe sa epilepsijom, moždanim udarom, hernijom, ozbiljnim srčanim stanjima ili veoma visokim krvnim pritiskom. Trudnice ne smeju da praktikuju svesno Gapples disanje.</p>
+      <h2 class="h24">Kontraindikacije</h2>
+      <p class="warn">Ova metoda nije pogodna za osobe koje imaju epilepsiju, koje su pretrpele moždani udar, imaju kilu (herniju), ozbiljna srčana oboljenja ili veoma visok krvni pritisak. Trudnice ne smeju praktikovati Svesno detoks disanje.</p>
     </div>
   </div>
   <div class="cta-row"><a class="pill pill-cream" href="contact.html">ZAKAŽITE</a></div>
@@ -335,63 +352,63 @@ def energy_body(slider, ul):
       <h1 class="h-italic">Harmonyum</h1>
       <p class="sub-italic">Božanska duhovna medicina</p>
       <h2 class="h24 caps-gap">ŠTA JE HARMONYUM?</h2>
-      <p>Harmonyum je snažan, a blag terapijski tretman koji deluje na kičmu, mozak i unutrašnje organe tako što <br class="d">ide na koren neravnoteže — na mentalnom, emocionalnom i energetskom nivou.</p>
-      <p>Donosi isceljenje tamo gde bolest počinje — pomaže telu da ukloni otiske bolesti pre nego što stignu do fizičkog <br class="d">nivoa. Ishod je veće zdravlje, radost, emocionalna jasnoća i dugovečnost.</p>
+      <p>Harmonyum je snažan, a istovremeno nežan terapijski tretman koji deluje na kičmu, mozak i unutrašnje organe, usmeravajući se na dublje uzroke neravnoteže na mentalnom, emocionalnom i energetskom nivou.</p>
+      <p>Prema principima Harmonyuma, isceljenje započinje tamo gde nastaje neravnoteža, pomažući telu da se oslobodi energetskih zapisa bolesti pre nego što se oni manifestuju na fizičkom nivou. Cilj tretmana je unapređenje zdravlja, osećaja sreće, emocionalne jasnoće i dugovečnosti.</p>
     </div>
     <img class="photo energy-1" src="img/harmonyum-1.jpg" alt="Harmonyum tretman na glavi" width="1020" height="679">
   </div>
 </section>
 <section class="band-white benefits-band">
   <div class="benefit-circle">
-    <h2 class="h24">KORISTI HARMONYUMA</h2>
+    <h2 class="h24">DOBROBITI HARMONYUMA</h2>
     <ul class="checks">
-      <li>Smanjuje bol, anksioznost, stres i depresiju</li>
-      <li>Vraća ravnotežu hormona i imuniteta</li>
-      <li>Podržava isceljenje od traume, tuge i slomljenog srca</li>
-      <li>Pomaže kod nesanice, umora i emocionalnog sagorevanja</li>
-      <li>Koristan je kod srčanih stanja, dijabetesa, plodnosti i varenja</li>
-      <li>Preoblikuje samodestruktivne obrasce i zavisnosti</li>
-      <li>Pojačava jasnoću, svesnost i unutrašnji mir</li>
-      <li>Usporava starenje i podstiče vitalnost ćelija</li>
+      <li>Doprinosi ublažavanju bola, anksioznosti, stresa i depresivnih osećanja</li>
+      <li>Pruža podršku hormonskoj ravnoteži i imunološkom sistemu</li>
+      <li>Podržava proces isceljenja emocionalnih trauma, tuge i emotivnih povreda</li>
+      <li>Doprinosi kvalitetnijem snu i ublažavanju umora i emocionalne iscrpljenosti</li>
+      <li>Usmeren je na podršku zdravlju srca, regulaciji šećera u krvi, reproduktivnom zdravlju i varenju</li>
+      <li>Podržava oslobađanje od samodestruktivnih obrazaca ponašanja i zavisnosti</li>
+      <li>Podstiče mentalnu jasnoću, svesnost i unutrašnji mir</li>
+      <li>Podstiče osećaj vitalnosti i blagostanja</li>
     </ul>
-    <p>Harmonyum deluje kroz elektromagnetno polje tela i meridijane akupunkture, budeći unutrašnju <br>inteligenciju isceljenja.</p>
+    <p>Prema principima Harmonyuma, tretman deluje kroz elektromagnetno polje tela i akupunkturne meridijane, budeći urođeni potencijal tela za samoisceljenje.</p>
   </div>
 </section>
 <section class="band-grey row-section energy-rows">
   <div class="wrap two-col energy-how">
     <img class="photo energy-2" src="img/harmonyum-2.jpg" alt="Praktičar dodiruje duž kičme" width="1018" height="678" loading="lazy">
     <div class="copy copy-airy">
-      <h2 class="h24">KAKO TRETMAN TEČE</h2>
-      {ul(["Ostajete odeveni i ležite udobno", "Praktičar blago dodiruje oblasti duž kičme i glave", "Dodir je neprekidan, smirujuć i nije invazivan", "Aktivira božansku ljubav, mir i energiju isceljenja", "Seansi donose dubok odmor, emocionalno otpuštanje i energetsko usklađivanje", "Harmonyum je osmišljen da neutrališe obrasce zavisnosti, podrži duhovni rast i vrati telo u prirodni ritam isceljenja."])}
+      <h2 class="h24">KAKO IZGLEDA TRETMAN</h2>
+      {ul(["Tokom tretmana ležite udobno, potpuno odeveni.", "Praktičar nežno dodiruje određene delove tela duž kičme i na području glave.", "Dodir je kontinuiran, umirujući i neinvazivan.", "Tretman podstiče povezivanje sa božanskom ljubavlju, mirom i energijom isceljenja.", "Tretmani podstiču duboku relaksaciju, oslobađanje potisnutih emocija i ponovno uspostavljanje energetske ravnoteže.", "Harmonyum je osmišljen da pruži podršku oslobađanju od obrazaca zavisnosti, podstakne duhovni rast i uskladi telo sa njegovim prirodnim ritmom samoisceljenja."])}
     </div>
   </div>
   <div class="wrap two-col energy-why">
     <div class="copy copy-airy">
-      <h2 class="h24">ZAŠTO JE VAŽAN SADA?</h2>
-      <p>U brzom, prenadraženom svetu, nervni sistem, mozak i kičma su pod stalnim pritiskom.</p>
-      <p>Harmonyum donosi dubok reset i opuštanje, hrani srž bića i dozvoljava telu da se vrati <br class="d">u ravnotežu i sklad.</p>
-      <p>Harmonyum nudi put obnove:</p>
+      <h2 class="h24">ZAŠTO NAM JE HARMONYUM DANAS POTREBAN?</h2>
+      <p>U savremenom svetu, koji karakterišu ubrzan tempo života i preopterećenost spoljašnjim nadražajima, nervni sistem, mozak i kičma izloženi su stalnom pritisku.</p>
+      <p>Harmonyum donosi duboko opuštanje i osećaj unutrašnje obnove, negujući samu suštinu našeg bića i omogućavajući telu da se vrati u stanje ravnoteže i harmonije.</p>
+      <p>Harmonyum pruža put ka unutrašnjoj obnovi:</p>
       <ul class="dashes">
-        <li>-Vraća vas u sklad sa kosmičkim tokom.</li>
-        <li>-Povećava jasnoću, vitalnost i unutrašnju snagu, dok rastvara karmičke obrasce i nasleđene genetske blokade.</li>
-        <li>-Osnažuje vas da otpustite prošlu traumu i obrasce ponašanja koji ograničavaju duhovni razvoj.</li>
+        <li>Podstiče ponovno usklađivanje sa prirodnim tokom kosmičke energije.</li>
+        <li>Podstiče mentalnu jasnoću, vitalnost i unutrašnju snagu, uz rad na karmičkim i nasleđenim obrascima.</li>
+        <li>Pruža podršku oslobađanju od prošlih trauma i obrazaca ponašanja koji ograničavaju duhovni razvoj.</li>
       </ul>
     </div>
-    <img class="photo energy-3" src="img/harmonyum-3.jpg" alt="Šake u miru tokom Harmonyum seanse" width="533" height="800" loading="lazy">
+    <img class="photo energy-3" src="img/harmonyum-3.jpg" alt="Šake u miru tokom Harmonyum tretmana" width="533" height="800" loading="lazy">
   </div>
   <div class="wrap two-col energy-begin">
     <div class="copy copy-airy">
       <h2 class="h24">NEKA ISCELJENJE POČNE</h2>
-      <p>Kao što voda hrani kožu, Harmonyum hrani životnu snagu u vama — dajući vam snagu, jasnoću i dubok mir.</p>
-      <p>Napravite korak ka unutrašnjoj ravnoteži i promeni.</p>
-      <p>Zakažite seansu danas i započnite svoje Harmonyum putovanje.</p>
+      <p>Baš kao što voda neguje kožu, Harmonyum neguje životnu energiju u vama, donoseći vam snagu, jasnoću i dubok osećaj unutrašnjeg mira.</p>
+      <p>Napravite korak ka unutrašnjoj ravnoteži i transformaciji.</p>
+      <p>Zakažite svoj tretman i započnite put isceljenja uz Harmonyum.</p>
     </div>
     <div class="copy copy-airy">
-      <h2 class="h24">KOLIKO SEANSI JE POTREBNO?</h2>
-      <div class="indent"><p>7 seansi: postavljaju koren isceljenja</p>
-      <p>16 seansi: resetuju i preoblikuju obrasce mozga</p>
-      <p>24 seanse: potpuna transformacija od 360° — um, telo i duša</p></div>
-      <a class="btn btn-slate book-btn" href="contact.html">Zakažite seansu</a>
+      <h2 class="h24">KOLIKO TRETMANA JE POTREBNO?</h2>
+      <div class="indent"><p>7 tretmana – postavljanje temelja za proces isceljenja.</p>
+      <p>16 tretmana – rad na duboko ukorenjenim mentalnim obrascima.</p>
+      <p>24 tretmana – celoviti proces transformacije uma, tela i duše.</p></div>
+      <a class="btn btn-slate book-btn" href="contact.html">Zakažite svoj tretman</a>
     </div>
   </div>
 </section>
@@ -404,10 +421,13 @@ def retreats_body(slider):
   <div class="wrap two-col">
     <div class="copy">
       <p data-cms="retreats.intro"></p>
-      <h2 class="h24 gap" data-cms="retreats.detoxTitle">Detoks ritriti</h2>
-      <p data-cms="retreats.detox"></p>
-      <h2 class="h24 gap" data-cms="retreats.familyTitle">Porodični detoks ritriti</h2>
-      <p data-cms="retreats.family"></p>
+      <h2 class="h24 gap" data-cms="retreats.detoxTitle">Detoks retreat programi</h2>
+      <div class="paras" data-cms="retreats.detox"></div>
+      <h2 class="h24 gap" data-cms="retreats.familyTitle">Porodični detoks retreat programi</h2>
+      <div class="paras" data-cms="retreats.family"></div>
+      <h2 class="h24 gap" id="fitness" data-cms="retreats.fitnessTitle">Fitness retreat programi</h2>
+      <p class="soon-note" data-cms="retreats.fitnessNote">U pripremi za 2027. godinu</p>
+      <div class="paras" data-cms="retreats.fitness"></div>
       <div class="reserve"><a class="pill" href="contact.html">REZERVIŠITE MESTO</a></div>
     </div>
     <div class="retreat-photos">
@@ -420,13 +440,22 @@ def retreats_body(slider):
 
 
 def previous_body():
-    return '<section class="band-white past"><h1 class="sr">Prethodni ritriti</h1><div data-cms="previous.list"></div></section>'
+    return '<section class="band-white past"><h1 class="sr">Prethodni retreat programi</h1><div data-cms="previous.list"></div></section>'
 
 
 def upcoming_body():
     return """<section class="band-white upcoming">
-  <h1 class="title-teal" data-cms="upcoming.title">Predstojeći ritriti</h1>
+  <h1 class="title-teal" data-cms="upcoming.title">Predstojeći retreat programi</h1>
   <p class="upcoming-lead" data-cms="upcoming.lead">Datumi, mesta i trenutne ponude.</p>
+  <div class="offer-grid">
+    <article class="offer-card offer-soon">
+      <span class="offer-badge">Uskoro</span>
+      <h2 data-cms="retreats.fitnessTitle">Fitness retreat programi</h2>
+      <p class="offer-meta" data-cms="retreats.fitnessNote">U pripremi za 2027. godinu</p>
+      <p>Naši fitness retreat programi povezuju fizičku aktivnost, boravak u prirodi, svesni pokret i holistički pristup zdravlju.</p>
+      <a class="pill" href="retreats.html#fitness">Saznajte više</a>
+    </article>
+  </div>
   <div class="offer-grid" data-cms="offers.list"></div>
 </section>
 """
@@ -437,17 +466,17 @@ def mukti_body():
 <section class="band-white mukti">
   <header class="mukti-head">
     <h1 class="title-teal">Mukti Yoga</h1>
-    <p class="mukti-sub">TRADICIONALNA JOGIJSKA NAUKA<br>ZA SAVREMENI ŽIVOT</p>
+    <p class="mukti-sub">TRADICIONALNA NAUKA JOGE<br>ZA SAVREMENI ŽIVOT</p>
   </header>
   <div class="mukti-grid">
     <img class="photo mukti-photo" src="img/mukti.jpg" alt="Jogi u molitvenom položaju, okružen sedećom grupom" width="678" height="1018">
     <div class="mukti-copy">
-      <p>Joga je nauka o životu.<br>Nije položaj niti pokret.<br>Ona je stanje uma.</p>
-      <p>Dok vežbate jogu<br>učite o sebi,<br>izvan identiteta koje vam je društvo dalo.</p>
-      <p>Dolazite u dodir sa životom u sebi<br>i taj dodir vam omogućava da<br>razumete sav život i njegove zakonitosti.</p>
-      <p>Jer životna snaga se ponavlja u svakom životu<br>i važe isti upravljački principi,<br>pa su svi oblici života tanano povezani.</p>
+      <p>Joga je nauka o životu.<br>Ona nije položaj niti pokret.<br>Ona je stanje uma.</p>
+      <p>Kroz praksu joge<br>upoznajete sebe,<br>izvan okvira identiteta koje vam je društvo dodelilo.</p>
+      <p>Povezujete se sa životom unutar sebe,<br>a ta povezanost vam omogućava<br>da razumete život u svim njegovim oblicima i njegove zakonitosti.</p>
+      <p>Jer se ista životna energija ispoljava u svim živim bićima,<br>u skladu sa istim univerzalnim principima,<br>čineći sve oblike života duboko međusobno povezanim.</p>
       <div class="mukti-cta"><a class="btn btn-slate" href="upcoming-retreats.html">Pridružite se sledećem treningu</a></div>
-      <h2 class="soon">Onlajn časovi hatha, dhjana<br>i kundalini-krija joge<br>uskoro će biti dostupni</h2>
+      <h2 class="soon">Onlajn časovi Hatha, Dhyana<br>i Kundalini-Kriya Yoga<br>uskoro će biti dostupni.</h2>
     </div>
   </div>
 </section>
@@ -479,16 +508,16 @@ def contact_body():
 
 def pages(slider, ul):
     return [
-        ("index.html", "M Powered Life | Detoks, dah i energetsko isceljenje", "Detoks ritriti, detoks skalpa, rad sa dahom i energetski tretmani M Powered Life.", home_body(), None, "page-home"),
-        ("about.html", "O nama | M Powered Life", "Upoznajte Milicu i Mukunda, vodiče M Powered Life.", about_body(), None, "page-about"),
-        ("total-body-detox.html", "Detoks celog tela | M Powered Life", "Prirodni detoks program od 5, 10 ili 15 dana za creva, bubrege, bešiku, jetru i žučnu kesu.", tbd_body(slider, ul), None, "page-tbd"),
-        ("scalp-detox.html", "Detoks skalpa | M Powered Life", "Detoks skalpa homeopatskim proizvodima „I’m Resource“ za kosu i kožu.", scalp_body(slider, ul), None, "page-scalp"),
-        ("breathwork.html", "Rad sa dahom | M Powered Life", "Svesno Gapples disanje: duboko čišćenje i detoksikacija do nivoa ćelije.", breath_body(), None, "page-breath"),
-        ("energy-treatments.html", "Energetski tretmani | M Powered Life", "Harmonyum, božanska duhovna medicina za kičmu, mozak i unutrašnje organe.", energy_body(slider, ul), None, "page-energy"),
-        ("retreats.html", "Ritriti | M Powered Life", "Detoks ritriti i privatni porodični detoks programi.", retreats_body(slider), None, "page-retreats"),
-        ("previous-retreats.html", "Prethodni ritriti | M Powered Life", "Dosadašnji detoks ritriti u Španiji, Hrvatskoj, Austriji, Srbiji i Švajcarskoj.", previous_body(), None, "page-prev"),
-        ("upcoming-retreats.html", "Predstojeći ritriti | M Powered Life", "Predstojeći detoks ritriti i trenutne ponude M Powered Life.", upcoming_body(), None, "page-upcoming"),
-        ("mukti-yoga.html", "Mukti Yoga | M Powered Life", "Tradicionalna jogijska nauka za savremeni život.", mukti_body(), None, "page-mukti"),
-        ("testimonials.html", "Iskustva i utisci | M Powered Life", "Iskustva i utisci sa detoks ritrita, čišćenja celog tela, detoksa skalpa i Harmonyum tretmana.", __import__("testimonials").page_body("sr"), None, "page-reviews"),
+        ("index.html", "M Powered Life | Detoks, tehnike disanja i energetsko isceljenje", "Detoks retreat programi, detoks kože glave, Svesno detoks disanje i Harmonyum uz M Powered Life.", home_body(), None, "page-home"),
+        ("about.html", "O nama | M Powered Life", "Upoznajte Milicu Vujić i Mukunda, vodiče M Powered Life.", about_body(), None, "page-about"),
+        ("total-body-detox.html", "Čišćenje celog tela | M Powered Life", "Prirodni detoks program od 5, 10 ili 15 dana za debelo crevo, bubrege, bešiku, jetru i žučnu kesu.", tbd_body(slider, ul), None, "page-tbd"),
+        ("scalp-detox.html", "Detoks kože glave | M Powered Life", "Detoks kože glave uz homeopatske proizvode „I’m Resource“ za negu kose i kože.", scalp_body(slider, ul), None, "page-scalp"),
+        ("breathwork.html", "Svesno detoks disanje | M Powered Life", "Svesno detoks disanje: dubinsko čišćenje i detoksikacija sve do ćelijskog nivoa.", breath_body(), None, "page-breath"),
+        ("energy-treatments.html", "Harmonyum | M Powered Life", "Harmonyum, snažan i nežan energetski tretman za unutrašnju ravnotežu i duboko opuštanje.", energy_body(slider, ul), None, "page-energy"),
+        ("retreats.html", "Retreat programi | M Powered Life", "Detoks retreat programi, privatni porodični detoks programi i fitness retreat programi u pripremi za 2027.", retreats_body(slider), None, "page-retreats"),
+        ("previous-retreats.html", "Prethodni retreat programi | M Powered Life", "Dosadašnji detoks retreat programi u Španiji, Hrvatskoj, Austriji, Srbiji i Švajcarskoj.", previous_body(), None, "page-prev"),
+        ("upcoming-retreats.html", "Predstojeći retreat programi | M Powered Life", "Predstojeći detoks retreat programi i trenutne ponude M Powered Life.", upcoming_body(), None, "page-upcoming"),
+        ("mukti-yoga.html", "Mukti Yoga | M Powered Life", "Tradicionalna nauka joge za savremeni život.", mukti_body(), None, "page-mukti"),
+        ("testimonials.html", "Iskustva i utisci | M Powered Life", "Iskustva i utisci sa detoks retreat programa, čišćenja celog tela, detoksa kože glave i Harmonyum tretmana.", __import__("testimonials").page_body("sr"), None, "page-reviews"),
         ("contact.html", "Kontakt | M Powered Life", "Povežite se sa M Powered Life.", contact_body(), None, "page-contact"),
     ]
