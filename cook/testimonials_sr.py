@@ -11,24 +11,6 @@ SR = {
             "Odlazak u Ohrid možda nije bio najbolja, ali je svakako jedna od najboljih odluka koje sam doneo 2023.",
         ],
     },
-    "milanka": {
-        "name": "Milanka, Srbija",
-        "paras": [
-            "Ovaj detoks u Barseloni mi je ogromno pomogao u svakom pogledu — posebno neverovatne masaže. Karim ima zlatne ruke, a spoj čišćenja bio je fenomenalan.",
-            "Prvi put sam upoznala divne ljude i tako smo se lepo družili. Podržavali smo se kao stari prijatelji, iako smo se tek upoznali. Hvala svima na podršci: Žika, Vinka, Boba, Sigi, Ljubinka, Ljilja — i moja nezaboravna cimerka Cila. A ti, Milice — samo nastavi. Pozdrav svima.",
-        ],
-    },
-    "ljuba-group": {
-        "name": "Ljuba, Ljilja i Simona, Danska",
-        "paras": [
-            "Pre puta smo bili malo skeptični — da li ćemo zaista izdržati tako nagle promene? Toliko sokova uz sve tinkture delovalo je kao skok vere... iskreno.",
-            "Ali nismo zažalili ni sekunde. Glad uopšte nismo osećali… Energija nam je bila na solidnom, zavidnom nivou. Jutarnje rutine — blaga joga i rad sa dahom — bile su u redu, mada nam je nedostajalo malo intenzivnijeg vežbanja posle doručka ili ručka.",
-            "Bili smo malo uznemireni i nesigurni kako će ići sa novim, nepoznatim ljudima... ali smo se nekako brzo uklopili. Svaki dan je donosio čarobne i nezaboravne trenutke — hodanje bosonogi po travi, šetnje do mora, odlasci na pijacu. Razmenjivali smo iskustva, zajedno učili o zdravlju, ishrani, suplementima, vitaminima i mineralima. Bilo je i smeha, šala, plesa i muzike — i pre nego što smo shvatili, bilo je gotovo.",
-            "Šta je zaista bilo najbolje? Pet dana bez brige o kupovini ili spremanju hrane, jer su nas detoks sokovi čekali u frižideru.",
-            "Sve u svemu, tela su nam lakša — i fizički i mentalno — i odlazimo sa iskustvom i razumevanjem da treba da se hranimo dobrim stvarima. Naše ćelije uspevaju na zdravoj hrani — povrću i zelenišu koji se lako vare.",
-            "Uz to, ostavljanje kafe posle detoksa bila je velika pobeda za jednog od nas koji je bio zavisan od kafe…",
-        ],
-    },
     "cila": {
         "name": "Čila, Srbija",
         "paras": [
@@ -45,28 +27,6 @@ SR = {
             "Volim vas sve, iskreno šaljem tople pozdrave i hvala vam na svemu.",
         ],
     },
-    "vinka-b": {
-        "name": "Vinka, Austrija",
-        "paras": [
-            "Detoks u Barseloni bio je lep, divan i nezaboravan. Grupa je delovala kao da je birana — svi smo se tako prirodno povezali, kao da smo oduvek bili jedna porodica. Bilo je zaista neverovatno. Želim da se zahvalim svakome od vas na dobroti i divnoj podršci.",
-            "Naučili smo toliko novih stvari, razmenili znanje, recepte i ideje o zdravlju, ishrani i samom životu. Hvala vam svima na tome.",
-            "Što se samog detoksa tiče — apsolutno sam ga volela i uživala u svakoj sekundi. Uopšte mi nije bilo teško; naprotiv, osećala sam se potpuno obnovljeno i zaista uživala u svakom trenutku.",
-            "Imala sam Harmonyum terapiju i detoks kose sa Milicom — oba su bila neopisiva i fenomenalna. Od srca ih preporučujem svima — zaista deluju. A masaže „brata“ Karima vratile su me u život. Njegove ruke su čarobne — čisto zlato. Ogromno poštovanje i zahvalnost njemu na svemu.",
-            "Veliko hvala i pohvala „Mami“ i „Tetki“ koje su nas vodile kroz ceo detoks i spremale ukusne salate i sokove od voća i povrća. I posebno hvala na punjenim paprikama — bile su apsolutno najbolje!",
-            "Hvala vam svima od srca. Nastavite da radite ono što radite, ostanite baš takvi kakvi jeste. Šaljem poljupce i tople pozdrave svima.",
-            "Što se vežbanja tiče — lično mislim da bi moglo da se doda još, ali naravno to zavisi od grupe i njihovog zdravstvenog stanja, pa treba prilagoditi.",
-            "Oh — i još nešto što sam zaboravila da pomenem: posle poslednjeg detoksa u Puli prestala sam da pijem kafu i počela svakodnevno da se tuširam toplom i hladnom vodom i da se četkam pre kupanja.",
-        ],
-    },
-    "ziko-song": {
-        "name": "Žiko, Austrija",
-        "paras": [
-            "Plovili smo detoks brodom, sa našim kapetanom na čelu. Posada je bila profesionalna i izuzetno ljubazna, i obavljala je svoje dužnosti sa velikom posvećenošću i ljubavlju.",
-            "Tokom putovanja prošli smo razne programe, uključujući vežbanje, edukaciju o zdravlju i ishrani, kao i dublje istraživanje sebe i svog unutrašnjeg bića. Plovili smo mirnim morem, ali i kroz burne oluje; talasi su nas zapljuskivali, a vetrovi bacali s jedne na drugu stranu. Ipak, naš kapetan nas je bezbedno i sigurno doveo do cilja.",
-            "Želim ovom prilikom da izrazim zahvalnost kapetanki Milici i njenoj posadi – Jasmini, Smilji i Karimu – kao i gostima na brodu: Dragani, Bojani, Zori i Vinki.",
-            "Više o ovom nezaboravnom putovanju podeliću u sledećoj poruci. Šaljem topao zagrljaj svima vama.",
-        ],
-    },
     "ziko-letter": {
         "name": "Žiko, Austrija",
         "paras": [
@@ -77,20 +37,6 @@ SR = {
             "Svakodnevni društveni trenuci bili su takođe nezaboravni — hodanje bosonogi po travi i kamenu, razmena iskustava sa ostalim učesnicima, zajedničke edukacije o zdravlju i gledanje filmova koji teraju na razmišljanje. Posetili smo lepa mesta kao što su Pula i Medulin, i svaki put kada smo izlazili u prirodu osećao sam snažnu povezanost sa okruženjem. Branje smokava sa Bojanom bilo je posebno divno.",
             "Ovaj detoks me je naučio toliko toga o sebi, svom telu, vrednosti tišine i važnosti nežne brige o sebi. Kroz sve te aktivnosti, i uz tvoju velikodušnu podršku, Milice, osećam da sam postigao nešto zaista izuzetno. Same reči ne mogu da opišu ovo iskustvo — mora se doživeti.",
             "Želim da ti zahvalim, Milice, na strpljenju, snazi, razumevanju i vrhunskoj organizaciji — i posebno mojoj ženi Vinki, koja me je podržala na ovom putu i na svim putevima do sada.",
-        ],
-    },
-    "ziko-spain": {
-        "name": "Žiko, Austrija",
-        "paras": [
-            "Neću mnogo pisati o detoksu — dva puta sam završio 15-dnevni detoks, kao i grupni detoks creva dva puta ranije. Ta iskustva sam već delio i rado ću detaljnije razgovarati sa svakim ko je zainteresovan.",
-            "Samo ću reći da sam počeo da se detoksikujem iz zdravstvenih razloga — da uradim nešto dobro za svoje telo. Svestan sam koliko hrane i pića unosimo svakodnevno, i verujem da je detoks najmanje što možemo sebi da poklonimo. U životu čistimo sve — kuće, automobile, telefone — ali često zaboravimo da očistimo telo i um.",
-            "Duhovno čišćenje je posebna tema. Verujem da svako tome treba da priđe prema sopstvenim uverenjima, veri i iskustvu — i na način koji mu najviše odgovara. Mislim da je posvetiti tome vreme važno.",
-            "Ovoga puta posebno želim da zahvalim svojoj Vinki, koja mi se prošle godine pridružila na detoksu — iz ljubavi i podrške. Ove godine smo zajedno prošli detoks u Španiji, živeći u zemlji čiji jezik ne govorimo — i ponosan sam što smo izdržali do kraja. Bez tebe, Vinka, ovo putovanje ne bi bilo moguće. Hvala ti od srca, i hvala na terapijama koje si podelila sa mnom.",
-            "Želim i da zahvalim Milici i njenom timu na izuzetnoj organizaciji — bez vas ovo ne bi bilo isto. Vaša posvećenost i podrška mnogo su nam značile.",
-            "U Španiji sam upoznao divne duše koje su ostavile trag na meni. Ostaćemo u kontaktu, i ako Bog da — možda nam se putevi ponovo ukrste.",
-            "Ova iskustva su mi ponovo pokazala koliko je važno brinuti o sebi — fizički, mentalno i duhovno. Detoks nije samo čišćenje tela, već prilika za reset, dublje razumevanje sebe, zahvalnost i povezanost sa ljudima.",
-            "Zahvalan sam Bogu na svemu što sam prošao — na svakom izazovu i svakoj pobedi. Zahvalan sam ljudima koji su me podržali — ili koji su me svesno ili nesvesno naučili nečemu novom.",
-            "Neka nas zdravlje, mir i ljubav vode — iznutra ka spolja. Hvala svima na lepom zajedničkom vremenu i međusobnoj podršci. Ako sam ikoga uvredio — svesno ili nesvesno — iskreno se izvinjavam. Molim vas, oprostite mi. Hvala vam ponovo, od srca.",
         ],
     },
     "sahzija": {
