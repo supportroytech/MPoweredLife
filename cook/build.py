@@ -109,7 +109,7 @@ def page(filename, title, description, body, active=None, body_class="", root=""
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Damion&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito+Sans:opsz,wght@6..12,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{asset}styles.css?v=20270101b">
+<link rel="stylesheet" href="{asset}styles.css?v=20270101c">
 <link rel="icon" href="{asset}img/logo-color.jpg">
 </head>
 <body class="{body_class}">
@@ -139,7 +139,7 @@ def page(filename, title, description, body, active=None, body_class="", root=""
   <p data-cms="settings.footer">{chrome["footer"]}</p>
   <a class="footer-credit" href="https://www.roytech.solutions" target="_blank" rel="noopener">Designed by Roy Tech</a>
 </footer>
-<script src="{asset}app.js?v=20270101a"></script>
+<script src="{asset}app.js?v=20270101c"></script>
 </body>
 </html>
 """
@@ -178,13 +178,7 @@ def ul(items, cls="list"):
 # ---------------------------------------------------------------- pages
 
 HOME_BODY = """
-<section class="hero" data-hero-slideshow>
-  <img class="hero-slide is-on" src="img/home-hero.jpg" alt="Yoga teacher in a squatting prayer pose against marble walls" width="2000" height="1496" fetchpriority="high">
-  <div class="hero-slide hero-slide--contain">
-    <img class="hero-slide-bg" src="img/home-closing.jpg" alt="" width="1024" height="563" aria-hidden="true">
-    <img class="hero-slide-fg" src="img/home-closing.jpg" alt="Milica in a seated yoga pose against a soft pink background" width="1024" height="563">
-  </div>
-</section>
+<section class="hero"><img src="img/home-hero.jpg" alt="Yoga teacher in a squatting prayer pose against marble walls" width="2000" height="1496"></section>
 <section class="services-band">
   <img class="services-bg" src="img/home-services.jpg" alt="" width="1600" height="2400">
   <h1 class="tagline reveal" data-cms="home.tagline">Reset Your Body. Awaken Your Spirit. Live Your Pure Essence.</h1>
@@ -205,6 +199,7 @@ HOME_BODY = """
 """ + testimonials.home_section("en") + """
 <section class="home-closing">
   <div class="wrap home-closing-card reveal">
+    <img src="img/home-closing.jpg" alt="Milica in a seated yoga pose against a soft pink background" width="1024" height="563" loading="lazy">
     <div class="home-closing-copy">
       <p class="home-closing-kicker">M Powered Life</p>
       <h2>Every journey begins with a single step inward.</h2>

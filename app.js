@@ -80,20 +80,6 @@
     setPlaying(playing);
   });
 
-  /* ---------- homepage hero slideshow */
-  var hero = document.querySelector("[data-hero-slideshow]");
-  if (hero) {
-    var heroSlides = hero.querySelectorAll(".hero-slide");
-    var heroIndex = 0;
-    if (!reduce && heroSlides.length > 1) {
-      setInterval(function () {
-        heroSlides[heroIndex].classList.remove("is-on");
-        heroIndex = (heroIndex + 1) % heroSlides.length;
-        heroSlides[heroIndex].classList.add("is-on");
-      }, 5000);
-    }
-  }
-
   /* ---------- featured testimonials cycle */
   var cycle = document.querySelector("[data-review-cycle]");
   if (cycle) {
