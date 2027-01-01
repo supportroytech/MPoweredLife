@@ -247,7 +247,7 @@ SR = {
         ],
     },
     "bojana-body": {
-        "name": "Bojana",
+        "name": "Bojana, Austrija",
         "paras": [
             "Prve promene koje sam primetila bile su u nivou energije. Spavala sam samo oko 5 sati dnevno i jednostavno nisam mogla duže. Budila sam se puna energije, i tokom dana uopšte nisam osećala pospanost ni umor. Osetila sam i olakšanje i lakoću u stomaku. Grčevi i upala od hroničnog gastritisa — koji se pogoršao neposredno pre detoksa — postepeno su postajali blaži, a do 15. dana detoksa upala je potpuno nestala.",
             "I koža mi je postala mnogo čistija i mekša. Za mene je detoks bio veliki RESET — ne samo fizički, već i mentalno i duhovno — i definitivno ću ga ponavljati svake godine.",

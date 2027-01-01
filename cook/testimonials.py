@@ -324,7 +324,7 @@ REVIEWS = [
     {
         "id": "bojana-body",
         "group": "body",
-        "name": "Bojana",
+        "name": "Bojana, Austria",
         "paras": [
             "The first changes I noticed were in my energy levels. I was sleeping only about 5 hours a day and simply couldn’t sleep any longer. I would wake up full of energy, and throughout the day I didn’t feel sleepy or tired at all. I also felt relief and lightness in my stomach. The cramps and inflammation from chronic gastritis—which had flared up shortly before the detox—gradually became milder, and by the 15th day of the detox, the inflammation was completely gone.",
             "My skin also became much clearer and softer. For me, the detox was a great RESET—not just physically, but also mentally and spiritually—and I will definitely be doing it again every year.",
