@@ -272,7 +272,7 @@ SR = {
         ],
     },
     "paola": {
-        "name": "Paola, Slovenija",
+        "name": "Asma, Katar",
         "paras": [
             "Kosa mi je posvetlela, posebno uz detoks kose. Kao da je nikada ranije nisam videla! Kosa mi je postala ravnija i mnogo mekša. Kao da sam uradila feniranje. Kosa mi je prirodno kovrdžava i pre tretmana bila je veoma kovrdžava i morala sam da stavim regenerator i serum da je držim pod kontrolom. Sada samo šampon.",
         ],

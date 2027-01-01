@@ -357,7 +357,7 @@ REVIEWS = [
     {
         "id": "paola",
         "group": "scalp",
-        "name": "Paola, Slovenia",
+        "name": "Asma, Qatar",
         "paras": [
             "My hair got lighter especially with the hair detox. It’s like I never seen it before! My hair became more straight and much more softer. It’s like I made a blow dry. For me my hair is naturally curly and before the treatment it was very frizzy and I had to put conditioner and serum to keep it under control. Now just shampoo.",
         ],
