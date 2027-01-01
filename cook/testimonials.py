@@ -201,7 +201,7 @@ REVIEWS = [
     {
         "id": "nikola",
         "group": "body",
-        "name": "Nikola",
+        "name": "Nikola, Serbia",
         "paras": [
             "Dear everyone, today I finished the 15-day program. Probably the biggest experience of my life. I researched and informed myself for a long time, but no one brought me closer to all this like Milica did. After watching the first video for just 5 minutes, I knew this was exactly what I wanted, and I immediately committed and dove in.",
             "Was it easy? No. Every day was a day of its own, and I remember each one crystal clearly. People started noticing changes after just a few days, but what mattered to me was how I felt—and I felt, and still feel, great.",
@@ -213,7 +213,7 @@ REVIEWS = [
     {
         "id": "danijela",
         "group": "body",
-        "name": "Danijela",
+        "name": "Danijela, Bosnia",
         "paras": [
             "After the detox, I gained a lot more energy, especially after my activities with the kids. My skin is much better, the pimples I constantly had on my chin have cleared up, and mentally I feel much better… Before this, I had read a lot about food because of my skin problems and bought various tinctures, teas, and other things, but they didn’t really bring results. So now I see this as a real opportunity to do something quality for myself. I plan to do the detox again in the summer when seasonal fruits are available. I tried coffee, but it just doesn’t work for me anymore, even though I used to be such a coffee addict—I could drink it all the time without realizing how much harm it actually does. Thank you for the advice and guidelines that are so helpful for our lives.",
         ],
@@ -221,7 +221,7 @@ REVIEWS = [
     {
         "id": "nadica",
         "group": "body",
-        "name": "Nadica",
+        "name": "Nadica, North Macedonia",
         "paras": [
             "The first 3 days were tough for me, but after that, everything got easier. Believe me, people; I realized how I was poisoning my body all this time. Not to mention that now I am more organized, balanced, everything in my life is in order. Milica changed me mentally as well. I believe only in her, but if you want to succeed, you have to surrender. Fight for your health, and this is exactly the fight that lasts only 15 days. I lost 7 kg, healthily!",
             "I have so much to tell you, but I will leave it to you to experience this adventure yourself.",
@@ -231,7 +231,7 @@ REVIEWS = [
     {
         "id": "svetlana",
         "group": "body",
-        "name": "Svetlana",
+        "name": "Svetlana, Serbia",
         "paras": [
             "This intestinal detox, dear Milica, cleanses both physically and mentally! It is demanding, but the benefits are undeniable: boosting with pure vitamins every hour, enhancing the effect with herbal tinctures and blends, and your psychological support throughout the entire process. Only dear God could have guided me so wonderfully in choosing when, how, and with whom to do my first intestinal detox. Thank you immensely.",
         ],

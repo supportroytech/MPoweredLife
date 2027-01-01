@@ -150,7 +150,7 @@ SR = {
         ],
     },
     "nikola": {
-        "name": "Nikola",
+        "name": "Nikola, Srbija",
         "paras": [
             "Dragi svi, danas sam završio 15-dnevni program. Verovatno najveće iskustvo mog života. Dugo sam istraživao i informisao se, ali me niko nije približio svemu ovome kao Milica. Posle samo 5 minuta prvog videa znao sam da je to upravo ono što želim, i odmah sam se posvetio i zaronio.",
             "Da li je bilo lako? Ne. Svaki dan je bio dan za sebe, i svakog se sećam kristalno jasno. Ljudi su počeli da primećuju promene već posle nekoliko dana, ali meni je bilo važno kako se osećam — i osećao sam se, i još se osećam, odlično.",
@@ -160,13 +160,13 @@ SR = {
         ],
     },
     "danijela": {
-        "name": "Danijela",
+        "name": "Danijela, Bosna",
         "paras": [
             "Posle detoksa dobila sam mnogo više energije, posebno posle aktivnosti sa decom. Koža mi je mnogo bolja, bubuljice koje sam stalno imala na bradi su se povukle, i mentalno se osećam mnogo bolje… Pre toga sam mnogo čitala o hrani zbog problema sa kožom i kupovala razne tinkture, čajeve i druge stvari, ali nisu baš donele rezultate. Sada ovo vidim kao pravu priliku da uradim nešto kvalitetno za sebe. Planiram da ponovim detoks leti kada bude sezonskog voća. Probala sam kafu, ali mi više jednostavno ne prija, iako sam ranije bila takav zavisnik od kafe — mogla sam da je pijem stalno, a da ne shvatam koliko zapravo škodi. Hvala na savetima i smernicama koje su tako korisne za naše živote.",
         ],
     },
     "nadica": {
-        "name": "Nadica",
+        "name": "Nadica, Severna Makedonija",
         "paras": [
             "Prva 3 dana bila su mi teška, ali posle toga sve je postalo lakše. Verujte mi, ljudi; shvatila sam kako sam sve ovo vreme trovala svoje telo. Da ne pominjem da sam sada organizovanija, uravnoteženija, sve je u mom životu na svom mestu. Milica me je promenila i mentalno. Verujem samo njoj, ali ako želite da uspete, morate se prepustiti. Borite se za svoje zdravlje, a ovo je upravo borba koja traje samo 15 dana. Smršala sam 7 kg, zdravo!",
             "Imam toliko toga da vam kažem, ali ostaviću vama da sami doživite ovu avanturu.",
@@ -174,7 +174,7 @@ SR = {
         ],
     },
     "svetlana": {
-        "name": "Svetlana",
+        "name": "Svetlana, Srbija",
         "paras": [
             "Ovaj detoks creva, draga Milice, čisti i fizički i mentalno! Zahtevan je, ali koristi su neosporne: podrška čistim vitaminima svakog sata, pojačavanje dejstva biljnim tinkturama i mešavinama, i tvoja psihološka podrška tokom celog procesa. Samo me je dragi Bog mogao tako divno voditi u izboru kada, kako i sa kim da uradim svoj prvi detoks creva. Hvala ti neizmerno.",
         ],
