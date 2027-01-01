@@ -266,7 +266,7 @@ SR = {
         ],
     },
     "diana": {
-        "name": "Diana, Nemačka",
+        "name": "Rana, Katar",
         "paras": [
             "Kovrdže su definisanije i osećam da kosa ima više volumena! Sa svakim tuširanjem nova frizura!",
         ],

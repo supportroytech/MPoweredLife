@@ -349,7 +349,7 @@ REVIEWS = [
     {
         "id": "diana",
         "group": "scalp",
-        "name": "Diana, Germany",
+        "name": "Rana, Qatar",
         "paras": [
             "The curls are more defined and I feel my hair has more volume! With every shower a new hair style!",
         ],
