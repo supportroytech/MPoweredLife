@@ -374,6 +374,16 @@ REVIEWS = [
         ],
     },
     {
+        "id": "bato-harmonyum",
+        "group": "harmonyum",
+        "name": "Bato, Serbia",
+        "paras": [
+            "The Harmonyum experience with Milica was truly a delight. The energy was pure, subtle and of the highest vibration. I felt a sense of complete alignment, rejuvenation and deep peace. I also felt a release of heaviness, followed by a sense of lightness in both body and mind.",
+            "The method itself is brilliant, but to me, who the practitioner is matters even more.",
+            "I highly recommend her work. Thank you so much for this wonderful experience.",
+        ],
+    },
+    {
         "id": "jelena",
         "group": "harmonyum",
         "name": "Jelena, Qatar",

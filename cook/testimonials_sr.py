@@ -286,6 +286,14 @@ SR = {
             "Kosa mi je posvetlela, posebno uz detoks kose. Kao da je nikada ranije nisam videla! Kosa mi je postala ravnija i mnogo mekša. Kao da sam uradila feniranje. Kosa mi je prirodno kovrdžava i pre tretmana bila je veoma kovrdžava i morala sam da stavim regenerator i serum da je držim pod kontrolom. Sada samo šampon.",
         ],
     },
+    "bato-harmonyum": {
+        "name": "Bato, Srbija",
+        "paras": [
+            "Harmonyum tretman sa Milicom bio je zaista predivno iskustvo. Energija je bila čista, suptilna i najviše vibracije. Osetio sam potpunu unutrašnju usklađenost, obnovu i duboki mir. Takođe sam osetio oslobađanje od težine, nakon čega je usledio osećaj lakoće u telu i umu.",
+            "Sama metoda je izvanredna, ali je za mene još važnije ko je osoba koja je primenjuje.",
+            "Od srca preporučujem Milicu i njen rad. Hvala ti na ovom divnom iskustvu.",
+        ],
+    },
     "jelena": {
         "name": "Jelena, Katar",
         "paras": [
