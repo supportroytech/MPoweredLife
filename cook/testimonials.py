@@ -341,7 +341,7 @@ REVIEWS = [
     {
         "id": "sonia",
         "group": "scalp",
-        "name": "Sonia, Switzerland",
+        "name": "Alma, Qatar",
         "paras": [
             "My hair was very thin, unhealthy, dull and it was constantly falling. I had a super oily scalp and very dry ends. I had to use millions of products like conditioner and oils just to keep my hair looking decent. I stopped using any chemical products and went all natural and I came across “I’m Resource”. After the first detox session my hair was very huge and it was very dry and rough, however it had a shine to it even though I did not apply any masks or oils on it. My scalp felt super clean and it was very shiny. I felt my hair was very light, it wasn’t weighed down like it used to be. I used the “I’m Resource” on my hair and skin and I started seeing detoxification signs on my skin as well. Ever since I was a child I suffered from chronic eczema and within 2 weeks the eczema on my face was gone. My skin is looking amazing. My hair is the healthiest I have ever seen it. My hair is getting lighter and lighter and I’m getting my healthy non-frizzy curls I used to have when I was a child.",
         ],

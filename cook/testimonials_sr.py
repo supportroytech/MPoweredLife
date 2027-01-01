@@ -260,7 +260,7 @@ SR = {
         ],
     },
     "sonia": {
-        "name": "Sonia, Švajcarska",
+        "name": "Alma, Katar",
         "paras": [
             "Kosa mi je bila veoma tanka, nezdrava, bez sjaja i stalno je opadala. Imala sam izuzetno mastan skalp i veoma suve krajeve. Morala sam da koristim milion proizvoda kao što su regenerator i ulja samo da bi kosa izgledala pristojno. Prestala sam da koristim hemijske proizvode, prešla na potpuno prirodno i naišla na „I’m Resource“. Posle prvog detoks tretmana kosa mi je bila veoma velika i veoma suva i gruba, ali je imala sjaj iako nisam stavila nikakve maske ni ulja. Skalp mi je bio izuzetno čist i veoma sjajan. Osećala sam da mi je kosa veoma laka, nije bila otežana kao ranije. Koristila sam „I’m Resource“ na kosi i koži i počela da primećujem znake detoksikacije i na koži. Od detinjstva sam patila od hroničnog ekcema, a za 2 nedelje ekcem na licu je nestao. Koža mi izgleda neverovatno. Kosa mi je najzdravija što sam je ikada videla. Postaje sve svetlija i vraćaju mi se zdrave kovrdže bez kovrdžanja koje sam imala kao dete.",
         ],
