@@ -139,7 +139,7 @@ REVIEWS = [
     {
         "id": "daniel",
         "group": "body",
-        "name": "Daniel",
+        "name": "Daniel, Sweden",
         "paras": [
             "Dear Milica, I have just completed my 15-day detox program, and in my view, it was a huge success. I lost 12.5 kg over two weeks—but that wasn’t my main goal. My priority was cleansing my body. As an unexpected benefit, my hemorrhoids completely disappeared—which made me even happier.",
             "Now I feel lighter—both at work and during my private daily activities. My mood has improved significantly, and overall I feel renewed for the journey ahead. I believe I did the right thing for myself.",

@@ -100,7 +100,7 @@ SR = {
         ],
     },
     "daniel": {
-        "name": "Daniel",
+        "name": "Daniel, Švedska",
         "paras": [
             "Draga Milice, upravo sam završio svoj 15-dnevni detoks program, i po mom mišljenju bio je ogroman uspeh. Smršao sam 12,5 kg za dve nedelje — ali to nije bio moj glavni cilj. Prioritet mi je bio čišćenje tela. Kao neočekivana korist, hemoroidi su potpuno nestali — što me je još više obradovalo.",
             "Sada se osećam lakše — i na poslu i u privatnim svakodnevnim aktivnostima. Raspoloženje mi se značajno popravilo, i u celini se osećam obnovljeno za put koji je predamnom. Verujem da sam uradio pravu stvar za sebe.",
