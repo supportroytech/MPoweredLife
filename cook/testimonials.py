@@ -394,7 +394,7 @@ REVIEWS = [
     {
         "id": "zoran",
         "group": "harmonyum",
-        "name": "Zoran",
+        "name": "Zoran, Serbia",
         "paras": [
             "This morning after I got up, I felt like I was flying. The point is, I feel incredibly light while moving. The sensation is beautiful, and it's exactly what you said — the level of consciousness is rising. Yesterday’s treatment, besides being pleasant, also eliminated the pain in my lower back.",
         ],

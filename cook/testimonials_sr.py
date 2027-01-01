@@ -301,7 +301,7 @@ SR = {
         ],
     },
     "zoran": {
-        "name": "Zoran",
+        "name": "Zoran, Srbija",
         "paras": [
             "Jutros kada sam ustao, osećao sam se kao da letim. Poenta je da se osećam neverovatno lako dok se krećem. Osećaj je prelep, i upravo je to što si rekla — nivo svesti raste. Jučerašnji tretman, osim što je bio prijatan, uklonio je i bol u donjem delu leđa.",
         ],
