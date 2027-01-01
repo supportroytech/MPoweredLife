@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Damion&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito+Sans:opsz,wght@6..12,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261229d">
+<link rel="stylesheet" href="../styles.css?v=20270101a">
 <link rel="icon" href="../img/logo-color.jpg">
 </head>
 <body class="page-home">
@@ -35,7 +35,10 @@
 </header>
 <main id="main">
 
-<section class="hero"><img src="../img/home-hero.jpg" alt="Učiteljica joge u čučnju, u molitvenom položaju, uz mermerne zidove" width="2000" height="1496"></section>
+<section class="hero" data-hero-slideshow>
+  <img class="hero-slide is-on" src="../img/home-hero.jpg" alt="Učiteljica joge u čučnju, u molitvenom položaju, uz mermerne zidove" width="2000" height="1496" fetchpriority="high">
+  <img class="hero-slide" src="../img/home-closing.jpg" alt="Milica u sedećem položaju joge na nežnoj ružičastoj pozadini" width="1024" height="563">
+</section>
 <section class="services-band">
   <img class="services-bg" src="../img/home-services.jpg" alt="" width="1600" height="2400">
   <h1 class="tagline reveal" data-cms="home.tagline">Resetuj svoje telo. Probudi svoj duh. Živi svoju čistu suštinu.</h1>
@@ -70,12 +73,11 @@ Svako putovanje počinje prvim korakom ka sebi, vodeći nas ka zdravlju i vitaln
     <p class="reviews-more"><a class="pill" href="testimonials.html">Sva iskustva i utisci</a></p>
   </div>
 </section>
-""
+
 <section class="home-closing">
   <div class="wrap home-closing-card reveal">
-    <img src="../img/home-closing.jpg" alt="Milica u sedećem položaju joge na nežnoj ružičastoj pozadini" width="1024" height="563" loading="lazy">
     <div class="home-closing-copy">
-      <p class="home-closing-kicker script">M Powered Life</p>
+      <p class="home-closing-kicker">M Powered Life</p>
       <h2>Svako putovanje počinje prvim korakom ka sebi.</h2>
       <a class="pill" href="contact.html">Povežite se sa nama</a>
     </div>
@@ -88,6 +90,6 @@ Svako putovanje počinje prvim korakom ka sebi, vodeći nas ka zdravlju i vitaln
   <p data-cms="settings.footer">Sva prava zadržana © 2026 M Powered Life</p>
   <a class="footer-credit" href="https://www.roytech.solutions" target="_blank" rel="noopener">Designed by Roy Tech</a>
 </footer>
-<script src="../app.js?v=20261227b"></script>
+<script src="../app.js?v=20270101a"></script>
 </body>
 </html>

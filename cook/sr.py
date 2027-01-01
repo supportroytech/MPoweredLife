@@ -143,7 +143,10 @@ COPY = {
 
 def home_body():
     return """
-<section class="hero"><img src="img/home-hero.jpg" alt="Učiteljica joge u čučnju, u molitvenom položaju, uz mermerne zidove" width="2000" height="1496"></section>
+<section class="hero" data-hero-slideshow>
+  <img class="hero-slide is-on" src="img/home-hero.jpg" alt="Učiteljica joge u čučnju, u molitvenom položaju, uz mermerne zidove" width="2000" height="1496" fetchpriority="high">
+  <img class="hero-slide" src="img/home-closing.jpg" alt="Milica u sedećem položaju joge na nežnoj ružičastoj pozadini" width="1024" height="563">
+</section>
 <section class="services-band">
   <img class="services-bg" src="img/home-services.jpg" alt="" width="1600" height="2400">
   <h1 class="tagline reveal" data-cms="home.tagline">Resetuj svoje telo. Probudi svoj duh. Živi svoju čistu suštinu.</h1>
@@ -161,12 +164,11 @@ def home_body():
   <div class="intro reveal" data-cms="home.intro"></div>
 </section>
 <section class="home-offers" data-cms="home.offers"></section>
-""" + __import__("testimonials").home_section("sr") + """""
+""" + __import__("testimonials").home_section("sr") + """
 <section class="home-closing">
   <div class="wrap home-closing-card reveal">
-    <img src="img/home-closing.jpg" alt="Milica u sedećem položaju joge na nežnoj ružičastoj pozadini" width="1024" height="563" loading="lazy">
     <div class="home-closing-copy">
-      <p class="home-closing-kicker script">M Powered Life</p>
+      <p class="home-closing-kicker">M Powered Life</p>
       <h2>Svako putovanje počinje prvim korakom ka sebi.</h2>
       <a class="pill" href="contact.html">Povežite se sa nama</a>
     </div>
