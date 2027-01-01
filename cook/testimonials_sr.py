@@ -131,7 +131,7 @@ SR = {
         ],
     },
     "maki": {
-        "name": "Maki",
+        "name": "Maki, Srbija",
         "paras": [
             "Danas završavam 10. dan detoksa, i želim da podelim utiske. Veoma sam zadovoljna — osećam se lakše, i nisam imala jake napade gladi. Kad god bih osetila glad, samo bih popila malo više soka i vode, i to je bilo dovoljno.",
             "Primetila sam da mi kosa više ne opada, što je u poslednje vreme bilo prilično primetno kada sam je češljala i prala. Uopšte se ne osećam naduto — mislim da sam se nekako „izduvala“.",

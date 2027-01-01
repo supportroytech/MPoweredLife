@@ -178,7 +178,7 @@ REVIEWS = [
     {
         "id": "maki",
         "group": "body",
-        "name": "Maki",
+        "name": "Maki, Serbia",
         "paras": [
             "Today I’m finishing the 10th day of the detox, and I want to share my impressions. I’m very satisfied—I feel lighter, and I didn’t have strong hunger cravings. Whenever I felt hungry, I just drank a bit more juice and water, and that was enough.",
             "I noticed my hair isn’t falling out anymore, which had been quite noticeable lately when I combed and washed it. I don’t feel bloated at all—I think I’ve kind of “deflated.”",
