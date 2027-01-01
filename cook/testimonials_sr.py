@@ -253,6 +253,15 @@ SR = {
             "I koža mi je postala mnogo čistija i mekša. Za mene je detoks bio veliki RESET — ne samo fizički, već i mentalno i duhovno — i definitivno ću ga ponavljati svake godine.",
         ],
     },
+    "bato": {
+        "name": "Bato, Srbija",
+        "paras": [
+            "Zaista nisam znao šta da očekujem od tretmana detoksa kose, ali je iskustvo nadmašilo sve što sam mogao da zamislim.",
+            "Preparati koje Milica koristi su neverovatni. Nikada ranije nisam imao priliku da isprobam takvu kozmetiku, niti da osetim takve efekte.",
+            "Celokupno iskustvo bilo je poput posete spa centru u nekoj drugoj dimenziji. Njen način rada dovodi vas u stanje potpune opuštenosti, a nakon tretmana osećate se obnovljeno i podmlađeno na svim nivoima.",
+            "Ovo je mnogo više od običnog detoks tretmana. Imao sam osećaj kao da mi ono najbolje što priroda može da pruži donosi duboko isceljenje. Od srca hvala i najiskrenije preporuke!",
+        ],
+    },
     "milena": {
         "name": "Ola, Katar",
         "paras": [

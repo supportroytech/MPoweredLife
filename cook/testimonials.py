@@ -331,6 +331,17 @@ REVIEWS = [
         ],
     },
     {
+        "id": "bato",
+        "group": "scalp",
+        "name": "Bato, Serbia",
+        "paras": [
+            "I really didn't know what to expect from the Hair Detox session, and it turned out to be more than I could imagine.",
+            "The products that Milica uses are out of this world. I have never seen such cosmetics, neither the effects it gives.",
+            "The whole experience was like visiting a spa in another dimension. The way she works puts you in complete relaxation and afterwards you feel rejuvenated on all levels.",
+            "This is far more than a detox treatment. I felt like the very best of nature was giving me a profound healing. Many thanks and my sincere recommendations.",
+        ],
+    },
+    {
         "id": "milena",
         "group": "scalp",
         "name": "Ola, Qatar",
