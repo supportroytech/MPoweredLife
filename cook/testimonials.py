@@ -190,7 +190,7 @@ REVIEWS = [
     {
         "id": "jelena-body",
         "group": "body",
-        "name": "Jelena",
+        "name": "Jelena, France",
         "paras": [
             "Good morning, sunshine! I just want to thank you for your support and the incredible transformation of my gastrointestinal tract. I am absolutely thrilled!",
             "Did you know that I used to be constipated for 5 days straight, and now I go after every meal? Pure happiness!",

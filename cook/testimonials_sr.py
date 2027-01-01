@@ -141,7 +141,7 @@ SR = {
         ],
     },
     "jelena-body": {
-        "name": "Jelena",
+        "name": "Jelena, Francuska",
         "paras": [
             "Dobro jutro, sunce! Samo želim da ti zahvalim na podršci i neverovatnoj promeni mog digestivnog trakta. Apsolutno sam oduševljena!",
             "Znaš li da sam ranije bila zatvorena i po 5 dana zaredom, a sada idem posle svakog obroka? Čista sreća!",
