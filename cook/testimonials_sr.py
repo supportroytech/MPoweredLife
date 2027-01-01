@@ -254,7 +254,7 @@ SR = {
         ],
     },
     "milena": {
-        "name": "Milena, Srbija",
+        "name": "Ola, Katar",
         "paras": [
             "Neverovatno je! Kosa mi se vratila u život i veoma je sjajna. Počela je da se vraća u kovrdže iz detinjstva! Počinjem da je koristim i na kosi svoje dece. Čini njihovu kosu tako paperjastom, vlažnom i svetlijom. Osećam da mi je skalp veoma čist i prestala sam da koristim bilo kakve regeneratore ili proizvode za stilizovanje, što je nešto bez čega ranije nisam mogla, jer ih koristim od detinjstva!",
         ],

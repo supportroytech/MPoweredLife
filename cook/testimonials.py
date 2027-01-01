@@ -333,7 +333,7 @@ REVIEWS = [
     {
         "id": "milena",
         "group": "scalp",
-        "name": "Milena, Serbia",
+        "name": "Ola, Qatar",
         "paras": [
             "It’s amazing! My hair is back to life and it’s very shiny. It started returning to my childhood curls! I am starting to use it on my kids’ hair. It is making their hair so fluffy, moist and it has become lighter. I can feel my scalp is very clean and I stopped using any kind of conditioners or styling products, which is something I couldn’t do without until now, as I have been using them since I was a child!",
         ],
