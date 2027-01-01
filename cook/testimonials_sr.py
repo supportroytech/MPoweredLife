@@ -278,7 +278,7 @@ SR = {
         ],
     },
     "jelena": {
-        "name": "Jelena",
+        "name": "Jelena, Katar",
         "paras": [
             "Svima vama koji želite da uradite nešto dobro za sebe, preporučujem da probate Miličine čarobne tehnike isceljenja. Prodrmaće vam dušu i učiniti da se osećate mirno, negovano i dovoljno. Ovo dolazi od skeptične mene, koja je to probala tek pošto joj je to preporučila osoba kojoj bezuslovno veruje.",
         ],

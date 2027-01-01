@@ -365,7 +365,7 @@ REVIEWS = [
     {
         "id": "jelena",
         "group": "harmonyum",
-        "name": "Jelena",
+        "name": "Jelena, Qatar",
         "paras": [
             "For all of you looking to do something good for yourself, I recommend you to try Milica’s magical healing techniques. She will shake your soul up and make you feel calm, nurtured and enough. This is coming from the skeptical me, who tried it only after a person I trust unconditionally recommended it.",
         ],
