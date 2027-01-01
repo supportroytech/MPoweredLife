@@ -113,7 +113,7 @@ REVIEWS = [
     {
         "id": "gaga",
         "group": "retreats",
-        "name": "Gaga",
+        "name": "Gaga, Austria",
         "paras": [
             "Detox retreat – surprisingly life-changing. When my sister invited me to join her on a short vacation to Pula, I didn’t think twice – I said yes without even asking what the plan was. I simply got in the car and went along for the ride, not knowing what awaited me. Somewhere along the way, she mentioned we were going on a detox retreat. I didn’t even know what that meant. She told me we’d be drinking only freshly squeezed juices, with no solid food at all.",
             "I looked at her, a bit skeptical, and said, “You can do that – I won’t.” Just the thought of not eating made me feel frustrated. But we arrived, and were warmly welcomed by the lovely Milica – our beautiful guide – and the other amazing participants.",

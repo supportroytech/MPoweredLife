@@ -78,7 +78,7 @@ SR = {
         ],
     },
     "gaga": {
-        "name": "Gaga",
+        "name": "Gaga, Austrija",
         "paras": [
             "Detoks ritrit – iznenađujuće menja život. Kada me je sestra pozvala da joj se pridružim na kratkom odmoru u Puli, nisam dvaput razmišljala – rekla sam da bez pitanja šta je plan. Samo sam sela u auto i krenula, ne znajući šta me čeka. Negde usput pomenula je da idemo na detoks ritrit. Nisam ni znala šta to znači. Rekla mi je da ćemo piti samo sveže ceđene sokove, bez ikakve čvrste hrane.",
             "Pogledala sam je, malo skeptično, i rekla: „Ti to možeš – ja neću.“ I sama pomisao da ne jedem činila me je frustriranom. Ali stigli smo, i toplo su nas dočekali divna Milica – naša prelepa vodičica – i ostali neverovatni učesnici.",
