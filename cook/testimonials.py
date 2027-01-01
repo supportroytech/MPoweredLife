@@ -247,7 +247,7 @@ REVIEWS = [
     {
         "id": "jasmina",
         "group": "body",
-        "name": "Jasmina",
+        "name": "Jasmina, Serbia",
         "paras": [
             "Milica is a soul, light, energy, vibration, color, love, and so much more. She brought light into my cleansing journey with the 15-day detox program, her clear ringing voice like Tinker Bell. Thank you from the bottom of my heart!",
             "The rebirth I experienced after the program feels like I am a completely new me—someone who stands behind her words and actions, who expresses herself without fear of being verbally hurt or mocked, who chooses her time and surrounds herself only with positivity, which I was born for, as are we all.",
@@ -265,7 +265,7 @@ REVIEWS = [
     {
         "id": "ana",
         "group": "body",
-        "name": "Ana",
+        "name": "Ana, Serbia",
         "paras": [
             "My stomach doesn’t hurt at all anymore – honestly, I didn’t expect such a big improvement! Thank God I found you and thank you for everything! You can definitely say that detox truly helps with irritable bowel syndrome and various other digestive issues. I’m now following the nutrition plan and sticking to it. Warm regards.",
         ],
@@ -273,7 +273,7 @@ REVIEWS = [
     {
         "id": "jovana",
         "group": "body",
-        "name": "Jovana",
+        "name": "Jovana, Serbia",
         "paras": [
             "I just wanted to let you know that my grandfather successfully completed the detox program and is feeling great at 82 years old. He had been suffering from severe pain in his right hip and knees, was placed on a waiting list for hip surgery, and had been taking various pain medications that didn’t help—plus, he didn’t want to go through with the surgery.",
             "After completing the program, his walking has drastically improved. He no longer feels such intense pain or weakness in his knees. All my recommendations go to you and your program.",
@@ -282,7 +282,7 @@ REVIEWS = [
     {
         "id": "ivana",
         "group": "body",
-        "name": "Ivana",
+        "name": "Ivana, Serbia",
         "paras": [
             "Good day, Dear Milica, I am absolutely thrilled with the detox program. I feel lighter, more uplifted, and in a better mood. I even forget to take my regular medications. My main focus now is on what healthy meals to prepare. So far, I’ve lost 4 kg. Detox entered my life at exactly the right moment, and I am endlessly grateful to you.",
         ],
@@ -290,7 +290,7 @@ REVIEWS = [
     {
         "id": "mirjana",
         "group": "body",
-        "name": "Mirjana",
+        "name": "Mirjana, Croatia",
         "paras": [
             "Dear Milica, my husband and I completed your detox program. It wasn’t nearly as hard as I feared – we made it through! Freshly squeezed juices really can replace a full meal. After just a few days, I noticed that I was sleeping better, and both of us experienced significantly less bloating.",
             "Surprisingly, I didn’t have my usual headaches from skipping coffee, and overall, I had plenty of energy throughout the program. Most importantly, my husband’s blood test and liver results improved significantly after your detox program.",
@@ -300,7 +300,7 @@ REVIEWS = [
     {
         "id": "ziko-body",
         "group": "body",
-        "name": "Žiko",
+        "name": "Žiko, Austria",
         "paras": [
             "Dear Milica, I would like to share my positive experience after completing the detox programs for the intestines, kidneys and bladder, and liver and gallbladder. The detox brought clear benefits not only to my body, but also to my mind and overall transformation—both physical and spiritual.",
             "The intestinal cleanse felt like a refreshing new beginning. After spending some time focusing on a fiber-rich, raw food diet, I decided to try the colon detox. Afterward, I felt lighter and more energized. My digestion improved, my vitality increased, and I noticed greater mental clarity.",
@@ -314,7 +314,7 @@ REVIEWS = [
     {
         "id": "nemanja",
         "group": "body",
-        "name": "Nemanja",
+        "name": "Nemanja, Canada",
         "paras": [
             "Dear Milica, I’ve just completed a fifteen-day full body detox program, and the results have been absolutely amazing. I feel so good that I don’t want to stop, so I plan to continue with the juices in the coming period. I have more energy, I sleep better but also shorter—which is unimaginable for me—and my level of concentration and focus throughout the day is incredibly high. What was also very important to me is that I lost only 2 kg during the entire 15 days. I mention this because I was already quite slim before the program and didn’t have issues with excess weight.",
             "I feel like I’ve given my body a much-needed break and a thorough internal shower, and knowing the toxic world we live in today, this is definitely a program I’ll be doing regularly in the future—because I don’t want this amazing feeling to stop.",

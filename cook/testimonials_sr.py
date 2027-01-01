@@ -186,7 +186,7 @@ SR = {
         ],
     },
     "jasmina": {
-        "name": "Jasmina",
+        "name": "Jasmina, Srbija",
         "paras": [
             "Milica je duša, svetlost, energija, vibracija, boja, ljubav i još mnogo toga. Unela je svetlost u moje putovanje čišćenja 15-dnevnim detoks programom, svojim jasnim zvonkim glasom kao Zvončica. Hvala ti od srca!",
             "Ponovno rođenje koje sam doživela posle programa oseća se kao da sam potpuno nova ja — neko ko stoji iza svojih reči i dela, ko se izražava bez straha da će biti verbalno povređen ili ismejan, ko bira svoje vreme i okružuje se samo pozitivom, za šta sam rođena, kao i svi mi.",
@@ -200,26 +200,26 @@ SR = {
         ],
     },
     "ana": {
-        "name": "Ana",
+        "name": "Ana, Srbija",
         "paras": [
             "Stomak me više uopšte ne boli – iskreno, nisam očekivala tako veliko poboljšanje! Hvala Bogu što sam te pronašla i hvala ti na svemu! Definitivno se može reći da detoks zaista pomaže kod sindroma iritabilnog creva i raznih drugih digestivnih tegoba. Sada pratim plan ishrane i držim ga se. Srdačan pozdrav.",
         ],
     },
     "jovana": {
-        "name": "Jovana",
+        "name": "Jovana, Srbija",
         "paras": [
             "Samo sam želela da ti javim da je moj deda uspešno završio detoks program i da se oseća odlično sa 82 godine. Patio je od jakih bolova u desnom kuku i kolenima, bio je na listi čekanja za operaciju kuka, i uzimao je razne lekove protiv bolova koji nisu pomagali — uz to, nije želeo da ide na operaciju.",
             "Posle programa, hodanje mu se drastično popravilo. Više ne oseća tako jake bolove ni slabost u kolenima. Sve moje preporuke idu tebi i tvom programu.",
         ],
     },
     "ivana": {
-        "name": "Ivana",
+        "name": "Ivana, Srbija",
         "paras": [
             "Dobar dan, draga Milice, apsolutno sam oduševljena detoks programom. Osećam se lakše, uzdignutije i boljeg raspoloženja. Čak zaboravljam da uzmem redovne lekove. Moj glavni fokus sada je na tome koje zdrave obroke da spremim. Do sada sam smršala 4 kg. Detoks je ušao u moj život baš u pravom trenutku, i beskrajno sam ti zahvalna.",
         ],
     },
     "mirjana": {
-        "name": "Mirjana",
+        "name": "Mirjana, Hrvatska",
         "paras": [
             "Draga Milice, moj muž i ja završili smo tvoj detoks program. Nije bilo ni izbliza tako teško kao što sam se plašila – izdržali smo! Sveže ceđeni sokovi zaista mogu da zamene pun obrok. Već posle nekoliko dana primetila sam da bolje spavam, i oboje smo imali znatno manje nadutosti.",
             "Iznenađujuće, nisam imala uobičajene glavobolje zbog izostanka kafe, i u celini sam imala dosta energije tokom programa. Najvažnije, rezultati krvne slike i jetre mog muža značajno su se popravili posle tvog detoks programa.",
@@ -227,7 +227,7 @@ SR = {
         ],
     },
     "ziko-body": {
-        "name": "Žiko",
+        "name": "Žiko, Austrija",
         "paras": [
             "Draga Milice, želeo bih da podelim svoje pozitivno iskustvo posle detoks programa za creva, bubrege i bešiku, i jetru i žučnu kesu. Detoks je doneo jasne koristi ne samo mom telu, već i umu i celokupnoj transformaciji — i fizičkoj i duhovnoj.",
             "Čišćenje creva osećalo se kao osvežavajući novi početak. Posle nekog vremena usmerenog na ishranu bogatu vlaknima i sirovu hranu, odlučio sam da probam detoks debelog creva. Posle toga osećao sam se lakše i energičnije. Varenje mi se popravilo, vitalnost porasla, i primetio sam veću mentalnu jasnoću.",
@@ -239,7 +239,7 @@ SR = {
         ],
     },
     "nemanja": {
-        "name": "Nemanja",
+        "name": "Nemanja, Kanada",
         "paras": [
             "Draga Milice, upravo sam završio petnaestodnevni program detoksa celog tela, i rezultati su bili apsolutno neverovatni. Osećam se tako dobro da ne želim da stanem, pa planiram da nastavim sa sokovima u narednom periodu. Imam više energije, spavam bolje ali i kraće — što je za mene nezamislivo — a nivo koncentracije i fokusa tokom dana mi je neverovatno visok. Što mi je takođe bilo veoma važno, smršao sam samo 2 kg tokom celih 15 dana. Pominjem to jer sam već bio prilično vitak pre programa i nisam imao problema sa viškom kilograma.",
             "Osećam se kao da sam telu dao preko potreban odmor i temeljan unutrašnji tuš, a znajući toksičan svet u kome danas živimo, ovo je definitivno program koji ću raditi redovno u budućnosti — jer ne želim da ovaj neverovatan osećaj prestane.",
