@@ -145,7 +145,10 @@ def home_body():
     return """
 <section class="hero" data-hero-slideshow>
   <img class="hero-slide is-on" src="img/home-hero.jpg" alt="Učiteljica joge u čučnju, u molitvenom položaju, uz mermerne zidove" width="2000" height="1496" fetchpriority="high">
-  <img class="hero-slide" src="img/home-closing.jpg" alt="Milica u sedećem položaju joge na nežnoj ružičastoj pozadini" width="1024" height="563">
+  <div class="hero-slide hero-slide--contain">
+    <img class="hero-slide-bg" src="img/home-closing.jpg" alt="" width="1024" height="563" aria-hidden="true">
+    <img class="hero-slide-fg" src="img/home-closing.jpg" alt="Milica u sedećem položaju joge na nežnoj ružičastoj pozadini" width="1024" height="563">
+  </div>
 </section>
 <section class="services-band">
   <img class="services-bg" src="img/home-services.jpg" alt="" width="1600" height="2400">

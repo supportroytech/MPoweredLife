@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Damion&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito+Sans:opsz,wght@6..12,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20270101a">
+<link rel="stylesheet" href="styles.css?v=20270101b">
 <link rel="icon" href="img/logo-color.jpg">
 </head>
 <body class="page-home">
@@ -37,7 +37,10 @@
 
 <section class="hero" data-hero-slideshow>
   <img class="hero-slide is-on" src="img/home-hero.jpg" alt="Yoga teacher in a squatting prayer pose against marble walls" width="2000" height="1496" fetchpriority="high">
-  <img class="hero-slide" src="img/home-closing.jpg" alt="Milica in a seated yoga pose against a soft pink background" width="1024" height="563">
+  <div class="hero-slide hero-slide--contain">
+    <img class="hero-slide-bg" src="img/home-closing.jpg" alt="" width="1024" height="563" aria-hidden="true">
+    <img class="hero-slide-fg" src="img/home-closing.jpg" alt="Milica in a seated yoga pose against a soft pink background" width="1024" height="563">
+  </div>
 </section>
 <section class="services-band">
   <img class="services-bg" src="img/home-services.jpg" alt="" width="1600" height="2400">
