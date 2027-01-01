@@ -127,7 +127,7 @@ REVIEWS = [
     {
         "id": "mirna",
         "group": "retreats",
-        "name": "Mirna",
+        "name": "Mirna, Germany",
         "paras": [
             "I would love to share my personal experience with the detox retreat led by Milica. I was a participant in the very first retreat held near Zadar. At that time, my health was significantly affected by entering menopause and the intensified symptoms that came with it. I only knew one thing – I had to change something. Nutrition was the key.",
             "I reached out to Milica and arranged to join the juice detox retreat. She also recommended that I slowly transition to a raw diet even before arriving, which I did. After that first detox, my health gradually improved, and I continued with a raw food lifestyle. It turned out to be the best decision I ever made.",

@@ -90,7 +90,7 @@ SR = {
         ],
     },
     "mirna": {
-        "name": "Mirna",
+        "name": "Mirna, Nemačka",
         "paras": [
             "Želela bih da podelim lično iskustvo sa detoks ritrita koji je vodila Milica. Bila sam učesnica prvog ritrita održanog blizu Zadra. Tada je moje zdravlje bilo značajno pogođeno ulaskom u menopauzu i pojačanim simptomima koji su je pratili. Znala sam samo jedno – morala sam nešto da promenim. Ishrana je bila ključ.",
             "Javila sam se Milici i dogovorila da se pridružim ritritu sa sokovima. Preporučila mi je i da polako pređem na sirovu ishranu i pre dolaska, što sam i uradila. Posle tog prvog detoksa zdravlje mi se postepeno popravljalo, i nastavila sam sa sirovom ishranom. Ispostavilo se da je to bila najbolja odluka koju sam ikada donela.",
